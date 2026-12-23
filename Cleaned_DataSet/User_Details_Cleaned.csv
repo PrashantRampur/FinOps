@@ -1,0 +1,3639 @@
+Date,State,AccountId,ActiveUsers,PremiumUsers
+2026-04-01,Karnataka,Ka_Ban_01,553,174
+2026-04-01,Karnataka,Ka_Mys_02,463,225
+2026-04-01,Karnataka,Ka_Hub_03,507,250
+2026-04-01,Karnataka,Ka_Blgm_04,314,245
+2026-04-01,Karnataka,Ka_Bjp_05,595,229
+2026-04-01,Maharashtra,Mh_Mumbai_01,209,194
+2026-04-01,Maharashtra,Mh_Pune_02,219,94
+2026-04-01,Goa,Goa_Panaji_01,442,165
+2026-04-01,Telangana,Tel_Hyd_01,408,200
+2026-04-01,Telangana,Tel_Warangal_02,450,227
+2026-04-01,Anadra Pradesh,AP_Vishak Patna_01,233,146
+2026-04-01,Anadra Pradesh,AP_Vijaywad_02,354,90
+2026-04-01,Anadra Pradesh,AP_Guntur_03,384,225
+2026-04-01,TamilNadu,TN_Chennai_01,367,110
+2026-04-01,TamilNadu,TN_Coimbathore_02,329,236
+2026-04-01,TamilNadu,TN_Madhurai_03,602,123
+2026-04-02,TamilNadu,TN_Salem_04,403,245
+2026-04-02,Karnataka,Ka_Ban_01,344,119
+2026-04-02,Karnataka,Ka_Mys_02,192,220
+2026-04-02,Karnataka,Ka_Hub_03,617,141
+2026-04-02,Karnataka,Ka_Blgm_04,479,190
+2026-04-02,Karnataka,Ka_Bjp_05,520,166
+2026-04-02,Maharashtra,Mh_Mumbai_01,220,193
+2026-04-02,Maharashtra,Mh_Pune_02,304,243
+2026-04-02,Goa,Goa_Panaji_01,570,127
+2026-04-02,Telangana,Tel_Hyd_01,459,126
+2026-04-02,Telangana,Tel_Warangal_02,587,98
+2026-04-02,Anadra Pradesh,AP_Vishak Patna_01,525,124
+2026-04-02,Anadra Pradesh,AP_Vijaywad_02,369,177
+2026-04-02,Anadra Pradesh,AP_Guntur_03,197,163
+2026-04-02,TamilNadu,TN_Chennai_01,212,143
+2026-04-02,TamilNadu,TN_Coimbathore_02,480,214
+2026-04-02,TamilNadu,TN_Madhurai_03,626,104
+2026-04-03,TamilNadu,TN_Salem_04,570,134
+2026-04-03,Karnataka,Ka_Ban_01,527,197
+2026-04-03,Karnataka,Ka_Mys_02,436,202
+2026-04-03,Karnataka,Ka_Hub_03,211,111
+2026-04-03,Karnataka,Ka_Blgm_04,586,138
+2026-04-03,Karnataka,Ka_Bjp_05,426,156
+2026-04-03,Maharashtra,Mh_Mumbai_01,452,248
+2026-04-03,Maharashtra,Mh_Pune_02,414,232
+2026-04-03,Goa,Goa_Panaji_01,646,92
+2026-04-03,Telangana,Tel_Hyd_01,488,116
+2026-04-03,Telangana,Tel_Warangal_02,643,113
+2026-04-03,Anadra Pradesh,AP_Vishak Patna_01,346,196
+2026-04-03,Anadra Pradesh,AP_Vijaywad_02,501,170
+2026-04-03,Anadra Pradesh,AP_Guntur_03,399,140
+2026-04-03,TamilNadu,TN_Chennai_01,635,129
+2026-04-03,TamilNadu,TN_Coimbathore_02,655,184
+2026-04-03,TamilNadu,TN_Madhurai_03,487,214
+2026-04-04,TamilNadu,TN_Salem_04,262,163
+2026-04-04,Karnataka,Ka_Ban_01,558,151
+2026-04-04,Karnataka,Ka_Mys_02,363,137
+2026-04-04,Karnataka,Ka_Hub_03,290,215
+2026-04-04,Karnataka,Ka_Blgm_04,430,101
+2026-04-04,Karnataka,Ka_Bjp_05,381,99
+2026-04-04,Maharashtra,Mh_Mumbai_01,519,182
+2026-04-04,Maharashtra,Mh_Pune_02,598,115
+2026-04-04,Goa,Goa_Panaji_01,267,193
+2026-04-04,Telangana,Tel_Hyd_01,617,164
+2026-04-04,Telangana,Tel_Warangal_02,613,225
+2026-04-04,Anadra Pradesh,AP_Vishak Patna_01,334,207
+2026-04-04,Anadra Pradesh,AP_Vijaywad_02,651,174
+2026-04-04,Anadra Pradesh,AP_Guntur_03,596,145
+2026-04-04,TamilNadu,TN_Chennai_01,416,155
+2026-04-04,TamilNadu,TN_Coimbathore_02,383,246
+2026-04-04,TamilNadu,TN_Madhurai_03,474,146
+2026-04-05,TamilNadu,TN_Salem_04,364,141
+2026-04-05,Karnataka,Ka_Ban_01,313,229
+2026-04-05,Karnataka,Ka_Mys_02,490,175
+2026-04-05,Karnataka,Ka_Hub_03,259,162
+2026-04-05,Karnataka,Ka_Blgm_04,438,175
+2026-04-05,Karnataka,Ka_Bjp_05,596,107
+2026-04-05,Maharashtra,Mh_Mumbai_01,292,169
+2026-04-05,Maharashtra,Mh_Pune_02,212,69
+2026-04-05,Goa,Goa_Panaji_01,636,233
+2026-04-05,Telangana,Tel_Hyd_01,544,172
+2026-04-05,Telangana,Tel_Warangal_02,476,249
+2026-04-05,Anadra Pradesh,AP_Vishak Patna_01,610,120
+2026-04-05,Anadra Pradesh,AP_Vijaywad_02,360,194
+2026-04-05,Anadra Pradesh,AP_Guntur_03,325,163
+2026-04-05,TamilNadu,TN_Chennai_01,430,139
+2026-04-05,TamilNadu,TN_Coimbathore_02,519,162
+2026-04-06,TamilNadu,TN_Madhurai_03,516,116
+2026-04-06,TamilNadu,TN_Salem_04,355,227
+2026-04-06,Karnataka,Ka_Ban_01,452,215
+2026-04-06,Karnataka,Ka_Mys_02,476,177
+2026-04-06,Karnataka,Ka_Hub_03,386,183
+2026-04-06,Karnataka,Ka_Blgm_04,360,133
+2026-04-06,Karnataka,Ka_Bjp_05,657,92
+2026-04-06,Maharashtra,Mh_Mumbai_01,410,112
+2026-04-06,Maharashtra,Mh_Pune_02,511,109
+2026-04-06,Goa,Goa_Panaji_01,205,206
+2026-04-06,Telangana,Tel_Hyd_01,360,181
+2026-04-06,Telangana,Tel_Warangal_02,422,222
+2026-04-06,Anadra Pradesh,AP_Vishak Patna_01,364,128
+2026-04-06,Anadra Pradesh,AP_Vijaywad_02,215,168
+2026-04-06,Anadra Pradesh,AP_Guntur_03,389,201
+2026-04-06,TamilNadu,TN_Chennai_01,230,174
+2026-04-06,TamilNadu,TN_Coimbathore_02,676,230
+2026-04-07,TamilNadu,TN_Madhurai_03,396,246
+2026-04-07,TamilNadu,TN_Salem_04,670,241
+2026-04-07,Karnataka,Ka_Ban_01,233,108
+2026-04-07,Karnataka,Ka_Mys_02,540,201
+2026-04-07,Karnataka,Ka_Hub_03,457,197
+2026-04-07,Karnataka,Ka_Blgm_04,351,208
+2026-04-07,Karnataka,Ka_Bjp_05,232,214
+2026-04-07,Maharashtra,Mh_Mumbai_01,596,217
+2026-04-07,Maharashtra,Mh_Pune_02,625,168
+2026-04-07,Goa,Goa_Panaji_01,563,208
+2026-04-07,Telangana,Tel_Hyd_01,634,134
+2026-04-07,Telangana,Tel_Warangal_02,272,119
+2026-04-07,Anadra Pradesh,AP_Vishak Patna_01,359,163
+2026-04-07,Anadra Pradesh,AP_Vijaywad_02,387,101
+2026-04-07,Anadra Pradesh,AP_Guntur_03,575,162
+2026-04-07,TamilNadu,TN_Chennai_01,391,104
+2026-04-07,TamilNadu,TN_Coimbathore_02,487,142
+2026-04-08,TamilNadu,TN_Madhurai_03,432,126
+2026-04-08,TamilNadu,TN_Salem_04,258,95
+2026-04-08,Karnataka,Ka_Ban_01,578,238
+2026-04-08,Karnataka,Ka_Mys_02,680,160
+2026-04-08,Karnataka,Ka_Hub_03,406,97
+2026-04-08,Karnataka,Ka_Blgm_04,480,213
+2026-04-08,Karnataka,Ka_Bjp_05,412,219
+2026-04-08,Maharashtra,Mh_Mumbai_01,260,220
+2026-04-08,Maharashtra,Mh_Pune_02,400,108
+2026-04-08,Goa,Goa_Panaji_01,244,108
+2026-04-08,Telangana,Tel_Hyd_01,274,195
+2026-04-08,Telangana,Tel_Warangal_02,617,166
+2026-04-08,Anadra Pradesh,AP_Vishak Patna_01,660,234
+2026-04-08,Anadra Pradesh,AP_Vijaywad_02,232,141
+2026-04-08,Anadra Pradesh,AP_Guntur_03,324,205
+2026-04-08,TamilNadu,TN_Chennai_01,582,231
+2026-04-08,TamilNadu,TN_Coimbathore_02,584,213
+2026-04-09,TamilNadu,TN_Madhurai_03,657,133
+2026-04-09,TamiluNadu,TN_Salem_04,404,230
+2026-04-09,Karnataka,Ka_Ban_01,639,128
+2026-04-09,Karnataka,Ka_Mys_02,314,141
+2026-04-09,Karnataka,Ka_Hub_03,663,250
+2026-04-09,Karnataka,Ka_Blgm_04,470,195
+2026-04-09,Karnataka,Ka_Bjp_05,452,186
+2026-04-09,Maharashtra,Mh_Mumbai_01,335,241
+2026-04-09,Maharashtra,Mh_Pune_02,238,102
+2026-04-09,Goa,Goa_Panaji_01,325,107
+2026-04-09,Telangana,Tel_Hyd_01,299,145
+2026-04-09,Telangana,Tel_Warangal_02,479,172
+2026-04-09,Anadra Pradesh,AP_Vishak Patna_01,441,173
+2026-04-09,Anadra Pradesh,AP_Vijaywad_02,567,133
+2026-04-09,Anadra Pradesh,AP_Guntur_03,383,147
+2026-04-09,TamilNadu,TN_Chennai_01,635,156
+2026-04-09,TamilNadu,TN_Coimbathore_02,250,214
+2026-04-10,TamilNadu,TN_Madhurai_03,368,118
+2026-04-10,TamilNadu,TN_Salem_04,545,202
+2026-04-10,Karnataka,Ka_Ban_01,651,172
+2026-04-10,Karnataka,Ka_Mys_02,272,228
+2026-04-10,Karnataka,Ka_Hub_03,565,195
+2026-04-10,Karnataka,Ka_Blgm_04,354,145
+2026-04-10,Karnataka,Ka_Bjp_05,554,143
+2026-04-10,Maharashtra,Mh_Mumbai_01,473,250
+2026-04-10,Maharashtra,Mh_Pune_02,634,236
+2026-04-10,Goa,Goa_Panaji_01,382,128
+2026-04-10,Telangana,Tel_Hyd_01,280,102
+2026-04-10,Telangana,Tel_Warangal_02,228,155
+2026-04-10,Anadra Pradesh,AP_Vishak Patna_01,474,227
+2026-04-10,Anadra Pradesh,AP_Vijaywad_02,678,215
+2026-04-10,Anadra Pradesh,AP_Guntur_03,202,111
+2026-04-10,TamilNadu,TN_Chennai_01,219,227
+2026-04-10,TamilNadu,TN_Coimbathore_02,305,96
+2026-04-11,TamilNadu,TN_Madhurai_03,523,141
+2026-04-11,TamilNadu,TN_Salem_04,217,219
+2026-04-11,Karnataka,Ka_Ban_01,400,99
+2026-04-11,Karnataka,Ka_Mys_02,670,150
+2026-04-11,Karnataka,Ka_Hub_03,256,215
+2026-04-11,Karnataka,Ka_Blgm_04,204,101
+2026-04-11,Karnataka,Ka_Bjp_05,325,160
+2026-04-11,Maharashtra,Mh_Mumbai_01,467,228
+2026-04-11,Maharashtra,Mh_Pune_02,364,98
+2026-04-11,Goa,Goa_Panaji_01,653,170
+2026-04-11,Telangana,Tel_Hyd_01,291,199
+2026-04-11,Telangana,Tel_Warangal_02,655,175
+2026-04-11,Anadra Pradesh,AP_Vishak Patna_01,353,231
+2026-04-11,Anadra Pradesh,AP_Vijaywad_02,621,221
+2026-04-11,Anadra Pradesh,AP_Guntur_03,543,142
+2026-04-11,TamilNadu,TN_Chennai_01,441,103
+2026-04-11,TamilNadu,TN_Coimbathore_02,409,161
+2026-04-12,TamilNadu,TN_Madhurai_03,317,153
+2026-04-12,TamilNadu,TN_Salem_04,539,189
+2026-04-12,Karnataka,Ka_Ban_01,211,106
+2026-04-12,Karnataka,Ka_Mys_02,341,175
+2026-04-12,Karnataka,Ka_Hub_03,432,147
+2026-04-12,Karnataka,Ka_Blgm_04,333,205
+2026-04-12,Karnataka,Ka_Bjp_05,429,235
+2026-04-12,Maharashtra,Mh_Mumbai_01,539,180
+2026-04-12,Maharashtra,Mh_Pune_02,285,208
+2026-04-12,Goa,Goa_Panaji_01,276,181
+2026-04-12,Telangana,Tel_Hyd_01,415,147
+2026-04-12,Telangana,Tel_Warangal_02,676,99
+2026-04-12,Anadra Pradesh,AP_Vishak Patna_01,609,97
+2026-04-12,Anadra Pradesh,AP_Vijaywad_02,587,116
+2026-04-12,Anadra Pradesh,AP_Guntur_03,372,97
+2026-04-12,TamilNadu,TN_Chennai_01,310,117
+2026-04-12,TamilNadu,TN_Coimbathore_02,291,204
+2026-04-13,TamilNadu,TN_Madhurai_03,445,177
+2026-04-13,TamilNadu,TN_Salem_04,616,110
+2026-04-13,Karnataka,Ka_Ban_01,378,106
+2026-04-13,Karnataka,Ka_Mys_02,609,196
+2026-04-13,Karnataka,Ka_Hub_03,552,106
+2026-04-13,Karnataka,Ka_Blgm_04,650,175
+2026-04-13,Karnataka,Ka_Bjp_05,227,208
+2026-04-13,Maharashtra,Mh_Mumbai_01,510,230
+2026-04-13,Maharashtra,Mh_Pune_02,402,219
+2026-04-13,Goa,Goa_Panaji_01,409,172
+2026-04-13,Telangana,Tel_Hyd_01,329,172
+2026-04-13,Telangana,Tel_Warangal_02,350,134
+2026-04-13,Anadra Pradesh,AP_Vishak Patna_01,442,158
+2026-04-13,Anadra Pradesh,AP_Vijaywad_02,426,186
+2026-04-13,Anadra Pradesh,AP_Guntur_03,520,104
+2026-04-13,TamilNadu,TN_Chennai_01,210,128
+2026-04-13,TamilNadu,TN_Coimbathore_02,262,129
+2026-04-14,TamilNadu,TN_Madhurai_03,483,127
+2026-04-14,TamilNadu,TN_Salem_04,569,167
+2026-04-14,Karnataka,Ka_Ban_01,290,195
+2026-04-14,Karnataka,Ka_Mys_02,453,216
+2026-04-14,Karnataka,Ka_Hub_03,476,124
+2026-04-14,Karnataka,Ka_Blgm_04,386,220
+2026-04-14,Karnataka,Ka_Bjp_05,667,151
+2026-04-14,Maharashtra,Mh_Mumbai_01,282,131
+2026-04-14,Maharashtra,Mh_Pune_02,453,187
+2026-04-14,Goa,Goa_Panaji_01,286,164
+2026-04-14,Telangana,Tel_Hyd_01,199,111
+2026-04-14,Telangana,Tel_Warangal_02,571,190
+2026-04-14,Anadra Pradesh,AP_Vishak Patna_01,530,219
+2026-04-14,Anadra Pradesh,AP_Vijaywad_02,402,193
+2026-04-14,Anadra Pradesh,AP_Guntur_03,606,159
+2026-04-14,TamilNadu,TN_Chennai_01,545,205
+2026-04-14,TamilNadu,TN_Coimbathore_02,635,131
+2026-04-15,TamilNadu,TN_Madhurai_03,679,113
+2026-04-15,TamiluNadu,TN_Salem_04,485,110
+2026-04-15,Karnataka,Ka_Ban_01,563,165
+2026-04-15,Karnataka,Ka_Mys_02,498,115
+2026-04-15,Karnataka,Ka_Hub_03,644,124
+2026-04-15,Karnataka,Ka_Blgm_04,416,113
+2026-04-15,Karnataka,Ka_Bjp_05,370,169
+2026-04-15,Maharashtra,Mh_Mumbai_01,485,194
+2026-04-15,Maharashtra,Mh_Pune_02,259,108
+2026-04-15,Goa,Goa_Panaji_01,448,157
+2026-04-15,Telangana,Tel_Hyd_01,431,104
+2026-04-15,Telangana,Tel_Warangal_02,347,233
+2026-04-15,Anadra Pradesh,AP_Vishak Patna_01,427,125
+2026-04-15,Anadra Pradesh,AP_Vijaywad_02,548,220
+2026-04-15,Anadra Pradesh,AP_Guntur_03,294,223
+2026-04-15,TamilNadu,TN_Chennai_01,203,212
+2026-04-15,TamilNadu,TN_Coimbathore_02,205,177
+2026-04-16,TamilNadu,TN_Madhurai_03,460,94
+2026-04-16,TamilNadu,TN_Salem_04,347,115
+2026-04-16,Karnataka,Ka_Ban_01,249,225
+2026-04-16,Karnataka,Ka_Mys_02,562,223
+2026-04-16,Karnataka,Ka_Hub_03,532,113
+2026-04-16,Karnataka,Ka_Blgm_04,193,121
+2026-04-16,Karnataka,Ka_Bjp_05,360,97
+2026-04-16,Maharashtra,Mh_Mumbai_01,617,246
+2026-04-16,Maharashtra,Mh_Pune_02,367,99
+2026-04-16,Goa,Goa_Panaji_01,619,118
+2026-04-16,Telangana,Tel_Hyd_01,258,152
+2026-04-16,Telangana,Tel_Warangal_02,260,229
+2026-04-16,Anadra Pradesh,AP_Vishak Patna_01,669,179
+2026-04-16,Anadra Pradesh,AP_Vijaywad_02,265,134
+2026-04-16,Anadra Pradesh,AP_Guntur_03,616,157
+2026-04-16,TamilNadu,TN_Chennai_01,285,235
+2026-04-17,TamilNadu,TN_Coimbathore_02,247,222
+2026-04-17,TamilNadu,TN_Madhurai_03,466,100
+2026-04-17,TamilNadu,TN_Salem_04,241,179
+2026-04-17,Karnataka,Ka_Ban_01,631,155
+2026-04-17,Karnataka,Ka_Mys_02,599,136
+2026-04-17,Karnataka,Ka_Hub_03,566,218
+2026-04-17,Karnataka,Ka_Blgm_04,529,143
+2026-04-17,Karnataka,Ka_Bjp_05,642,199
+2026-04-17,Maharashtra,Mh_Mumbai_01,313,221
+2026-04-17,Maharashtra,Mh_Pune_02,579,193
+2026-04-17,Goa,Goa_Panaji_01,471,182
+2026-04-17,Telangana,Tel_Hyd_01,591,131
+2026-04-17,Telangana,Tel_Warangal_02,574,153
+2026-04-17,Anadra Pradesh,AP_Vishak Patna_01,480,194
+2026-04-17,Anadra Pradesh,AP_Vijaywad_02,382,225
+2026-04-17,Anadra Pradesh,AP_Guntur_03,425,243
+2026-04-17,TamilNadu,TN_Chennai_01,258,182
+2026-04-18,TamilNadu,TN_Coimbathore_02,481,185
+2026-04-18,TamilNadu,TN_Madhurai_03,281,191
+2026-04-18,TamilNadu,TN_Salem_04,673,160
+2026-04-18,Karnataka,Ka_Ban_01,268,175
+2026-04-18,Karnataka,Ka_Mys_02,598,249
+2026-04-18,Karnataka,Ka_Hub_03,452,152
+2026-04-18,Karnataka,Ka_Blgm_04,238,132
+2026-04-18,Karnataka,Ka_Bjp_05,211,219
+2026-04-18,Maharashtra,Mh_Mumbai_01,630,166
+2026-04-18,Maharashtra,Mh_Pune_02,232,175
+2026-04-18,Goa,Goa_Panaji_01,316,108
+2026-04-18,Telangana,Tel_Hyd_01,490,206
+2026-04-18,Telangana,Tel_Warangal_02,508,178
+2026-04-18,Anadra Pradesh,AP_Vishak Patna_01,630,154
+2026-04-18,Anadra Pradesh,AP_Vijaywad_02,359,183
+2026-04-18,Anadra Pradesh,AP_Guntur_03,630,123
+2026-04-18,TamilNadu,TN_Chennai_01,245,172
+2026-04-19,TamilNadu,TN_Coimbathore_02,584,103
+2026-04-19,TamiluNadu,TN_Madhurai_03,533,136
+2026-04-19,TamilNadu,TN_Salem_04,463,174
+2026-04-19,Karnataka,Ka_Ban_01,350,203
+2026-04-19,Karnataka,Ka_Mys_02,509,233
+2026-04-19,Karnataka,Ka_Hub_03,226,179
+2026-04-19,Karnataka,Ka_Blgm_04,519,240
+2026-04-19,Karnataka,Ka_Bjp_05,264,213
+2026-04-19,Maharashtra,Mh_Mumbai_01,421,113
+2026-04-19,Maharashtra,Mh_Pune_02,515,235
+2026-04-19,Goa,Goa_Panaji_01,659,241
+2026-04-19,Telangana,Tel_Hyd_01,325,161
+2026-04-19,Telangana,Tel_Warangal_02,423,100
+2026-04-19,Anadra Pradesh,AP_Vishak Patna_01,202,171
+2026-04-19,Anadra Pradesh,AP_Vijaywad_02,204,112
+2026-04-19,Anadra Pradesh,AP_Guntur_03,588,150
+2026-04-19,TamilNadu,TN_Chennai_01,614,143
+2026-04-20,TamilNadu,TN_Coimbathore_02,629,166
+2026-04-20,TamilNadu,TN_Madhurai_03,365,220
+2026-04-20,TamilNadu,TN_Salem_04,657,191
+2026-04-20,Karnataka,Ka_Ban_01,228,219
+2026-04-20,Karnataka,Ka_Mys_02,623,105
+2026-04-20,Karnataka,Ka_Hub_03,592,208
+2026-04-20,Karnataka,Ka_Blgm_04,432,129
+2026-04-20,Karnataka,Ka_Bjp_05,556,157
+2026-04-20,Maharashtra,Mh_Mumbai_01,305,217
+2026-04-20,Maharashtra,Mh_Pune_02,196,211
+2026-04-20,Goa,Goa_Panaji_01,650,134
+2026-04-20,Telangana,Tel_Hyd_01,419,122
+2026-04-20,Telangana,Tel_Warangal_02,236,180
+2026-04-20,Anadra Pradesh,AP_Vishak Patna_01,282,226
+2026-04-20,Anadra Pradesh,AP_Vijaywad_02,653,246
+2026-04-20,Anadra Pradesh,AP_Guntur_03,473,108
+2026-04-20,TamilNadu,TN_Chennai_01,596,145
+2026-04-21,TamilNadu,TN_Coimbathore_02,397,171
+2026-04-21,TamilNadu,TN_Madhurai_03,309,128
+2026-04-21,TamilNadu,TN_Salem_04,564,239
+2026-04-21,Karnataka,Ka_Ban_01,199,240
+2026-04-21,Karnataka,Ka_Mys_02,466,114
+2026-04-21,Karnataka,Ka_Hub_03,399,235
+2026-04-21,Karnataka,Ka_Blgm_04,616,185
+2026-04-21,Karnataka,Ka_Bjp_05,413,170
+2026-04-21,Maharashtra,Mh_Mumbai_01,558,229
+2026-04-21,Maharashtra,Mh_Pune_02,448,169
+2026-04-21,Goa,Goa_Panaji_01,401,92
+2026-04-21,Telangana,Tel_Hyd_01,516,131
+2026-04-21,Telangana,Tel_Warangal_02,260,134
+2026-04-21,Anadra Pradesh,AP_Vishak Patna_01,362,231
+2026-04-21,Anadra Pradesh,AP_Vijaywad_02,372,220
+2026-04-21,Anadra Pradesh,AP_Guntur_03,389,211
+2026-04-21,TamilNadu,TN_Chennai_01,522,161
+2026-04-22,TamilNadu,TN_Coimbathore_02,543,209
+2026-04-22,TamilNadu,TN_Madhurai_03,260,173
+2026-04-22,TamilNadu,TN_Salem_04,412,145
+2026-04-22,Karnataka,Ka_Ban_01,510,179
+2026-04-22,Karnataka,Ka_Mys_02,259,108
+2026-04-22,Karnatak,Ka_Hub_03,344,219
+2026-04-22,Karnataka,Ka_Blgm_04,376,110
+2026-04-22,Karnataka,Ka_Bjp_05,460,129
+2026-04-22,Maharashtra,Mh_Mumbai_01,482,114
+2026-04-22,Maharashtra,Mh_Pune_02,335,120
+2026-04-22,Goa,Goa_Panaji_01,540,110
+2026-04-22,Telangana,Tel_Hyd_01,524,195
+2026-04-22,Telangana,Tel_Warangal_02,643,155
+2026-04-22,Anadra Pradesh,AP_Vishak Patna_01,592,228
+2026-04-22,Anadra Pradesh,AP_Vijaywad_02,196,163
+2026-04-22,Anadra Pradesh,AP_Guntur_03,598,166
+2026-04-22,TamilNadu,TN_Chennai_01,283,101
+2026-04-23,TamilNadu,TN_Coimbathore_02,594,203
+2026-04-23,TamilNadu,TN_Madhurai_03,363,119
+2026-04-23,TamilNadu,TN_Salem_04,486,107
+2026-04-23,Karnataka,Ka_Ban_01,317,161
+2026-04-23,Karnataka,Ka_Mys_02,476,191
+2026-04-23,Karnataka,Ka_Hub_03,192,142
+2026-04-23,Karnataka,Ka_Blgm_04,521,111
+2026-04-23,Karnataka,Ka_Bjp_05,525,154
+2026-04-23,Maharashtra,Mh_Mumbai_01,298,246
+2026-04-23,Maharashtra,Mh_Pune_02,506,163
+2026-04-23,Goa,Goa_Panaji_01,315,215
+2026-04-23,Telangana,Tel_Hyd_01,265,195
+2026-04-23,Telangana,Tel_Warangal_02,375,228
+2026-04-23,Anadra Pradesh,AP_Vishak Patna_01,680,121
+2026-04-23,Anadra Pradesh,AP_Vijaywad_02,238,127
+2026-04-23,Anadra Pradesh,AP_Guntur_03,558,107
+2026-04-23,TamilNadu,TN_Chennai_01,606,146
+2026-04-24,TamilNadu,TN_Coimbathore_02,590,229
+2026-04-24,TamilNadu,TN_Madhurai_03,285,206
+2026-04-24,TamilNadu,TN_Salem_04,452,138
+2026-04-24,Karnataka,Ka_Ban_01,254,210
+2026-04-24,Karnataka,Ka_Mys_02,675,203
+2026-04-24,Karnatak,Ka_Hub_03,485,106
+2026-04-24,Karnataka,Ka_Blgm_04,542,210
+2026-04-24,Karnataka,Ka_Bjp_05,625,195
+2026-04-24,Maharashtra,Mh_Mumbai_01,362,236
+2026-04-24,Maharashtra,Mh_Pune_02,471,131
+2026-04-24,Goa,Goa_Panaji_01,620,203
+2026-04-24,Telangana,Tel_Hyd_01,468,95
+2026-04-24,Telangana,Tel_Warangal_02,454,141
+2026-04-24,Anadra Pradesh,AP_Vishak Patna_01,543,125
+2026-04-24,Anadra Pradesh,AP_Vijaywad_02,654,131
+2026-04-24,Anadra Pradesh,AP_Guntur_03,655,225
+2026-04-24,TamilNadu,TN_Chennai_01,624,129
+2026-04-25,TamilNadu,TN_Coimbathore_02,678,140
+2026-04-25,TamilNadu,TN_Madhurai_03,292,115
+2026-04-25,TamilNadu,TN_Salem_04,527,111
+2026-04-25,Karnataka,Ka_Ban_01,236,187
+2026-04-25,Karnataka,Ka_Mys_02,607,230
+2026-04-25,Karnataka,Ka_Hub_03,345,224
+2026-04-25,Karnataka,Ka_Blgm_04,231,160
+2026-04-25,Karnataka,Ka_Bjp_05,591,157
+2026-04-25,Maharashtra,Mh_Mumbai_01,286,229
+2026-04-25,Maharashtra,Mh_Pune_02,327,128
+2026-04-25,Goa,Goa_Panaji_01,419,165
+2026-04-25,Telangana,Tel_Hyd_01,664,226
+2026-04-25,Telangana,Tel_Warangal_02,599,226
+2026-04-25,Anadra Pradesh,AP_Vishak Patna_01,312,157
+2026-04-25,Anadra Pradesh,AP_Vijaywad_02,564,237
+2026-04-25,Anadra Pradesh,AP_Guntur_03,343,152
+2026-04-25,TamilNadu,TN_Chennai_01,236,196
+2026-04-26,TamilNadu,TN_Coimbathore_02,421,243
+2026-04-26,TamilNadu,TN_Madhurai_03,192,209
+2026-04-26,TamilNadu,TN_Salem_04,260,230
+2026-04-26,Karnataka,Ka_Ban_01,342,174
+2026-04-26,Karnataka,Ka_Mys_02,445,92
+2026-04-26,Karnataka,Ka_Hub_03,680,134
+2026-04-26,Karnataka,Ka_Blgm_04,287,220
+2026-04-26,Karnataka,Ka_Bjp_05,226,236
+2026-04-26,Maharashtra,Mh_Mumbai_01,434,216
+2026-04-26,Maharashtra,Mh_Pune_02,214,105
+2026-04-26,Goa,Goa_Panaji_01,650,192
+2026-04-26,Telangana,Tel_Hyd_01,668,109
+2026-04-26,Telangana,Tel_Warangal_02,476,151
+2026-04-26,Anadra Pradesh,AP_Vishak Patna_01,673,201
+2026-04-26,Anadra Pradesh,AP_Vijaywad_02,635,203
+2026-04-26,Anadra Pradesh,AP_Guntur_03,573,169
+2026-04-26,TamilNadu,TN_Chennai_01,629,134
+2026-04-27,TamilNadu,TN_Coimbathore_02,578,130
+2026-04-27,TamilNadu,TN_Madhurai_03,312,113
+2026-04-27,TamilNadu,TN_Salem_04,322,119
+2026-04-27,Karnataka,Ka_Ban_01,242,176
+2026-04-27,Karnataka,Ka_Mys_02,414,198
+2026-04-27,Karnataka,Ka_Hub_03,422,162
+2026-04-27,Karnataka,Ka_Blgm_04,608,127
+2026-04-27,Karnataka,Ka_Bjp_05,496,145
+2026-04-27,Maharashtra,Mh_Mumbai_01,647,166
+2026-04-27,Maharashtra,Mh_Pune_02,537,229
+2026-04-27,Goa,Goa_Panaji_01,562,183
+2026-04-27,Telangana,Tel_Hyd_01,324,93
+2026-04-27,Telangana,Tel_Warangal_02,507,185
+2026-04-27,Anadra Pradesh,AP_Vishak Patna_01,451,243
+2026-04-27,Anadra Pradesh,AP_Vijaywad_02,289,242
+2026-04-27,Anadra Pradesh,AP_Guntur_03,547,135
+2026-04-27,TamilNadu,TN_Chennai_01,638,181
+2026-04-28,TamilNadu,TN_Coimbathore_02,422,161
+2026-04-28,TamilNadu,TN_Madhurai_03,350,123
+2026-04-28,TamilNadu,TN_Salem_04,264,124
+2026-04-28,Karnataka,Ka_Ban_01,281,220
+2026-04-28,Karnataka,Ka_Mys_02,448,139
+2026-04-28,Karnataka,Ka_Hub_03,399,161
+2026-04-28,Karnataka,Ka_Blgm_04,529,150
+2026-04-28,Karnataka,Ka_Bjp_05,260,94
+2026-04-28,Maharashtra,Mh_Mumbai_01,245,225
+2026-04-28,Maharashtra,Mh_Pune_02,347,181
+2026-04-28,Goa,Goa_Panaji_01,527,111
+2026-04-28,Telangana,Tel_Hyd_01,237,232
+2026-04-28,Telangana,Tel_Warangal_02,241,168
+2026-04-28,Anadra Pradesh,AP_Vishak Patna_01,233,121
+2026-04-28,Anadra Pradesh,AP_Vijaywad_02,361,169
+2026-04-28,Anadra Pradesh,AP_Guntur_03,455,164
+2026-04-28,TamilNadu,TN_Chennai_01,278,175
+2026-04-29,TamilNadu,TN_Coimbathore_02,324,234
+2026-04-29,TamilNadu,TN_Madhurai_03,668,212
+2026-04-29,TamilNadu,TN_Salem_04,369,168
+2026-04-29,Karnataka,Ka_Ban_01,649,90
+2026-04-29,Karnataka,Ka_Mys_02,558,124
+2026-04-29,Karnataka,Ka_Hub_03,676,243
+2026-04-29,Karnataka,Ka_Blgm_04,324,93
+2026-04-29,Karnataka,Ka_Bjp_05,525,238
+2026-04-29,Maharashtra,Mh_Mumbai_01,488,99
+2026-04-29,Maharashtra,Mh_Pune_02,616,200
+2026-04-29,Goa,Goa_Panaji_01,496,218
+2026-04-29,Telangana,Tel_Hyd_01,623,172
+2026-04-29,Telangana,Tel_Warangal_02,359,235
+2026-04-29,Anadra Pradesh,AP_Vishak Patna_01,382,129
+2026-04-29,Anadra Pradesh,AP_Vijaywad_02,401,210
+2026-04-29,Anadra Pradesh,AP_Guntur_03,246,198
+2026-04-29,TamilNadu,TN_Chennai_01,602,105
+2026-04-30,TamilNadu,TN_Coimbathore_02,507,124
+2026-04-30,TamilNadu,TN_Madhurai_03,275,224
+2026-04-30,TamilNadu,TN_Salem_04,636,108
+2026-04-30,Karnataka,Ka_Ban_01,364,237
+2026-04-30,Karnataka,Ka_Mys_02,638,177
+2026-04-30,Karnataka,Ka_Hub_03,613,210
+2026-04-30,Karnataka,Ka_Blgm_04,395,232
+2026-04-30,Karnataka,Ka_Bjp_05,265,201
+2026-04-30,Maharashtra,Mh_Mumbai_01,660,195
+2026-04-30,Maharashtra,Mh_Pune_02,228,221
+2026-04-30,Goa,Goa_Panaji_01,622,102
+2026-04-30,Telangana,Tel_Hyd_01,613,234
+2026-04-30,Telangana,Tel_Warangal_02,450,250
+2026-04-30,Anadra Pradesh,AP_Vishak Patna_01,448,151
+2026-04-30,Anadra Pradesh,AP_Vijaywad_02,536,92
+2026-04-30,Anadra Pradesh,AP_Guntur_03,404,248
+2026-04-30,TamilNadu,TN_Chennai_01,427,146
+2026-05-01,TamilNadu,TN_Coimbathore_02,386,141
+2026-05-01,TamilNadu,TN_Madhurai_03,300,241
+2026-05-01,TamilNadu,TN_Salem_04,332,213
+2026-05-01,Karnataka,Ka_Ban_01,327,129
+2026-05-01,Karnataka,Ka_Mys_02,286,160
+2026-05-01,Karnataka,Ka_Hub_03,196,147
+2026-05-01,Karnataka,Ka_Blgm_04,644,130
+2026-05-01,Karnataka,Ka_Bjp_05,418,221
+2026-05-01,Maharashtra,Mh_Mumbai_01,572,181
+2026-05-01,Maharashtra,Mh_Pune_02,202,159
+2026-05-01,Goa,Goa_Panaji_01,413,175
+2026-05-01,Telangana,Tel_Hyd_01,250,133
+2026-05-01,Telangana,Tel_Warangal_02,603,156
+2026-05-01,Anadra Pradesh,AP_Vishak Patna_01,331,127
+2026-05-01,Anadra Pradesh,AP_Vijaywad_02,311,206
+2026-05-01,Anadra Pradesh,AP_Guntur_03,397,248
+2026-05-01,TamilNadu,TN_Chennai_01,231,231
+2026-05-02,TamilNadu,TN_Coimbathore_02,531,102
+2026-05-02,TamilNadu,TN_Madhurai_03,544,246
+2026-05-02,TamilNadu,TN_Salem_04,579,214
+2026-05-02,Karnataka,Ka_Ban_01,363,157
+2026-05-02,Karnataka,Ka_Mys_02,411,92
+2026-05-02,Karnataka,Ka_Hub_03,294,99
+2026-05-02,Karnataka,Ka_Blgm_04,242,138
+2026-05-02,Karnataka,Ka_Bjp_05,654,93
+2026-05-02,Maharashtra,Mh_Mumbai_01,347,221
+2026-05-02,Maharashtra,Mh_Pune_02,642,157
+2026-05-02,Goa,Goa_Panaji_01,548,224
+2026-05-02,Telangana,Tel_Hyd_01,566,151
+2026-05-02,Telangana,Tel_Warangal_02,418,243
+2026-05-02,Anadra Pradesh,AP_Vishak Patna_01,226,92
+2026-05-02,Anadra Pradesh,AP_Vijaywad_02,314,247
+2026-05-02,Anadra Pradesh,AP_Guntur_03,454,120
+2026-05-02,TamilNadu,TN_Chennai_01,213,216
+2026-05-03,TamilNadu,TN_Coimbathore_02,441,142
+2026-05-03,TamilNadu,TN_Madhurai_03,211,134
+2026-05-03,TamilNadu,TN_Salem_04,490,166
+2026-05-03,Karnataka,Ka_Ban_01,334,154
+2026-05-03,Karnataka,Ka_Mys_02,349,195
+2026-05-03,Karnataka,Ka_Hub_03,317,193
+2026-05-03,Karnataka,Ka_Blgm_04,436,108
+2026-05-03,Karnataka,Ka_Bjp_05,294,221
+2026-05-03,Maharashtra,Mh_Mumbai_01,620,123
+2026-05-03,Maharashtra,Mh_Pune_02,520,195
+2026-05-03,Goa,Goa_Panaji_01,359,201
+2026-05-03,Telangana,Tel_Hyd_01,380,99
+2026-05-03,Telangana,Tel_Warangal_02,653,223
+2026-05-03,Anadra Pradesh,AP_Vishak Patna_01,357,217
+2026-05-03,Anadra Pradesh,AP_Vijaywad_02,456,188
+2026-05-03,Anadra Pradesh,AP_Guntur_03,229,246
+2026-05-03,TamilNadu,TN_Chennai_01,460,180
+2026-05-04,TamilNadu,TN_Coimbathore_02,213,126
+2026-05-04,TamilNadu,TN_Madhurai_03,325,185
+2026-05-04,TamilNadu,TN_Salem_04,257,167
+2026-05-04,Karnataka,Ka_Ban_01,299,182
+2026-05-04,Karnataka,Ka_Mys_02,550,97
+2026-05-04,Karnataka,Ka_Hub_03,300,121
+2026-05-04,Karnataka,Ka_Blgm_04,194,229
+2026-05-04,Karnataka,Ka_Bjp_05,385,245
+2026-05-04,Maharashtra,Mh_Mumbai_01,351,183
+2026-05-04,Maharashtra,Mh_Pune_02,240,139
+2026-05-04,Goa,Goa_Panaji_01,656,132
+2026-05-04,Telangana,Tel_Hyd_01,510,120
+2026-05-04,Telangana,Tel_Warangal_02,366,111
+2026-05-04,Anadra Pradesh,AP_Vishak Patna_01,644,218
+2026-05-04,Anadra Pradesh,AP_Vijaywad_02,385,140
+2026-05-04,Anadra Pradesh,AP_Guntur_03,288,203
+2026-05-04,TamilNadu,TN_Chennai_01,567,101
+2026-05-05,TamilNadu,TN_Coimbathore_02,315,186
+2026-05-05,TamilNadu,TN_Madhurai_03,536,102
+2026-05-05,TamilNadu,TN_Salem_04,548,235
+2026-05-05,Karnataka,Ka_Ban_01,640,126
+2026-05-05,Karnataka,Ka_Mys_02,564,161
+2026-05-05,Karnataka,Ka_Hub_03,211,163
+2026-05-05,Karnataka,Ka_Blgm_04,348,190
+2026-05-05,Karnataka,Ka_Bjp_05,488,172
+2026-05-05,Maharashtra,Mh_Mumbai_01,271,151
+2026-05-05,Maharashtra,Mh_Pune_02,229,239
+2026-05-05,Goa,Goa_Panaji_01,285,193
+2026-05-05,Telangana,Tel_Hyd_01,540,228
+2026-05-05,Telangana,Tel_Warangal_02,523,197
+2026-05-05,Anadra Pradesh,AP_Vishak Patna_01,490,219
+2026-05-05,Anadra Pradesh,AP_Vijaywad_02,555,230
+2026-05-05,Anadra Pradesh,AP_Guntur_03,314,183
+2026-05-05,TamilNadu,TN_Chennai_01,272,113
+2026-05-06,TamilNadu,TN_Coimbathore_02,221,185
+2026-05-06,TamilNadu,TN_Madhurai_03,315,231
+2026-05-06,TamilNadu,TN_Salem_04,583,214
+2026-05-06,Karnataka,Ka_Ban_01,345,197
+2026-05-06,Karnataka,Ka_Mys_02,529,110
+2026-05-06,Karnataka,Ka_Hub_03,211,217
+2026-05-06,Karnataka,Ka_Blgm_04,320,96
+2026-05-06,Karnataka,Ka_Bjp_05,285,235
+2026-05-06,Maharashtra,Mh_Mumbai_01,430,239
+2026-05-06,Maharashtra,Mh_Pune_02,536,122
+2026-05-06,Goa,Goa_Panaji_01,190,246
+2026-05-06,Telangana,Tel_Hyd_01,249,92
+2026-05-06,Telangana,Tel_Warangal_02,378,133
+2026-05-06,Anadra Pradesh,AP_Vishak Patna_01,520,194
+2026-05-06,Anadra Pradesh,AP_Vijaywad_02,493,159
+2026-05-06,Anadra Pradesh,AP_Guntur_03,495,196
+2026-05-06,TamilNadu,TN_Chennai_01,263,177
+2026-05-07,TamilNadu,TN_Coimbathore_02,626,198
+2026-05-07,TamilNadu,TN_Madhurai_03,570,133
+2026-05-07,TamilNadu,TN_Salem_04,501,148
+2026-05-07,Karnataka,Ka_Ban_01,353,112
+2026-05-07,Karnataka,Ka_Mys_02,335,232
+2026-05-07,Karnataka,Ka_Hub_03,330,175
+2026-05-07,Karnataka,Ka_Blgm_04,320,108
+2026-05-07,Karnataka,Ka_Bjp_05,415,126
+2026-05-07,Maharashtra,Mh_Mumbai_01,418,167
+2026-05-07,Maharashtra,Mh_Pune_02,387,135
+2026-05-07,Goa,Goa_Panaji_01,559,105
+2026-05-07,Telangana,Tel_Hyd_01,421,131
+2026-05-07,Telangana,Tel_Warangal_02,225,122
+2026-05-07,Anadra Pradesh,AP_Vishak Patna_01,342,168
+2026-05-07,Anadra Pradesh,AP_Vijaywad_02,499,231
+2026-05-07,Anadra Pradesh,AP_Guntur_03,267,120
+2026-05-07,TamilNadu,TN_Chennai_01,210,147
+2026-05-08,TamilNadu,TN_Coimbathore_02,378,173
+2026-05-08,TamilNadu,TN_Madhurai_03,629,157
+2026-05-08,TamilNadu,TN_Salem_04,389,213
+2026-05-08,Karnataka,Ka_Ban_01,283,232
+2026-05-08,Karnataka,Ka_Mys_02,636,226
+2026-05-08,Karnataka,Ka_Hub_03,272,199
+2026-05-08,Karnataka,Ka_Blgm_04,419,110
+2026-05-08,Karnataka,Ka_Bjp_05,544,218
+2026-05-08,Maharashtra,Mh_Mumbai_01,300,115
+2026-05-08,Maharashtra,Mh_Pune_02,474,102
+2026-05-08,Goa,Goa_Panaji_01,497,175
+2026-05-08,Telangana,Tel_Hyd_01,400,123
+2026-05-08,Telangana,Tel_Warangal_02,270,186
+2026-05-08,Anadra Pradesh,AP_Vishak Patna_01,282,136
+2026-05-08,Anadra Pradesh,AP_Vijaywad_02,295,146
+2026-05-08,Anadra Pradesh,AP_Guntur_03,486,155
+2026-05-08,TamilNadu,TN_Chennai_01,547,120
+2026-05-09,TamilNadu,TN_Coimbathore_02,315,132
+2026-05-09,TamilNadu,TN_Madhurai_03,480,169
+2026-05-09,TamilNadu,TN_Salem_04,614,98
+2026-05-09,Karnataka,Ka_Ban_01,651,114
+2026-05-09,Karnataka,Ka_Mys_02,447,130
+2026-05-09,Karnataka,Ka_Hub_03,315,243
+2026-05-09,Karnataka,Ka_Blgm_04,635,164
+2026-05-09,Karnataka,Ka_Bjp_05,455,199
+2026-05-09,Maharashtra,Mh_Mumbai_01,503,135
+2026-05-09,Maharashtra,Mh_Pune_02,622,136
+2026-05-09,Goa,Goa_Panaji_01,428,198
+2026-05-09,Telangana,Tel_Hyd_01,437,248
+2026-05-09,Telangana,Tel_Warangal_02,446,206
+2026-05-09,Anadra Pradesh,AP_Vishak Patna_01,303,104
+2026-05-09,Anadra Pradesh,AP_Vijaywad_02,485,233
+2026-05-09,Anadra Pradesh,AP_Guntur_03,582,243
+2026-05-09,TamilNadu,TN_Chennai_01,248,137
+2026-05-10,TamilNadu,TN_Coimbathore_02,354,141
+2026-05-10,TamilNadu,TN_Madhurai_03,246,128
+2026-05-10,TamilNadu,TN_Salem_04,564,214
+2026-05-10,Karnataka,Ka_Ban_01,530,246
+2026-05-10,Karnataka,Ka_Mys_02,513,179
+2026-05-10,Karnataka,Ka_Hub_03,365,105
+2026-05-10,Karnataka,Ka_Blgm_04,192,90
+2026-05-10,Karnataka,Ka_Bjp_05,256,149
+2026-05-10,Maharashtra,Mh_Mumbai_01,349,108
+2026-05-10,Maharashtra,Mh_Pune_02,296,199
+2026-05-10,Goa,Goa_Panaji_01,584,211
+2026-05-10,Telangana,Tel_Hyd_01,236,110
+2026-05-10,Telangana,Tel_Warangal_02,395,108
+2026-05-10,Anadra Pradesh,AP_Vishak Patna_01,348,206
+2026-05-10,Anadra Pradesh,AP_Vijaywad_02,199,145
+2026-05-10,Anadra Pradesh,AP_Guntur_03,449,246
+2026-05-10,TamilNadu,TN_Chennai_01,415,250
+2026-05-11,TamilNadu,TN_Coimbathore_02,408,215
+2026-05-11,TamilNadu,TN_Madhurai_03,473,246
+2026-05-11,TamilNadu,TN_Salem_04,374,217
+2026-05-11,Karnataka,Ka_Ban_01,461,188
+2026-05-11,Karnataka,Ka_Mys_02,225,92
+2026-05-11,Karnataka,Ka_Hub_03,293,199
+2026-05-11,Karnataka,Ka_Blgm_04,527,221
+2026-05-11,Karnataka,Ka_Bjp_05,228,107
+2026-05-11,Maharashtra,Mh_Mumbai_01,286,229
+2026-05-11,Maharashtra,Mh_Pune_02,501,182
+2026-05-11,Goa,Goa_Panaji_01,222,102
+2026-05-11,Telangana,Tel_Hyd_01,469,243
+2026-05-11,Telangana,Tel_Warangal_02,675,135
+2026-05-11,Anadra Pradesh,AP_Vishak Patna_01,191,124
+2026-05-11,Anadra Pradesh,AP_Vijaywad_02,642,156
+2026-05-11,Anadra Pradesh,AP_Guntur_03,639,180
+2026-05-11,TamilNadu,TN_Chennai_01,634,117
+2026-05-12,TamilNadu,TN_Coimbathore_02,657,147
+2026-05-12,TamilNadu,TN_Madhurai_03,297,130
+2026-05-12,TamilNadu,TN_Salem_04,659,189
+2026-05-12,Karnataka,Ka_Ban_01,538,230
+2026-05-12,Karnataka,Ka_Mys_02,381,134
+2026-05-12,Karnataka,Ka_Hub_03,669,235
+2026-05-12,Karnataka,Ka_Blgm_04,371,99
+2026-05-12,Karnataka,Ka_Bjp_05,599,105
+2026-05-12,Maharashtra,Mh_Mumbai_01,421,114
+2026-05-12,Maharashtra,Mh_Pune_02,675,220
+2026-05-12,Goa,Goa_Panaji_01,334,210
+2026-05-12,Telangana,Tel_Hyd_01,406,158
+2026-05-12,Telangana,Tel_Warangal_02,603,220
+2026-05-12,Anadra Pradesh,AP_Vishak Patna_01,676,173
+2026-05-12,Anadra Pradesh,AP_Vijaywad_02,568,163
+2026-05-12,Anadra Pradesh,AP_Guntur_03,524,228
+2026-05-12,TamilNadu,TN_Chennai_01,397,162
+2026-05-13,TamilNadu,TN_Coimbathore_02,393,101
+2026-05-13,TamilNadu,TN_Madhurai_03,559,135
+2026-05-13,TamilNadu,TN_Salem_04,200,110
+2026-05-13,Karnataka,Ka_Ban_01,287,148
+2026-05-13,Karnataka,Ka_Mys_02,551,103
+2026-05-13,Karnataka,Ka_Hub_03,222,125
+2026-05-13,Karnataka,Ka_Blgm_04,403,220
+2026-05-13,Karnataka,Ka_Bjp_05,643,243
+2026-05-13,Maharashtra,Mh_Mumbai_01,440,156
+2026-05-13,Maharashtra,Mh_Pune_02,271,206
+2026-05-13,Goa,Goa_Panaji_01,579,177
+2026-05-13,Telangana,Tel_Hyd_01,420,126
+2026-05-13,Telangana,Tel_Warangal_02,346,204
+2026-05-13,Anadra Pradesh,AP_Vishak Patna_01,649,197
+2026-05-13,Anadra Pradesh,AP_Vijaywad_02,487,196
+2026-05-13,Anadra Pradesh,AP_Guntur_03,371,236
+2026-05-13,TamilNadu,TN_Chennai_01,585,120
+2026-05-14,TamilNadu,TN_Coimbathore_02,242,132
+2026-05-14,TamilNadu,TN_Madhurai_03,473,186
+2026-05-14,TamilNadu,TN_Salem_04,373,148
+2026-05-14,Karnataka,Ka_Ban_01,616,230
+2026-05-14,Karnataka,Ka_Mys_02,658,192
+2026-05-14,Karnataka,Ka_Hub_03,549,215
+2026-05-14,Karnataka,Ka_Blgm_04,465,240
+2026-05-14,Karnataka,Ka_Bjp_05,198,184
+2026-05-14,Maharashtra,Mh_Mumbai_01,434,166
+2026-05-14,Maharashtra,Mh_Pune_02,596,92
+2026-05-14,Goa,Goa_Panaji_01,350,213
+2026-05-14,Telangana,Tel_Hyd_01,479,143
+2026-05-14,Telangana,Tel_Warangal_02,548,107
+2026-05-14,Anadra Pradesh,AP_Vishak Patna_01,611,133
+2026-05-14,Anadra Pradesh,AP_Vijaywad_02,670,122
+2026-05-14,Anadra Pradesh,AP_Guntur_03,609,230
+2026-05-14,TamilNadu,TN_Chennai_01,322,121
+2026-05-15,TamilNadu,TN_Coimbathore_02,216,170
+2026-05-15,TamilNadu,TN_Madhurai_03,278,206
+2026-05-15,TamilNadu,TN_Salem_04,526,217
+2026-05-15,Karnataka,Ka_Ban_01,514,244
+2026-05-15,Karnataka,Ka_Mys_02,515,126
+2026-05-15,Karnataka,Ka_Hub_03,550,163
+2026-05-15,Karnataka,Ka_Blgm_04,352,216
+2026-05-15,Karnataka,Ka_Bjp_05,272,170
+2026-05-15,Maharashtra,Mh_Mumbai_01,616,171
+2026-05-15,Maharashtra,Mh_Pune_02,542,194
+2026-05-15,Goa,Goa_Panaji_01,314,107
+2026-05-15,Telangana,Tel_Hyd_01,203,145
+2026-05-15,Telangana,Tel_Warangal_02,214,92
+2026-05-15,Anadra Pradesh,AP_Vishak Patna_01,358,98
+2026-05-15,Anadra Pradesh,AP_Vijaywad_02,476,116
+2026-05-15,Anadra Pradesh,AP_Guntur_03,424,169
+2026-05-15,TamilNadu,TN_Chennai_01,252,115
+2026-05-16,TamilNadu,TN_Coimbathore_02,488,124
+2026-05-16,TamilNadu,TN_Madhurai_03,649,237
+2026-05-16,TamilNadu,TN_Salem_04,347,200
+2026-05-16,Karnataka,Ka_Ban_01,606,182
+2026-05-16,Karnataka,Ka_Mys_02,225,208
+2026-05-16,Karnataka,Ka_Hub_03,433,242
+2026-05-16,Karnataka,Ka_Blgm_04,627,200
+2026-05-16,Karnataka,Ka_Bjp_05,572,169
+2026-05-16,Maharashtra,Mh_Mumbai_01,341,108
+2026-05-16,Maharashtra,Mh_Pune_02,614,241
+2026-05-16,Goa,Goa_Panaji_01,398,109
+2026-05-16,Telangana,Tel_Hyd_01,648,242
+2026-05-16,Telangana,Tel_Warangal_02,431,199
+2026-05-16,Anadra Pradesh,AP_Vishak Patna_01,467,173
+2026-05-16,Anadra Pradesh,AP_Vijaywad_02,408,236
+2026-05-16,Anadra Pradesh,AP_Guntur_03,645,124
+2026-05-16,TamilNadu,TN_Chennai_01,249,150
+2026-05-17,TamilNadu,TN_Coimbathore_02,533,163
+2026-05-17,TamilNadu,TN_Madhurai_03,530,105
+2026-05-17,TamilNadu,TN_Salem_04,259,220
+2026-05-17,Karnataka,Ka_Ban_01,397,97
+2026-05-17,Karnataka,Ka_Mys_02,393,241
+2026-05-17,Karnataka,Ka_Hub_03,443,200
+2026-05-17,Karnataka,Ka_Blgm_04,261,206
+2026-05-17,Karnataka,Ka_Bjp_05,660,100
+2026-05-17,Maharashtra,Mh_Mumbai_01,624,164
+2026-05-17,Maharashtra,Mh_Pune_02,257,133
+2026-05-17,Goa,Goa_Panaji_01,301,215
+2026-05-17,Telangana,Tel_Hyd_01,524,225
+2026-05-17,Telangana,Tel_Warangal_02,655,134
+2026-05-17,Anadra Pradesh,AP_Vishak Patna_01,194,207
+2026-05-17,Anadra Pradesh,AP_Vijaywad_02,277,242
+2026-05-17,Anadra Pradesh,AP_Guntur_03,316,95
+2026-05-17,TamilNadu,TN_Chennai_01,549,123
+2026-05-18,TamilNadu,TN_Coimbathore_02,342,248
+2026-05-18,TamilNadu,TN_Madhurai_03,524,138
+2026-05-18,TamilNadu,TN_Salem_04,312,91
+2026-05-18,Karnataka,Ka_Ban_01,491,182
+2026-05-18,Karnataka,Ka_Mys_02,263,236
+2026-05-18,Karnataka,Ka_Hub_03,228,194
+2026-05-18,Karnataka,Ka_Blgm_04,330,164
+2026-05-18,Karnataka,Ka_Bjp_05,487,245
+2026-05-18,Maharashtra,Mh_Mumbai_01,324,172
+2026-05-18,Maharashtra,Mh_Pune_02,385,164
+2026-05-18,Goa,Goa_Panaji_01,618,146
+2026-05-18,Telangana,Tel_Hyd_01,360,110
+2026-05-18,Telangana,Tel_Warangal_02,245,166
+2026-05-18,Anadra Pradesh,AP_Vishak Patna_01,230,133
+2026-05-18,Anadra Pradesh,AP_Vijaywad_02,256,119
+2026-05-18,Anadra Pradesh,AP_Guntur_03,649,157
+2026-05-18,TamilNadu,TN_Chennai_01,664,144
+2026-05-19,TamilNadu,TN_Coimbathore_02,383,124
+2026-05-19,TamilNadu,TN_Madhurai_03,340,158
+2026-05-19,TamilNadu,TN_Salem_04,351,158
+2026-05-19,Karnataka,Ka_Ban_01,248,235
+2026-05-19,Karnataka,Ka_Mys_02,440,201
+2026-05-19,Karnataka,Ka_Hub_03,466,162
+2026-05-19,Karnataka,Ka_Blgm_04,330,226
+2026-05-19,Karnataka,Ka_Bjp_05,263,172
+2026-05-19,Maharashtra,Mh_Mumbai_01,343,157
+2026-05-19,Maharashtra,Mh_Pune_02,260,204
+2026-05-19,Goa,Goa_Panaji_01,277,192
+2026-05-19,Telangana,Tel_Hyd_01,572,227
+2026-05-19,Telangana,Tel_Warangal_02,463,111
+2026-05-19,Anadra Pradesh,AP_Vishak Patna_01,620,200
+2026-05-19,Anadra Pradesh,AP_Vijaywad_02,617,116
+2026-05-19,Anadra Pradesh,AP_Guntur_03,204,193
+2026-05-19,TamilNadu,TN_Chennai_01,565,90
+2026-05-20,TamilNadu,TN_Coimbathore_02,523,134
+2026-05-20,TamilNadu,TN_Madhurai_03,367,106
+2026-05-20,TamilNadu,TN_Salem_04,604,123
+2026-05-20,Karnataka,Ka_Ban_01,393,174
+2026-05-20,Karnataka,Ka_Mys_02,451,170
+2026-05-20,Karnataka,Ka_Hub_03,479,115
+2026-05-20,Karnataka,Ka_Blgm_04,574,117
+2026-05-20,Karnataka,Ka_Bjp_05,586,237
+2026-05-20,Maharashtra,Mh_Mumbai_01,259,179
+2026-05-20,Maharashtra,Mh_Pune_02,543,113
+2026-05-20,Goa,Goa_Panaji_01,209,97
+2026-05-20,Telangana,Tel_Hyd_01,333,250
+2026-05-20,Telangana,Tel_Warangal_02,557,205
+2026-05-20,Anadra Pradesh,AP_Vishak Patna_01,599,176
+2026-05-20,Anadra Pradesh,AP_Vijaywad_02,661,203
+2026-05-20,Anadra Pradesh,AP_Guntur_03,472,205
+2026-05-20,TamilNadu,TN_Chennai_01,247,144
+2026-05-21,TamilNadu,TN_Coimbathore_02,663,121
+2026-05-21,TamilNadu,TN_Madhurai_03,191,175
+2026-05-21,TamilNadu,TN_Salem_04,576,236
+2026-05-21,Karnataka,Ka_Ban_01,283,210
+2026-05-21,Karnataka,Ka_Mys_02,340,126
+2026-05-21,Karnataka,Ka_Hub_03,299,173
+2026-05-21,Karnataka,Ka_Blgm_04,659,108
+2026-05-21,Karnataka,Ka_Bjp_05,349,208
+2026-05-21,Maharashtra,Mh_Mumbai_01,412,94
+2026-05-21,Maharashtra,Mh_Pune_02,329,215
+2026-05-21,Goa,Goa_Panaji_01,422,138
+2026-05-21,Telangana,Tel_Hyd_01,552,237
+2026-05-21,Telangana,Tel_Warangal_02,270,127
+2026-05-21,Anadra Pradesh,AP_Vishak Patna_01,475,248
+2026-05-21,Anadra Pradesh,AP_Vijaywad_02,434,243
+2026-05-21,Anadra Pradesh,AP_Guntur_03,331,234
+2026-05-21,TamilNadu,TN_Chennai_01,300,168
+2026-05-22,TamilNadu,TN_Coimbathore_02,680,243
+2026-05-22,TamilNadu,TN_Madhurai_03,317,159
+2026-05-22,TamilNadu,TN_Salem_04,361,222
+2026-05-22,Karnataka,Ka_Ban_01,416,115
+2026-05-22,Karnataka,Ka_Mys_02,523,166
+2026-05-22,Karnataka,Ka_Hub_03,582,208
+2026-05-22,Karnataka,Ka_Blgm_04,599,129
+2026-05-22,Karnataka,Ka_Bjp_05,234,153
+2026-05-22,Maharashtra,Mh_Mumbai_01,285,96
+2026-05-22,Maharashtra,Mh_Pune_02,411,176
+2026-05-22,Goa,Goa_Panaji_01,269,207
+2026-05-22,Telangana,Tel_Hyd_01,485,94
+2026-05-22,Telangana,Tel_Warangal_02,419,124
+2026-05-22,Anadra Pradesh,AP_Vishak Patna_01,321,155
+2026-05-22,Anadra Pradesh,AP_Vijaywad_02,197,169
+2026-05-22,Anadra Pradesh,AP_Guntur_03,499,201
+2026-05-22,TamilNadu,TN_Chennai_01,650,169
+2026-05-23,TamilNadu,TN_Coimbathore_02,658,168
+2026-05-23,TamilNadu,TN_Madhurai_03,653,180
+2026-05-23,TamilNadu,TN_Salem_04,233,217
+2026-05-23,Karnataka,Ka_Ban_01,500,110
+2026-05-23,Karnataka,Ka_Mys_02,242,98
+2026-05-23,Karnataka,Ka_Hub_03,202,167
+2026-05-23,Karnataka,Ka_Blgm_04,623,220
+2026-05-23,Karnataka,Ka_Bjp_05,526,245
+2026-05-23,Maharashtra,Mh_Mumbai_01,650,116
+2026-05-23,Maharashtra,Mh_Pune_02,465,145
+2026-05-23,Goa,Goa_Panaji_01,502,178
+2026-05-23,Telangana,Tel_Hyd_01,568,143
+2026-05-23,Telangana,Tel_Warangal_02,306,242
+2026-05-23,Anadra Pradesh,AP_Vishak Patna_01,550,218
+2026-05-23,Anadra Pradesh,AP_Vijaywad_02,365,155
+2026-05-23,Anadra Pradesh,AP_Guntur_03,283,97
+2026-05-23,TamilNadu,TN_Chennai_01,396,241
+2026-05-24,TamilNadu,TN_Coimbathore_02,580,144
+2026-05-24,TamilNadu,TN_Madhurai_03,605,247
+2026-05-24,TamilNadu,TN_Salem_04,344,91
+2026-05-24,Karnataka,Ka_Ban_01,613,95
+2026-05-24,Karnataka,Ka_Mys_02,280,231
+2026-05-24,Karnataka,Ka_Hub_03,352,130
+2026-05-24,Karnataka,Ka_Blgm_04,437,217
+2026-05-24,Karnataka,Ka_Bjp_05,656,130
+2026-05-24,Maharashtra,Mh_Mumbai_01,575,135
+2026-05-24,Maharashtra,Mh_Pune_02,580,238
+2026-05-24,Goa,Goa_Panaji_01,468,193
+2026-05-24,Telangana,Tel_Hyd_01,387,130
+2026-05-24,Telangana,Tel_Warangal_02,528,222
+2026-05-24,Anadra Pradesh,AP_Vishak Patna_01,290,238
+2026-05-24,Anadra Pradesh,AP_Vijaywad_02,342,111
+2026-05-24,Anadra Pradesh,AP_Guntur_03,436,134
+2026-05-24,TamilNadu,TN_Chennai_01,497,153
+2026-05-25,TamilNadu,TN_Coimbathore_02,642,118
+2026-05-25,TamilNadu,TN_Madhurai_03,276,152
+2026-05-25,TamilNadu,TN_Salem_04,504,238
+2026-05-25,Karnataka,Ka_Ban_01,332,219
+2026-05-25,Karnataka,Ka_Mys_02,518,203
+2026-05-25,Karnataka,Ka_Hub_03,503,130
+2026-05-25,Karnataka,Ka_Blgm_04,407,131
+2026-05-25,Karnataka,Ka_Bjp_05,574,150
+2026-05-25,Maharashtra,Mh_Mumbai_01,678,227
+2026-05-25,Maharashtra,Mh_Pune_02,351,188
+2026-05-25,Goa,Goa_Panaji_01,340,97
+2026-05-25,Telangana,Tel_Hyd_01,194,126
+2026-05-25,Telangana,Tel_Warangal_02,480,160
+2026-05-25,Anadra Pradesh,AP_Vishak Patna_01,522,168
+2026-05-25,Anadra Pradesh,AP_Vijaywad_02,407,189
+2026-05-25,Anadra Pradesh,AP_Guntur_03,281,189
+2026-05-25,TamilNadu,TN_Chennai_01,549,193
+2026-05-26,TamilNadu,TN_Coimbathore_02,589,233
+2026-05-26,TamilNadu,TN_Madhurai_03,405,207
+2026-05-26,TamilNadu,TN_Salem_04,430,210
+2026-05-26,Karnataka,Ka_Ban_01,409,109
+2026-05-26,Karnataka,Ka_Mys_02,603,160
+2026-05-26,Karnataka,Ka_Hub_03,585,194
+2026-05-26,Karnataka,Ka_Blgm_04,584,244
+2026-05-26,Karnataka,Ka_Bjp_05,543,95
+2026-05-26,Maharashtra,Mh_Mumbai_01,485,175
+2026-05-26,Maharashtra,Mh_Pune_02,430,168
+2026-05-26,Goa,Goa_Panaji_01,552,128
+2026-05-26,Telangana,Tel_Hyd_01,309,189
+2026-05-26,Telangana,Tel_Warangal_02,673,164
+2026-05-26,Anadra Pradesh,AP_Vishak Patna_01,218,101
+2026-05-26,Anadra Pradesh,AP_Vijaywad_02,524,93
+2026-05-26,Anadra Pradesh,AP_Guntur_03,303,191
+2026-05-26,TamilNadu,TN_Chennai_01,240,200
+2026-05-27,TamilNadu,TN_Coimbathore_02,447,91
+2026-05-27,TamilNadu,TN_Madhurai_03,673,220
+2026-05-27,TamilNadu,TN_Salem_04,294,243
+2026-05-27,Karnataka,Ka_Ban_01,257,226
+2026-05-27,Karnataka,Ka_Mys_02,356,203
+2026-05-27,Karnataka,Ka_Hub_03,440,226
+2026-05-27,Karnataka,Ka_Blgm_04,252,113
+2026-05-27,Karnataka,Ka_Bjp_05,365,205
+2026-05-27,Maharashtra,Mh_Mumbai_01,549,240
+2026-05-27,Maharashtra,Mh_Pune_02,600,209
+2026-05-27,Goa,Goa_Panaji_01,323,188
+2026-05-27,Telangana,Tel_Hyd_01,530,134
+2026-05-27,Telangana,Tel_Warangal_02,450,237
+2026-05-27,Anadra Pradesh,AP_Vishak Patna_01,406,227
+2026-05-27,Anadra Pradesh,AP_Vijaywad_02,574,123
+2026-05-27,Anadra Pradesh,AP_Guntur_03,525,144
+2026-05-27,TamilNadu,TN_Chennai_01,265,124
+2026-05-28,TamilNadu,TN_Coimbathore_02,265,165
+2026-05-28,TamilNadu,TN_Madhurai_03,356,192
+2026-05-28,TamilNadu,TN_Salem_04,300,125
+2026-05-28,Karnataka,Ka_Ban_01,350,189
+2026-05-28,Karnataka,Ka_Mys_02,578,169
+2026-05-28,Karnataka,Ka_Hub_03,235,171
+2026-05-28,Karnataka,Ka_Blgm_04,354,152
+2026-05-28,Karnataka,Ka_Bjp_05,323,237
+2026-05-28,Maharashtra,Mh_Mumbai_01,238,119
+2026-05-28,Maharashtra,Mh_Pune_02,485,109
+2026-05-28,Goa,Goa_Panaji_01,304,97
+2026-05-28,Telangana,Tel_Hyd_01,340,196
+2026-05-28,Telangana,Tel_Warangal_02,285,216
+2026-05-28,Anadra Pradesh,AP_Vishak Patna_01,264,230
+2026-05-28,Anadra Pradesh,AP_Vijaywad_02,306,165
+2026-05-28,Anadra Pradesh,AP_Guntur_03,413,228
+2026-05-28,TamilNadu,TN_Chennai_01,585,134
+2026-05-29,TamilNadu,TN_Coimbathore_02,287,143
+2026-05-29,TamilNadu,TN_Madhurai_03,222,208
+2026-05-29,TamilNadu,TN_Salem_04,195,190
+2026-05-29,Karnataka,Ka_Ban_01,578,231
+2026-05-29,Karnataka,Ka_Mys_02,548,233
+2026-05-29,Karnataka,Ka_Hub_03,663,144
+2026-05-29,Karnataka,Ka_Blgm_04,406,188
+2026-05-29,Karnataka,Ka_Bjp_05,382,125
+2026-05-29,Maharashtra,Mh_Mumbai_01,272,191
+2026-05-29,Maharashtra,Mh_Pune_02,667,141
+2026-05-29,Goa,Goa_Panaji_01,430,137
+2026-05-29,Telangana,Tel_Hyd_01,281,191
+2026-05-29,Telangana,Tel_Warangal_02,369,195
+2026-05-29,Anadra Pradesh,AP_Vishak Patna_01,364,136
+2026-05-29,Anadra Pradesh,AP_Vijaywad_02,368,113
+2026-05-29,Anadra Pradesh,AP_Guntur_03,510,149
+2026-05-29,TamilNadu,TN_Chennai_01,418,165
+2026-05-30,TamilNadu,TN_Coimbathore_02,484,137
+2026-05-30,TamilNadu,TN_Madhurai_03,209,201
+2026-05-30,TamilNadu,TN_Salem_04,605,141
+2026-05-30,Karnataka,Ka_Ban_01,294,211
+2026-05-30,Karnataka,Ka_Mys_02,560,160
+2026-05-30,Karnataka,Ka_Hub_03,470,198
+2026-05-30,Karnataka,Ka_Blgm_04,494,219
+2026-05-30,Karnataka,Ka_Bjp_05,535,241
+2026-05-30,Maharashtra,Mh_Mumbai_01,515,135
+2026-05-30,Maharashtra,Mh_Pune_02,427,234
+2026-05-30,Goa,Goa_Panaji_01,551,234
+2026-05-30,Telangana,Tel_Hyd_01,482,153
+2026-05-30,Telangana,Tel_Warangal_02,450,132
+2026-05-30,Anadra Pradesh,AP_Vishak Patna_01,565,208
+2026-05-30,Anadra Pradesh,AP_Vijaywad_02,508,154
+2026-05-30,Anadra Pradesh,AP_Guntur_03,522,140
+2026-05-30,TamilNadu,TN_Chennai_01,314,206
+2026-05-31,TamilNadu,TN_Coimbathore_02,502,131
+2026-05-31,TamilNadu,TN_Madhurai_03,603,165
+2026-05-31,TamilNadu,TN_Salem_04,388,246
+2026-05-31,Karnataka,Ka_Ban_01,333,228
+2026-05-31,Karnataka,Ka_Mys_02,458,230
+2026-05-31,Karnataka,Ka_Hub_03,556,247
+2026-05-31,Karnataka,Ka_Blgm_04,583,132
+2026-05-31,Karnataka,Ka_Bjp_05,673,125
+2026-05-31,Maharashtra,Mh_Mumbai_01,576,203
+2026-05-31,Maharashtra,Mh_Pune_02,245,135
+2026-05-31,Goa,Goa_Panaji_01,248,186
+2026-05-31,Telangana,Tel_Hyd_01,439,146
+2026-05-31,Telangana,Tel_Warangal_02,362,220
+2026-05-31,Anadra Pradesh,AP_Vishak Patna_01,660,214
+2026-05-31,Anadra Pradesh,AP_Vijaywad_02,443,193
+2026-05-31,Anadra Pradesh,AP_Guntur_03,241,130
+2026-05-31,TamilNadu,TN_Chennai_01,382,151
+2026-06-01,TamilNadu,TN_Coimbathore_02,443,90
+2026-06-01,TamilNadu,TN_Madhurai_03,256,158
+2026-06-01,TamilNadu,TN_Salem_04,377,196
+2026-06-01,Karnataka,Ka_Ban_01,470,173
+2026-06-01,Karnataka,Ka_Mys_02,664,201
+2026-06-01,Karnataka,Ka_Hub_03,384,100
+2026-06-01,Karnataka,Ka_Blgm_04,579,244
+2026-06-01,Karnataka,Ka_Bjp_05,398,167
+2026-06-01,Maharashtra,Mh_Mumbai_01,331,118
+2026-06-01,Maharashtra,Mh_Pune_02,195,161
+2026-06-01,Goa,Goa_Panaji_01,621,213
+2026-06-01,Telangana,Tel_Hyd_01,460,195
+2026-06-01,Telangana,Tel_Warangal_02,356,235
+2026-06-01,Anadra Pradesh,AP_Vishak Patna_01,257,142
+2026-06-01,Anadra Pradesh,AP_Vijaywad_02,365,174
+2026-06-01,Anadra Pradesh,AP_Guntur_03,328,192
+2026-06-01,TamilNadu,TN_Chennai_01,646,126
+2026-06-02,TamilNadu,TN_Coimbathore_02,256,213
+2026-06-02,TamilNadu,TN_Madhurai_03,241,118
+2026-06-02,TamilNadu,TN_Salem_04,515,143
+2026-06-02,Karnataka,Ka_Ban_01,324,108
+2026-06-02,Karnataka,Ka_Mys_02,193,163
+2026-06-02,Karnataka,Ka_Hub_03,531,208
+2026-06-02,Karnataka,Ka_Blgm_04,256,203
+2026-06-02,Karnataka,Ka_Bjp_05,674,98
+2026-06-02,Maharashtra,Mh_Mumbai_01,380,153
+2026-06-02,Maharashtra,Mh_Pune_02,297,186
+2026-06-02,Goa,Goa_Panaji_01,464,191
+2026-06-02,Telangana,Tel_Hyd_01,326,145
+2026-06-02,Telangana,Tel_Warangal_02,299,202
+2026-06-02,Anadra Pradesh,AP_Vishak Patna_01,325,231
+2026-06-02,Anadra Pradesh,AP_Vijaywad_02,275,135
+2026-06-02,Anadra Pradesh,AP_Guntur_03,490,181
+2026-06-02,TamilNadu,TN_Chennai_01,537,198
+2026-06-03,TamilNadu,TN_Coimbathore_02,494,145
+2026-06-03,TamilNadu,TN_Madhurai_03,620,173
+2026-06-03,TamilNadu,TN_Salem_04,296,169
+2026-06-03,Karnataka,Ka_Ban_01,602,199
+2026-06-03,Karnataka,Ka_Mys_02,472,179
+2026-06-03,Karnataka,Ka_Hub_03,296,90
+2026-06-03,Karnataka,Ka_Blgm_04,498,240
+2026-06-03,Karnataka,Ka_Bjp_05,518,195
+2026-06-03,Maharashtra,Mh_Mumbai_01,276,95
+2026-06-03,Maharashtra,Mh_Pune_02,504,141
+2026-06-03,Goa,Goa_Panaji_01,315,236
+2026-06-03,Telangana,Tel_Hyd_01,585,190
+2026-06-03,Telangana,Tel_Warangal_02,250,249
+2026-06-03,Anadra Pradesh,AP_Vishak Patna_01,216,143
+2026-06-03,Anadra Pradesh,AP_Vijaywad_02,436,231
+2026-06-03,Anadra Pradesh,AP_Guntur_03,211,171
+2026-06-03,TamilNadu,TN_Chennai_01,323,155
+2026-06-04,TamilNadu,TN_Coimbathore_02,309,109
+2026-06-04,TamilNadu,TN_Madhurai_03,319,103
+2026-06-04,TamilNadu,TN_Salem_04,577,244
+2026-06-04,Karnataka,Ka_Ban_01,260,195
+2026-06-04,Karnataka,Ka_Mys_02,425,175
+2026-06-04,Karnataka,Ka_Hub_03,420,212
+2026-06-04,Karnataka,Ka_Blgm_04,358,204
+2026-06-04,Karnataka,Ka_Bjp_05,638,116
+2026-06-04,Maharashtra,Mh_Mumbai_01,462,131
+2026-06-04,Maharashtra,Mh_Pune_02,264,174
+2026-06-04,Goa,Goa_Panaji_01,531,187
+2026-06-04,Telangana,Tel_Hyd_01,249,158
+2026-06-04,Telangana,Tel_Warangal_02,281,151
+2026-06-04,Anadra Pradesh,AP_Vishak Patna_01,208,225
+2026-06-04,Anadra Pradesh,AP_Vijaywad_02,601,166
+2026-06-04,Anadra Pradesh,AP_Guntur_03,462,124
+2026-06-04,TamilNadu,TN_Chennai_01,534,228
+2026-06-05,TamilNadu,TN_Coimbathore_02,641,223
+2026-06-05,TamilNadu,TN_Madhurai_03,671,111
+2026-06-05,TamilNadu,TN_Salem_04,655,106
+2026-06-05,Karnataka,Ka_Ban_01,199,207
+2026-06-05,Karnataka,Ka_Mys_02,357,227
+2026-06-05,Karnataka,Ka_Hub_03,412,222
+2026-06-05,Karnataka,Ka_Blgm_04,220,101
+2026-06-05,Karnataka,Ka_Bjp_05,666,156
+2026-06-05,Maharashtra,Mh_Mumbai_01,575,156
+2026-06-05,Maharashtra,Mh_Pune_02,298,240
+2026-06-05,Goa,Goa_Panaji_01,507,160
+2026-06-05,Telangana,Tel_Hyd_01,583,154
+2026-06-05,Telangana,Tel_Warangal_02,503,193
+2026-06-05,Anadra Pradesh,AP_Vishak Patna_01,270,217
+2026-06-05,Anadra Pradesh,AP_Vijaywad_02,329,188
+2026-06-05,Anadra Pradesh,AP_Guntur_03,307,184
+2026-06-05,TamilNadu,TN_Chennai_01,609,154
+2026-06-06,TamilNadu,TN_Coimbathore_02,458,188
+2026-06-06,TamilNadu,TN_Madhurai_03,680,129
+2026-06-06,TamilNadu,TN_Salem_04,506,238
+2026-06-06,Karnataka,Ka_Ban_01,453,112
+2026-06-06,Karnataka,Ka_Mys_02,215,226
+2026-06-06,Karnataka,Ka_Hub_03,499,147
+2026-06-06,Karnataka,Ka_Blgm_04,574,198
+2026-06-06,Karnataka,Ka_Bjp_05,403,199
+2026-06-06,Maharashtra,Mh_Mumbai_01,485,247
+2026-06-06,Maharashtra,Mh_Pune_02,512,183
+2026-06-06,Goa,Goa_Panaji_01,541,229
+2026-06-06,Telangana,Tel_Hyd_01,348,232
+2026-06-06,Telangana,Tel_Warangal_02,565,241
+2026-06-06,Anadra Pradesh,AP_Vishak Patna_01,331,104
+2026-06-06,Anadra Pradesh,AP_Vijaywad_02,210,194
+2026-06-06,Anadra Pradesh,AP_Guntur_03,338,217
+2026-06-06,TamilNadu,TN_Chennai_01,677,168
+2026-06-07,TamilNadu,TN_Coimbathore_02,338,240
+2026-06-07,TamilNadu,TN_Madhurai_03,373,204
+2026-06-07,TamilNadu,TN_Salem_04,290,116
+2026-06-07,Karnataka,Ka_Ban_01,315,209
+2026-06-07,Karnataka,Ka_Mys_02,538,114
+2026-06-07,Karnataka,Ka_Hub_03,302,138
+2026-06-07,Karnataka,Ka_Blgm_04,356,231
+2026-06-07,Karnataka,Ka_Bjp_05,235,185
+2026-06-07,Maharashtra,Mh_Mumbai_01,676,141
+2026-06-07,Maharashtra,Mh_Pune_02,596,141
+2026-06-07,Goa,Goa_Panaji_01,512,166
+2026-06-07,Telangana,Tel_Hyd_01,535,123
+2026-06-07,Telangana,Tel_Warangal_02,392,147
+2026-06-07,Anadra Pradesh,AP_Vishak Patna_01,640,122
+2026-06-07,Anadra Pradesh,AP_Vijaywad_02,613,179
+2026-06-07,Anadra Pradesh,AP_Guntur_03,319,92
+2026-06-07,TamilNadu,TN_Chennai_01,498,168
+2026-06-08,TamilNadu,TN_Coimbathore_02,569,118
+2026-06-08,TamilNadu,TN_Madhurai_03,208,152
+2026-06-08,TamilNadu,TN_Salem_04,667,152
+2026-06-08,Karnataka,Ka_Ban_01,272,130
+2026-06-08,Karnataka,Ka_Mys_02,656,155
+2026-06-08,Karnataka,Ka_Hub_03,594,226
+2026-06-08,Karnataka,Ka_Blgm_04,636,91
+2026-06-08,Karnataka,Ka_Bjp_05,340,210
+2026-06-08,Maharashtra,Mh_Mumbai_01,567,237
+2026-06-08,Maharashtra,Mh_Pune_02,501,102
+2026-06-08,Goa,Goa_Panaji_01,452,213
+2026-06-08,Telangana,Tel_Hyd_01,223,207
+2026-06-08,Telangana,Tel_Warangal_02,374,107
+2026-06-08,Anadra Pradesh,AP_Vishak Patna_01,625,120
+2026-06-08,Anadra Pradesh,AP_Vijaywad_02,509,220
+2026-06-08,Anadra Pradesh,AP_Guntur_03,398,146
+2026-06-08,TamilNadu,TN_Chennai_01,401,204
+2026-06-09,TamilNadu,TN_Coimbathore_02,383,193
+2026-06-09,TamilNadu,TN_Madhurai_03,387,113
+2026-06-09,TamilNadu,TN_Salem_04,365,155
+2026-06-09,Karnataka,Ka_Ban_01,558,239
+2026-06-09,Karnataka,Ka_Mys_02,378,244
+2026-06-09,Karnataka,Ka_Hub_03,352,129
+2026-06-09,Karnataka,Ka_Blgm_04,366,117
+2026-06-09,Karnataka,Ka_Bjp_05,658,213
+2026-06-09,Maharashtra,Mh_Mumbai_01,352,122
+2026-06-09,Maharashtra,Mh_Pune_02,240,148
+2026-06-09,Goa,Goa_Panaji_01,355,188
+2026-06-09,Telangana,Tel_Hyd_01,492,178
+2026-06-09,Telangana,Tel_Warangal_02,335,211
+2026-06-09,Anadra Pradesh,AP_Vishak Patna_01,490,96
+2026-06-09,Anadra Pradesh,AP_Vijaywad_02,269,107
+2026-06-09,Anadra Pradesh,AP_Guntur_03,402,144
+2026-06-09,TamilNadu,TN_Chennai_01,413,112
+2026-06-10,TamilNadu,TN_Coimbathore_02,505,202
+2026-06-10,TamilNadu,TN_Madhurai_03,418,216
+2026-06-10,TamilNadu,TN_Salem_04,608,195
+2026-06-10,Karnataka,Ka_Ban_01,218,189
+2026-06-10,Karnataka,Ka_Mys_02,339,172
+2026-06-10,Karnataka,Ka_Hub_03,472,127
+2026-06-10,Karnataka,Ka_Blgm_04,249,191
+2026-06-10,Karnataka,Ka_Bjp_05,564,120
+2026-06-10,Maharashtra,Mh_Mumbai_01,566,107
+2026-06-10,Maharashtra,Mh_Pune_02,263,132
+2026-06-10,Goa,Goa_Panaji_01,359,139
+2026-06-10,Telangana,Tel_Hyd_01,341,195
+2026-06-10,Telangana,Tel_Warangal_02,307,221
+2026-06-10,Anadra Pradesh,AP_Vishak Patna_01,565,104
+2026-06-10,Anadra Pradesh,AP_Vijaywad_02,624,228
+2026-06-10,Anadra Pradesh,AP_Guntur_03,664,108
+2026-06-10,TamilNadu,TN_Chennai_01,447,114
+2026-06-11,TamilNadu,TN_Coimbathore_02,678,208
+2026-06-11,TamilNadu,TN_Madhurai_03,264,160
+2026-06-11,TamilNadu,TN_Salem_04,261,188
+2026-06-11,Karnataka,Ka_Ban_01,644,226
+2026-06-11,Karnataka,Ka_Mys_02,210,182
+2026-06-11,Karnataka,Ka_Hub_03,498,235
+2026-06-11,Karnataka,Ka_Blgm_04,337,200
+2026-06-11,Karnataka,Ka_Bjp_05,262,137
+2026-06-11,Maharashtra,Mh_Mumbai_01,318,203
+2026-06-11,Maharashtra,Mh_Pune_02,545,208
+2026-06-11,Goa,Goa_Panaji_01,656,92
+2026-06-11,Telangana,Tel_Hyd_01,316,179
+2026-06-11,Telangana,Tel_Warangal_02,533,207
+2026-06-11,Anadra Pradesh,AP_Vishak Patna_01,563,225
+2026-06-11,Anadra Pradesh,AP_Vijaywad_02,442,118
+2026-06-11,Anadra Pradesh,AP_Guntur_03,360,166
+2026-06-11,TamilNadu,TN_Chennai_01,543,128
+2026-06-12,TamilNadu,TN_Coimbathore_02,337,140
+2026-06-12,TamilNadu,TN_Madhurai_03,379,131
+2026-06-12,TamilNadu,TN_Salem_04,517,192
+2026-06-12,Karnataka,Ka_Ban_01,673,200
+2026-06-12,Karnataka,Ka_Mys_02,604,188
+2026-06-12,Karnataka,Ka_Hub_03,679,141
+2026-06-12,Karnataka,Ka_Blgm_04,604,155
+2026-06-12,Karnataka,Ka_Bjp_05,598,199
+2026-06-12,Maharashtra,Mh_Mumbai_01,489,159
+2026-06-12,Maharashtra,Mh_Pune_02,598,110
+2026-06-12,Goa,Goa_Panaji_01,486,105
+2026-06-12,Telangana,Tel_Hyd_01,434,210
+2026-06-12,Telangana,Tel_Warangal_02,593,152
+2026-06-12,Anadra Pradesh,AP_Vishak Patna_01,488,236
+2026-06-12,Anadra Pradesh,AP_Vijaywad_02,657,214
+2026-06-12,Anadra Pradesh,AP_Guntur_03,516,128
+2026-06-12,TamilNadu,TN_Chennai_01,559,202
+2026-06-13,TamilNadu,TN_Coimbathore_02,490,198
+2026-06-13,TamilNadu,TN_Madhurai_03,598,156
+2026-06-13,TamilNadu,TN_Salem_04,358,246
+2026-06-13,Karnataka,Ka_Ban_01,320,120
+2026-06-13,Karnataka,Ka_Mys_02,337,224
+2026-06-13,Karnataka,Ka_Hub_03,268,152
+2026-06-13,Karnataka,Ka_Blgm_04,413,206
+2026-06-13,Karnataka,Ka_Bjp_05,662,246
+2026-06-13,Maharashtra,Mh_Mumbai_01,259,145
+2026-06-13,Maharashtra,Mh_Pune_02,219,104
+2026-06-13,Goa,Goa_Panaji_01,588,200
+2026-06-13,Telangana,Tel_Hyd_01,451,177
+2026-06-13,Telangana,Tel_Warangal_02,369,146
+2026-06-13,Anadra Pradesh,AP_Vishak Patna_01,477,151
+2026-06-13,Anadra Pradesh,AP_Vijaywad_02,513,108
+2026-06-13,Anadra Pradesh,AP_Guntur_03,549,150
+2026-06-13,TamilNadu,TN_Chennai_01,391,148
+2026-06-14,TamilNadu,TN_Coimbathore_02,642,152
+2026-06-14,TamilNadu,TN_Madhurai_03,308,204
+2026-06-14,TamilNadu,TN_Salem_04,322,194
+2026-06-14,Karnataka,Ka_Ban_01,403,226
+2026-06-14,Karnataka,Ka_Mys_02,421,215
+2026-06-14,Karnataka,Ka_Hub_03,482,204
+2026-06-14,Karnataka,Ka_Blgm_04,265,188
+2026-06-14,Karnataka,Ka_Bjp_05,383,119
+2026-06-14,Maharashtra,Mh_Mumbai_01,500,201
+2026-06-14,Maharashtra,Mh_Pune_02,639,95
+2026-06-14,Goa,Goa_Panaji_01,672,199
+2026-06-14,Telangana,Tel_Hyd_01,644,126
+2026-06-14,Telangana,Tel_Warangal_02,679,202
+2026-06-14,Anadra Pradesh,AP_Vishak Patna_01,497,167
+2026-06-14,Anadra Pradesh,AP_Vijaywad_02,374,211
+2026-06-14,Anadra Pradesh,AP_Guntur_03,572,243
+2026-06-14,TamilNadu,TN_Chennai_01,362,238
+2026-06-15,TamilNadu,TN_Coimbathore_02,361,100
+2026-06-15,TamilNadu,TN_Madhurai_03,312,197
+2026-06-15,TamilNadu,TN_Salem_04,234,208
+2026-06-15,Karnataka,Ka_Ban_01,677,158
+2026-06-15,Karnataka,Ka_Mys_02,625,158
+2026-06-15,Karnataka,Ka_Hub_03,680,244
+2026-06-15,Karnataka,Ka_Blgm_04,503,232
+2026-06-15,Karnataka,Ka_Bjp_05,654,138
+2026-06-15,Maharashtra,Mh_Mumbai_01,280,236
+2026-06-15,Maharashtra,Mh_Pune_02,604,151
+2026-06-15,Goa,Goa_Panaji_01,307,213
+2026-06-15,Telangana,Tel_Hyd_01,245,229
+2026-06-15,Telangana,Tel_Warangal_02,527,174
+2026-06-15,Anadra Pradesh,AP_Vishak Patna_01,491,199
+2026-06-15,Anadra Pradesh,AP_Vijaywad_02,608,97
+2026-06-15,Anadra Pradesh,AP_Guntur_03,598,229
+2026-06-15,TamilNadu,TN_Chennai_01,541,141
+2026-06-16,TamilNadu,TN_Coimbathore_02,383,211
+2026-06-16,TamilNadu,TN_Madhurai_03,426,231
+2026-06-16,TamilNadu,TN_Salem_04,215,188
+2026-06-16,Karnataka,Ka_Ban_01,542,245
+2026-06-16,Karnataka,Ka_Mys_02,366,151
+2026-06-16,Karnataka,Ka_Hub_03,493,126
+2026-06-16,Karnataka,Ka_Blgm_04,323,212
+2026-06-16,Karnataka,Ka_Bjp_05,516,125
+2026-06-16,Maharashtra,Mh_Mumbai_01,680,187
+2026-06-16,Maharashtra,Mh_Pune_02,300,183
+2026-06-16,Goa,Goa_Panaji_01,346,169
+2026-06-16,Telangana,Tel_Hyd_01,670,189
+2026-06-16,Telangana,Tel_Warangal_02,497,195
+2026-06-16,Anadra Pradesh,AP_Vishak Patna_01,430,139
+2026-06-16,Anadra Pradesh,AP_Vijaywad_02,626,141
+2026-06-16,Anadra Pradesh,AP_Guntur_03,611,204
+2026-06-16,TamilNadu,TN_Chennai_01,312,141
+2026-06-17,TamilNadu,TN_Coimbathore_02,274,189
+2026-06-17,TamilNadu,TN_Madhurai_03,206,178
+2026-06-17,TamilNadu,TN_Salem_04,337,217
+2026-06-17,Karnataka,Ka_Ban_01,662,233
+2026-06-17,Karnataka,Ka_Mys_02,305,180
+2026-06-17,Karnataka,Ka_Hub_03,218,231
+2026-06-17,Karnataka,Ka_Blgm_04,369,156
+2026-06-17,Karnataka,Ka_Bjp_05,499,104
+2026-06-17,Maharashtra,Mh_Mumbai_01,422,205
+2026-06-17,Maharashtra,Mh_Pune_02,610,197
+2026-06-17,Goa,Goa_Panaji_01,289,163
+2026-06-17,Telangana,Tel_Hyd_01,428,238
+2026-06-17,Telangana,Tel_Warangal_02,662,106
+2026-06-17,Anadra Pradesh,AP_Vishak Patna_01,480,198
+2026-06-17,Anadra Pradesh,AP_Vijaywad_02,425,179
+2026-06-17,Anadra Pradesh,AP_Guntur_03,515,184
+2026-06-17,TamilNadu,TN_Chennai_01,458,240
+2026-06-18,TamilNadu,TN_Coimbathore_02,613,92
+2026-06-18,TamilNadu,TN_Madhurai_03,367,236
+2026-06-18,TamilNadu,TN_Salem_04,336,95
+2026-06-18,Karnataka,Ka_Ban_01,591,113
+2026-06-18,Karnataka,Ka_Mys_02,220,235
+2026-06-18,Karnataka,Ka_Hub_03,192,169
+2026-06-18,Karnataka,Ka_Blgm_04,269,153
+2026-06-18,Karnataka,Ka_Bjp_05,610,139
+2026-06-18,Maharashtra,Mh_Mumbai_01,402,133
+2026-06-18,Maharashtra,Mh_Pune_02,623,211
+2026-06-18,Goa,Goa_Panaji_01,478,96
+2026-06-18,Telangana,Tel_Hyd_01,522,245
+2026-06-18,Telangana,Tel_Warangal_02,551,237
+2026-06-18,Anadra Pradesh,AP_Vishak Patna_01,595,190
+2026-06-18,Anadra Pradesh,AP_Vijaywad_02,544,173
+2026-06-18,Anadra Pradesh,AP_Guntur_03,290,246
+2026-06-18,TamilNadu,TN_Chennai_01,230,126
+2026-06-19,TamilNadu,TN_Coimbathore_02,334,227
+2026-06-19,TamilNadu,TN_Madhurai_03,198,236
+2026-06-19,TamilNadu,TN_Salem_04,368,159
+2026-06-19,Karnataka,Ka_Ban_01,498,250
+2026-06-19,Karnataka,Ka_Mys_02,474,168
+2026-06-19,Karnataka,Ka_Hub_03,543,153
+2026-06-19,Karnataka,Ka_Blgm_04,408,175
+2026-06-19,Karnataka,Ka_Bjp_05,302,120
+2026-06-19,Maharashtra,Mh_Mumbai_01,625,123
+2026-06-19,Maharashtra,Mh_Pune_02,607,122
+2026-06-19,Goa,Goa_Panaji_01,645,125
+2026-06-19,Telangana,Tel_Hyd_01,461,135
+2026-06-19,Telangana,Tel_Warangal_02,533,226
+2026-06-19,Anadra Pradesh,AP_Vishak Patna_01,586,154
+2026-06-19,Anadra Pradesh,AP_Vijaywad_02,387,199
+2026-06-19,Anadra Pradesh,AP_Guntur_03,370,114
+2026-06-19,TamilNadu,TN_Chennai_01,552,148
+2026-06-20,TamilNadu,TN_Coimbathore_02,476,215
+2026-06-20,TamilNadu,TN_Madhurai_03,222,133
+2026-06-20,TamilNadu,TN_Salem_04,330,236
+2026-06-20,Karnataka,Ka_Ban_01,448,102
+2026-06-20,Karnataka,Ka_Mys_02,274,219
+2026-06-20,Karnataka,Ka_Hub_03,589,192
+2026-06-20,Karnataka,Ka_Blgm_04,645,244
+2026-06-20,Karnataka,Ka_Bjp_05,432,138
+2026-06-20,Maharashtra,Mh_Mumbai_01,632,103
+2026-06-20,Maharashtra,Mh_Pune_02,319,217
+2026-06-20,Goa,Goa_Panaji_01,234,157
+2026-06-20,Telangana,Tel_Hyd_01,227,148
+2026-06-20,Telangana,Tel_Warangal_02,385,244
+2026-06-20,Anadra Pradesh,AP_Vishak Patna_01,386,139
+2026-06-20,Anadra Pradesh,AP_Vijaywad_02,381,109
+2026-06-20,Anadra Pradesh,AP_Guntur_03,313,188
+2026-06-20,TamilNadu,TN_Chennai_01,287,144
+2026-06-21,TamilNadu,TN_Coimbathore_02,570,168
+2026-06-21,TamilNadu,TN_Madhurai_03,338,175
+2026-06-21,TamilNadu,TN_Salem_04,284,152
+2026-06-21,Karnataka,Ka_Ban_01,260,172
+2026-06-21,Karnataka,Ka_Mys_02,412,210
+2026-06-21,Karnataka,Ka_Hub_03,337,180
+2026-06-21,Karnataka,Ka_Blgm_04,610,244
+2026-06-21,Karnataka,Ka_Bjp_05,568,216
+2026-06-21,Maharashtra,Mh_Mumbai_01,670,198
+2026-06-21,Maharashtra,Mh_Pune_02,309,211
+2026-06-21,Goa,Goa_Panaji_01,462,171
+2026-06-21,Telangana,Tel_Hyd_01,372,199
+2026-06-21,Telangana,Tel_Warangal_02,298,164
+2026-06-21,Anadra Pradesh,AP_Vishak Patna_01,217,95
+2026-06-21,Anadra Pradesh,AP_Vijaywad_02,439,114
+2026-06-21,Anadra Pradesh,AP_Guntur_03,356,155
+2026-06-21,TamilNadu,TN_Chennai_01,575,158
+2026-06-22,TamilNadu,TN_Coimbathore_02,562,141
+2026-06-22,TamilNadu,TN_Madhurai_03,266,208
+2026-06-22,TamilNadu,TN_Salem_04,299,116
+2026-06-22,Karnataka,Ka_Ban_01,223,193
+2026-06-22,Karnataka,Ka_Mys_02,514,153
+2026-06-22,Karnataka,Ka_Hub_03,506,181
+2026-06-22,Karnataka,Ka_Blgm_04,259,150
+2026-06-22,Karnataka,Ka_Bjp_05,660,124
+2026-06-22,Maharashtra,Mh_Mumbai_01,297,204
+2026-06-22,Maharashtra,Mh_Pune_02,618,248
+2026-06-22,Goa,Goa_Panaji_01,276,134
+2026-06-22,Telangana,Tel_Hyd_01,453,93
+2026-06-22,Telangana,Tel_Warangal_02,355,108
+2026-06-22,Anadra Pradesh,AP_Vishak Patna_01,577,130
+2026-06-22,Anadra Pradesh,AP_Vijaywad_02,544,201
+2026-06-22,Anadra Pradesh,AP_Guntur_03,209,99
+2026-06-22,TamilNadu,TN_Chennai_01,537,126
+2026-06-23,TamilNadu,TN_Coimbathore_02,403,165
+2026-06-23,TamilNadu,TN_Madhurai_03,204,95
+2026-06-23,TamilNadu,TN_Salem_04,543,217
+2026-06-23,Karnataka,Ka_Ban_01,505,224
+2026-06-23,Karnataka,Ka_Mys_02,407,151
+2026-06-23,Karnataka,Ka_Hub_03,261,135
+2026-06-23,Karnataka,Ka_Blgm_04,345,198
+2026-06-23,Karnataka,Ka_Bjp_05,306,191
+2026-06-23,Maharashtra,Mh_Mumbai_01,641,186
+2026-06-23,Maharashtra,Mh_Pune_02,311,146
+2026-06-23,Goa,Goa_Panaji_01,296,190
+2026-06-23,Telangana,Tel_Hyd_01,197,95
+2026-06-23,Telangana,Tel_Warangal_02,539,242
+2026-06-23,Anadra Pradesh,AP_Vishak Patna_01,348,225
+2026-06-23,Anadra Pradesh,AP_Vijaywad_02,464,231
+2026-06-23,Anadra Pradesh,AP_Guntur_03,418,225
+2026-06-23,TamilNadu,TN_Chennai_01,351,145
+2026-06-24,TamilNadu,TN_Coimbathore_02,233,179
+2026-06-24,TamilNadu,TN_Madhurai_03,596,91
+2026-06-24,TamilNadu,TN_Salem_04,262,117
+2026-06-24,Karnataka,Ka_Ban_01,673,218
+2026-06-24,Karnataka,Ka_Mys_02,534,186
+2026-06-24,Karnataka,Ka_Hub_03,288,94
+2026-06-24,Karnataka,Ka_Blgm_04,422,92
+2026-06-24,Karnataka,Ka_Bjp_05,495,167
+2026-06-24,Maharashtra,Mh_Mumbai_01,436,209
+2026-06-24,Maharashtra,Mh_Pune_02,314,105
+2026-06-24,Goa,Goa_Panaji_01,239,214
+2026-06-24,Telangana,Tel_Hyd_01,625,151
+2026-06-24,Telangana,Tel_Warangal_02,405,97
+2026-06-24,Anadra Pradesh,AP_Vishak Patna_01,192,180
+2026-06-24,Anadra Pradesh,AP_Vijaywad_02,207,105
+2026-06-24,Anadra Pradesh,AP_Guntur_03,573,207
+2026-06-24,TamilNadu,TN_Chennai_01,473,219
+2026-06-25,TamilNadu,TN_Coimbathore_02,626,222
+2026-06-25,TamilNadu,TN_Madhurai_03,603,174
+2026-06-25,TamilNadu,TN_Salem_04,198,153
+2026-06-25,Karnataka,Ka_Ban_01,381,156
+2026-06-25,Karnataka,Ka_Mys_02,602,229
+2026-06-25,Karnataka,Ka_Hub_03,659,237
+2026-06-25,Karnataka,Ka_Blgm_04,619,191
+2026-06-25,Karnataka,Ka_Bjp_05,625,216
+2026-06-25,Maharashtra,Mh_Mumbai_01,575,210
+2026-06-25,Maharashtra,Mh_Pune_02,375,115
+2026-06-25,Goa,Goa_Panaji_01,257,134
+2026-06-25,Telangana,Tel_Hyd_01,348,141
+2026-06-25,Telangana,Tel_Warangal_02,227,184
+2026-06-25,Anadra Pradesh,AP_Vishak Patna_01,576,163
+2026-06-25,Anadra Pradesh,AP_Vijaywad_02,267,155
+2026-06-25,Anadra Pradesh,AP_Guntur_03,387,174
+2026-06-25,TamilNadu,TN_Chennai_01,583,186
+2026-06-26,TamilNadu,TN_Coimbathore_02,539,134
+2026-06-26,TamilNadu,TN_Madhurai_03,503,167
+2026-06-26,TamilNadu,TN_Salem_04,279,151
+2026-06-26,Karnataka,Ka_Ban_01,640,186
+2026-06-26,Karnataka,Ka_Mys_02,207,172
+2026-06-26,Karnataka,Ka_Hub_03,603,134
+2026-06-26,Karnataka,Ka_Blgm_04,416,152
+2026-06-26,Karnataka,Ka_Bjp_05,540,112
+2026-06-26,Maharashtra,Mh_Mumbai_01,637,137
+2026-06-26,Maharashtra,Mh_Pune_02,221,165
+2026-06-26,Goa,Goa_Panaji_01,250,191
+2026-06-26,Telangana,Tel_Hyd_01,314,209
+2026-06-26,Telangana,Tel_Warangal_02,226,99
+2026-06-26,Anadra Pradesh,AP_Vishak Patna_01,534,183
+2026-06-26,Anadra Pradesh,AP_Vijaywad_02,392,220
+2026-06-26,Anadra Pradesh,AP_Guntur_03,434,190
+2026-06-26,TamilNadu,TN_Chennai_01,630,203
+2026-06-27,TamilNadu,TN_Coimbathore_02,489,206
+2026-06-27,TamilNadu,TN_Madhurai_03,647,113
+2026-06-27,TamilNadu,TN_Salem_04,520,178
+2026-06-27,Karnataka,Ka_Ban_01,291,129
+2026-06-27,Karnataka,Ka_Mys_02,670,112
+2026-06-27,Karnataka,Ka_Hub_03,609,119
+2026-06-27,Karnataka,Ka_Blgm_04,315,246
+2026-06-27,Karnataka,Ka_Bjp_05,247,193
+2026-06-27,Maharashtra,Mh_Mumbai_01,285,200
+2026-06-27,Maharashtra,Mh_Pune_02,205,148
+2026-06-27,Goa,Goa_Panaji_01,612,228
+2026-06-27,Telangana,Tel_Hyd_01,519,174
+2026-06-27,Telangana,Tel_Warangal_02,425,154
+2026-06-27,Anadra Pradesh,AP_Vishak Patna_01,291,213
+2026-06-27,Anadra Pradesh,AP_Vijaywad_02,318,209
+2026-06-27,Anadra Pradesh,AP_Guntur_03,200,220
+2026-06-27,TamilNadu,TN_Chennai_01,663,208
+2026-06-28,TamilNadu,TN_Coimbathore_02,305,173
+2026-06-28,TamilNadu,TN_Madhurai_03,593,122
+2026-06-28,TamilNadu,TN_Salem_04,499,183
+2026-06-28,Karnataka,Ka_Ban_01,206,168
+2026-06-28,Karnataka,Ka_Mys_02,356,193
+2026-06-28,Karnataka,Ka_Hub_03,391,223
+2026-06-28,Karnataka,Ka_Blgm_04,541,145
+2026-06-28,Karnataka,Ka_Bjp_05,190,221
+2026-06-28,Maharashtra,Mh_Mumbai_01,631,203
+2026-06-28,Maharashtra,Mh_Pune_02,625,220
+2026-06-28,Goa,Goa_Panaji_01,672,201
+2026-06-28,Telangana,Tel_Hyd_01,668,212
+2026-06-28,Telangana,Tel_Warangal_02,419,210
+2026-06-28,Anadra Pradesh,AP_Vishak Patna_01,271,212
+2026-06-28,Anadra Pradesh,AP_Vijaywad_02,589,230
+2026-06-28,Anadra Pradesh,AP_Guntur_03,323,184
+2026-06-28,TamilNadu,TN_Chennai_01,457,248
+2026-06-29,TamilNadu,TN_Coimbathore_02,224,123
+2026-06-29,TamilNadu,TN_Madhurai_03,223,204
+2026-06-29,TamilNadu,TN_Salem_04,292,167
+2026-06-29,Karnataka,Ka_Ban_01,660,240
+2026-06-29,Karnataka,Ka_Mys_02,289,129
+2026-06-29,Karnataka,Ka_Hub_03,618,137
+2026-06-29,Karnataka,Ka_Blgm_04,310,187
+2026-06-29,Karnataka,Ka_Bjp_05,649,139
+2026-06-29,Maharashtra,Mh_Mumbai_01,534,114
+2026-06-29,Maharashtra,Mh_Pune_02,500,162
+2026-06-29,Goa,Goa_Panaji_01,561,197
+2026-06-29,Telangana,Tel_Hyd_01,612,195
+2026-06-29,Telangana,Tel_Warangal_02,580,222
+2026-06-29,Anadra Pradesh,AP_Vishak Patna_01,356,180
+2026-06-29,Anadra Pradesh,AP_Vijaywad_02,339,232
+2026-06-29,Anadra Pradesh,AP_Guntur_03,264,157
+2026-06-29,TamilNadu,TN_Chennai_01,513,209
+2026-06-30,TamilNadu,TN_Coimbathore_02,647,102
+2026-06-30,TamilNadu,TN_Madhurai_03,650,113
+2026-06-30,TamilNadu,TN_Salem_04,387,197
+2026-06-30,Karnataka,Ka_Ban_01,493,221
+2026-06-30,Karnataka,Ka_Mys_02,332,131
+2026-06-30,Karnataka,Ka_Hub_03,347,246
+2026-06-30,Karnataka,Ka_Blgm_04,499,130
+2026-06-30,Karnataka,Ka_Bjp_05,342,189
+2026-06-30,Maharashtra,Mh_Mumbai_01,621,178
+2026-06-30,Maharashtra,Mh_Pune_02,571,194
+2026-06-30,Goa,Goa_Panaji_01,615,191
+2026-06-30,Telangana,Tel_Hyd_01,309,250
+2026-06-30,Telangana,Tel_Warangal_02,200,107
+2026-06-30,Anadra Pradesh,AP_Vishak Patna_01,371,114
+2026-06-30,Anadra Pradesh,AP_Vijaywad_02,473,208
+2026-06-30,Anadra Pradesh,AP_Guntur_03,283,150
+2026-06-30,TamilNadu,TN_Chennai_01,673,244
+2026-07-01,TamilNadu,TN_Coimbathore_02,349,213
+2026-07-01,TamilNadu,TN_Madhurai_03,469,124
+2026-07-01,TamilNadu,TN_Salem_04,237,162
+2026-07-01,Karnataka,Ka_Ban_01,335,204
+2026-07-01,Karnataka,Ka_Mys_02,604,171
+2026-07-01,Karnataka,Ka_Hub_03,331,200
+2026-07-01,Karnataka,Ka_Blgm_04,453,124
+2026-07-01,Karnataka,Ka_Bjp_05,536,102
+2026-07-01,Maharashtra,Mh_Mumbai_01,646,173
+2026-07-01,Maharashtra,Mh_Pune_02,202,202
+2026-07-01,Goa,Goa_Panaji_01,471,117
+2026-07-01,Telangana,Tel_Hyd_01,339,90
+2026-07-01,Telangana,Tel_Warangal_02,651,125
+2026-07-01,Anadra Pradesh,AP_Vishak Patna_01,438,149
+2026-07-01,Anadra Pradesh,AP_Vijaywad_02,597,91
+2026-07-01,Anadra Pradesh,AP_Guntur_03,199,151
+2026-07-01,TamilNadu,TN_Chennai_01,607,188
+2026-07-02,TamilNadu,TN_Coimbathore_02,588,96
+2026-07-02,TamilNadu,TN_Madhurai_03,564,107
+2026-07-02,TamilNadu,TN_Salem_04,630,185
+2026-07-02,Karnataka,Ka_Ban_01,243,164
+2026-07-02,Karnataka,Ka_Mys_02,210,225
+2026-07-02,Karnataka,Ka_Hub_03,521,118
+2026-07-02,Karnataka,Ka_Blgm_04,578,218
+2026-07-02,Karnataka,Ka_Bjp_05,217,230
+2026-07-02,Maharashtra,Mh_Mumbai_01,254,152
+2026-07-02,Maharashtra,Mh_Pune_02,472,153
+2026-07-02,Goa,Goa_Panaji_01,372,241
+2026-07-02,Telangana,Tel_Hyd_01,192,200
+2026-07-02,Telangana,Tel_Warangal_02,374,118
+2026-07-02,Anadra Pradesh,AP_Vishak Patna_01,483,185
+2026-07-02,Anadra Pradesh,AP_Vijaywad_02,638,136
+2026-07-02,Anadra Pradesh,AP_Guntur_03,353,131
+2026-07-02,TamilNadu,TN_Chennai_01,303,239
+2026-07-03,TamilNadu,TN_Coimbathore_02,257,205
+2026-07-03,TamilNadu,TN_Madhurai_03,301,240
+2026-07-03,TamilNadu,TN_Salem_04,520,231
+2026-07-03,Karnataka,Ka_Ban_01,614,98
+2026-07-03,Karnataka,Ka_Mys_02,292,182
+2026-07-03,Karnataka,Ka_Hub_03,209,120
+2026-07-03,Karnataka,Ka_Blgm_04,457,139
+2026-07-03,Karnataka,Ka_Bjp_05,549,123
+2026-07-03,Maharashtra,Mh_Mumbai_01,481,236
+2026-07-03,Maharashtra,Mh_Pune_02,398,92
+2026-07-03,Goa,Goa_Panaji_01,469,197
+2026-07-03,Telangana,Tel_Hyd_01,634,188
+2026-07-03,Telangana,Tel_Warangal_02,427,93
+2026-07-03,Anadra Pradesh,AP_Vishak Patna_01,424,186
+2026-07-03,Anadra Pradesh,AP_Vijaywad_02,600,116
+2026-07-03,Anadra Pradesh,AP_Guntur_03,264,175
+2026-07-03,TamilNadu,TN_Chennai_01,215,191
+2026-07-04,TamilNadu,TN_Coimbathore_02,228,120
+2026-07-04,TamilNadu,TN_Madhurai_03,432,156
+2026-07-04,TamilNadu,TN_Salem_04,347,202
+2026-07-04,Karnataka,Ka_Ban_01,543,93
+2026-07-04,Karnataka,Ka_Mys_02,394,215
+2026-07-04,Karnataka,Ka_Hub_03,400,149
+2026-07-04,Karnataka,Ka_Blgm_04,545,128
+2026-07-04,Karnataka,Ka_Bjp_05,467,100
+2026-07-04,Maharashtra,Mh_Mumbai_01,193,152
+2026-07-04,Maharashtra,Mh_Pune_02,641,118
+2026-07-04,Goa,Goa_Panaji_01,677,141
+2026-07-04,Telangana,Tel_Hyd_01,505,244
+2026-07-04,Telangana,Tel_Warangal_02,257,171
+2026-07-04,Anadra Pradesh,AP_Vishak Patna_01,593,134
+2026-07-04,Anadra Pradesh,AP_Vijaywad_02,539,234
+2026-07-04,Anadra Pradesh,AP_Guntur_03,301,142
+2026-07-04,TamilNadu,TN_Chennai_01,214,91
+2026-07-05,TamilNadu,TN_Coimbathore_02,335,215
+2026-07-05,TamilNadu,TN_Madhurai_03,265,131
+2026-07-05,TamilNadu,TN_Salem_04,629,127
+2026-07-05,Karnataka,Ka_Ban_01,645,126
+2026-07-05,Karnataka,Ka_Mys_02,613,231
+2026-07-05,Karnataka,Ka_Hub_03,605,101
+2026-07-05,Karnataka,Ka_Blgm_04,368,228
+2026-07-05,Karnataka,Ka_Bjp_05,399,197
+2026-07-05,Maharashtra,Mh_Mumbai_01,263,240
+2026-07-05,Maharashtra,Mh_Pune_02,658,108
+2026-07-05,Goa,Goa_Panaji_01,536,111
+2026-07-05,Telangana,Tel_Hyd_01,525,107
+2026-07-05,Telangana,Tel_Warangal_02,356,140
+2026-07-05,Anadra Pradesh,AP_Vishak Patna_01,279,153
+2026-07-05,Anadra Pradesh,AP_Vijaywad_02,400,215
+2026-07-05,Anadra Pradesh,AP_Guntur_03,561,189
+2026-07-05,TamilNadu,TN_Chennai_01,339,99
+2026-07-06,TamilNadu,TN_Coimbathore_02,633,195
+2026-07-06,TamilNadu,TN_Madhurai_03,632,214
+2026-07-06,TamilNadu,TN_Salem_04,628,169
+2026-07-06,Karnataka,Ka_Ban_01,495,147
+2026-07-06,Karnataka,Ka_Mys_02,263,238
+2026-07-06,Karnataka,Ka_Hub_03,532,149
+2026-07-06,Karnataka,Ka_Blgm_04,397,150
+2026-07-06,Karnataka,Ka_Bjp_05,481,208
+2026-07-06,Maharashtra,Mh_Mumbai_01,301,203
+2026-07-06,Maharashtra,Mh_Pune_02,360,223
+2026-07-06,Goa,Goa_Panaji_01,504,131
+2026-07-06,Telangana,Tel_Hyd_01,616,199
+2026-07-06,Telangana,Tel_Warangal_02,489,243
+2026-07-06,Anadra Pradesh,AP_Vishak Patna_01,308,135
+2026-07-06,Anadra Pradesh,AP_Vijaywad_02,397,199
+2026-07-06,Anadra Pradesh,AP_Guntur_03,661,187
+2026-07-06,TamilNadu,TN_Chennai_01,244,123
+2026-07-07,TamilNadu,TN_Coimbathore_02,488,123
+2026-07-07,TamilNadu,TN_Madhurai_03,313,236
+2026-07-07,TamilNadu,TN_Salem_04,392,240
+2026-07-07,Karnataka,Ka_Ban_01,633,205
+2026-07-07,Karnataka,Ka_Mys_02,493,210
+2026-07-07,Karnataka,Ka_Hub_03,498,233
+2026-07-07,Karnataka,Ka_Blgm_04,205,101
+2026-07-07,Karnataka,Ka_Bjp_05,455,195
+2026-07-07,Maharashtra,Mh_Mumbai_01,444,138
+2026-07-07,Maharashtra,Mh_Pune_02,272,123
+2026-07-07,Goa,Goa_Panaji_01,354,117
+2026-07-07,Telangana,Tel_Hyd_01,333,151
+2026-07-07,Telangana,Tel_Warangal_02,552,242
+2026-07-07,Anadra Pradesh,AP_Vishak Patna_01,570,122
+2026-07-07,Anadra Pradesh,AP_Vijaywad_02,361,128
+2026-07-07,Anadra Pradesh,AP_Guntur_03,530,217
+2026-07-07,TamilNadu,TN_Chennai_01,386,105
+2026-07-08,TamilNadu,TN_Coimbathore_02,598,154
+2026-07-08,TamilNadu,TN_Madhurai_03,336,107
+2026-07-08,TamilNadu,TN_Salem_04,237,226
+2026-07-08,Karnataka,Ka_Ban_01,371,148
+2026-07-08,Karnataka,Ka_Mys_02,660,197
+2026-07-08,Karnataka,Ka_Hub_03,292,179
+2026-07-08,Karnataka,Ka_Blgm_04,389,161
+2026-07-08,Karnataka,Ka_Bjp_05,232,247
+2026-07-08,Maharashtra,Mh_Mumbai_01,534,151
+2026-07-08,Maharashtra,Mh_Pune_02,598,190
+2026-07-08,Goa,Goa_Panaji_01,500,143
+2026-07-08,Telangana,Tel_Hyd_01,421,135
+2026-07-08,Telangana,Tel_Warangal_02,515,237
+2026-07-08,Anadra Pradesh,AP_Vishak Patna_01,454,152
+2026-07-08,Anadra Pradesh,AP_Vijaywad_02,456,185
+2026-07-08,Anadra Pradesh,AP_Guntur_03,213,182
+2026-07-08,TamilNadu,TN_Chennai_01,525,230
+2026-07-09,TamilNadu,TN_Coimbathore_02,256,116
+2026-07-09,TamilNadu,TN_Madhurai_03,535,132
+2026-07-09,TamilNadu,TN_Salem_04,458,218
+2026-07-09,Karnataka,Ka_Ban_01,567,121
+2026-07-09,Karnataka,Ka_Mys_02,288,173
+2026-07-09,Karnataka,Ka_Hub_03,627,147
+2026-07-09,Karnataka,Ka_Blgm_04,414,205
+2026-07-09,Karnataka,Ka_Bjp_05,494,235
+2026-07-09,Maharashtra,Mh_Mumbai_01,434,157
+2026-07-09,Maharashtra,Mh_Pune_02,192,214
+2026-07-09,Goa,Goa_Panaji_01,246,205
+2026-07-09,Telangana,Tel_Hyd_01,285,101
+2026-07-09,Telangana,Tel_Warangal_02,672,136
+2026-07-09,Anadra Pradesh,AP_Vishak Patna_01,199,213
+2026-07-09,Anadra Pradesh,AP_Vijaywad_02,378,181
+2026-07-09,Anadra Pradesh,AP_Guntur_03,441,165
+2026-07-09,TamilNadu,TN_Chennai_01,333,126
+2026-07-10,TamilNadu,TN_Coimbathore_02,357,150
+2026-07-10,TamilNadu,TN_Madhurai_03,408,109
+2026-07-10,TamilNadu,TN_Salem_04,417,235
+2026-07-10,Karnataka,Ka_Ban_01,434,235
+2026-07-10,Karnataka,Ka_Mys_02,498,187
+2026-07-10,Karnataka,Ka_Hub_03,530,248
+2026-07-10,Karnataka,Ka_Blgm_04,387,110
+2026-07-10,Karnataka,Ka_Bjp_05,310,97
+2026-07-10,Maharashtra,Mh_Mumbai_01,537,234
+2026-07-10,Maharashtra,Mh_Pune_02,379,94
+2026-07-10,Goa,Goa_Panaji_01,318,170
+2026-07-10,Telangana,Tel_Hyd_01,389,229
+2026-07-10,Telangana,Tel_Warangal_02,588,146
+2026-07-10,Anadra Pradesh,AP_Vishak Patna_01,226,240
+2026-07-10,Anadra Pradesh,AP_Vijaywad_02,656,178
+2026-07-10,Anadra Pradesh,AP_Guntur_03,469,227
+2026-07-10,TamilNadu,TN_Chennai_01,530,98
+2026-07-11,TamilNadu,TN_Coimbathore_02,231,222
+2026-07-11,TamilNadu,TN_Madhurai_03,306,133
+2026-07-11,TamilNadu,TN_Salem_04,247,129
+2026-07-11,Karnataka,Ka_Ban_01,424,108
+2026-07-11,Karnataka,Ka_Mys_02,551,176
+2026-07-11,Karnataka,Ka_Hub_03,577,226
+2026-07-11,Karnataka,Ka_Blgm_04,364,224
+2026-07-11,Karnataka,Ka_Bjp_05,472,234
+2026-07-11,Maharashtra,Mh_Mumbai_01,350,157
+2026-07-11,Maharashtra,Mh_Pune_02,646,171
+2026-07-11,Goa,Goa_Panaji_01,574,183
+2026-07-11,Telangana,Tel_Hyd_01,581,164
+2026-07-11,Telangana,Tel_Warangal_02,507,227
+2026-07-11,Anadra Pradesh,AP_Vishak Patna_01,608,141
+2026-07-11,Anadra Pradesh,AP_Vijaywad_02,223,205
+2026-07-11,Anadra Pradesh,AP_Guntur_03,679,153
+2026-07-11,TamilNadu,TN_Chennai_01,269,219
+2026-07-12,TamilNadu,TN_Coimbathore_02,288,101
+2026-07-12,TamilNadu,TN_Madhurai_03,631,156
+2026-07-12,TamilNadu,TN_Salem_04,532,158
+2026-07-12,Karnataka,Ka_Ban_01,665,226
+2026-07-12,Karnataka,Ka_Mys_02,589,137
+2026-07-12,Karnataka,Ka_Hub_03,517,157
+2026-07-12,Karnataka,Ka_Blgm_04,484,195
+2026-07-12,Karnataka,Ka_Bjp_05,331,206
+2026-07-12,Maharashtra,Mh_Mumbai_01,530,203
+2026-07-12,Maharashtra,Mh_Pune_02,430,192
+2026-07-12,Goa,Goa_Panaji_01,601,114
+2026-07-12,Telangana,Tel_Hyd_01,370,110
+2026-07-12,Telangana,Tel_Warangal_02,235,222
+2026-07-12,Anadra Pradesh,AP_Vishak Patna_01,355,116
+2026-07-12,Anadra Pradesh,AP_Vijaywad_02,601,176
+2026-07-12,Anadra Pradesh,AP_Guntur_03,461,201
+2026-07-12,TamilNadu,TN_Chennai_01,313,216
+2026-07-13,TamilNadu,TN_Coimbathore_02,618,240
+2026-07-13,TamilNadu,TN_Madhurai_03,263,235
+2026-07-13,TamilNadu,TN_Salem_04,565,213
+2026-07-13,Karnataka,Ka_Ban_01,448,107
+2026-07-13,Karnataka,Ka_Mys_02,394,241
+2026-07-13,Karnataka,Ka_Hub_03,403,161
+2026-07-13,Karnataka,Ka_Blgm_04,350,95
+2026-07-13,Karnataka,Ka_Bjp_05,577,246
+2026-07-13,Maharashtra,Mh_Mumbai_01,656,133
+2026-07-13,Maharashtra,Mh_Pune_02,362,149
+2026-07-13,Goa,Goa_Panaji_01,608,112
+2026-07-13,Telangana,Tel_Hyd_01,587,249
+2026-07-13,Telangana,Tel_Warangal_02,620,174
+2026-07-13,Anadra Pradesh,AP_Vishak Patna_01,460,153
+2026-07-13,Anadra Pradesh,AP_Vijaywad_02,204,213
+2026-07-13,Anadra Pradesh,AP_Guntur_03,566,181
+2026-07-13,TamilNadu,TN_Chennai_01,328,196
+2026-07-14,TamilNadu,TN_Coimbathore_02,541,178
+2026-07-14,TamilNadu,TN_Madhurai_03,570,220
+2026-07-14,TamilNadu,TN_Salem_04,465,135
+2026-07-14,Karnataka,Ka_Ban_01,303,249
+2026-07-14,Karnataka,Ka_Mys_02,248,178
+2026-07-14,Karnataka,Ka_Hub_03,279,93
+2026-07-14,Karnataka,Ka_Blgm_04,427,91
+2026-07-14,Karnataka,Ka_Bjp_05,504,182
+2026-07-14,Maharashtra,Mh_Mumbai_01,286,178
+2026-07-14,Maharashtra,Mh_Pune_02,383,112
+2026-07-14,Goa,Goa_Panaji_01,583,117
+2026-07-14,Telangana,Tel_Hyd_01,501,216
+2026-07-14,Telangana,Tel_Warangal_02,661,150
+2026-07-14,Anadra Pradesh,AP_Vishak Patna_01,389,159
+2026-07-14,Anadra Pradesh,AP_Vijaywad_02,355,149
+2026-07-14,Anadra Pradesh,AP_Guntur_03,289,197
+2026-07-14,TamilNadu,TN_Chennai_01,494,220
+2026-07-15,TamilNadu,TN_Coimbathore_02,537,179
+2026-07-15,TamilNadu,TN_Madhurai_03,341,91
+2026-07-15,TamilNadu,TN_Salem_04,201,109
+2026-07-15,Karnataka,Ka_Ban_01,315,137
+2026-07-15,Karnataka,Ka_Mys_02,421,184
+2026-07-15,Karnataka,Ka_Hub_03,320,100
+2026-07-15,Karnataka,Ka_Blgm_04,264,139
+2026-07-15,Karnataka,Ka_Bjp_05,601,250
+2026-07-15,Maharashtra,Mh_Mumbai_01,348,202
+2026-07-15,Maharashtra,Mh_Pune_02,649,119
+2026-07-15,Goa,Goa_Panaji_01,543,199
+2026-07-15,Telangana,Tel_Hyd_01,226,119
+2026-07-15,Telangana,Tel_Warangal_02,585,235
+2026-07-15,Anadra Pradesh,AP_Vishak Patna_01,662,160
+2026-07-15,Anadra Pradesh,AP_Vijaywad_02,608,208
+2026-07-15,Anadra Pradesh,AP_Guntur_03,662,115
+2026-07-15,TamilNadu,TN_Chennai_01,655,179
+2026-07-16,TamilNadu,TN_Coimbathore_02,495,232
+2026-07-16,TamilNadu,TN_Madhurai_03,257,212
+2026-07-16,TamilNadu,TN_Salem_04,454,113
+2026-07-16,Karnataka,Ka_Ban_01,644,206
+2026-07-16,Karnataka,Ka_Mys_02,385,186
+2026-07-16,Karnataka,Ka_Hub_03,541,249
+2026-07-16,Karnataka,Ka_Blgm_04,576,123
+2026-07-16,Karnataka,Ka_Bjp_05,443,233
+2026-07-16,Maharashtra,Mh_Mumbai_01,301,237
+2026-07-16,Maharashtra,Mh_Pune_02,395,122
+2026-07-16,Goa,Goa_Panaji_01,326,103
+2026-07-16,Telangana,Tel_Hyd_01,577,121
+2026-07-16,Telangana,Tel_Warangal_02,515,153
+2026-07-16,Anadra Pradesh,AP_Vishak Patna_01,638,140
+2026-07-16,Anadra Pradesh,AP_Vijaywad_02,559,100
+2026-07-16,Anadra Pradesh,AP_Guntur_03,354,108
+2026-07-16,TamilNadu,TN_Chennai_01,403,154
+2026-07-17,TamilNadu,TN_Coimbathore_02,347,210
+2026-07-17,TamilNadu,TN_Madhurai_03,322,120
+2026-07-17,TamilNadu,TN_Salem_04,630,167
+2026-07-17,Karnataka,Ka_Ban_01,441,119
+2026-07-17,Karnataka,Ka_Mys_02,612,114
+2026-07-17,Karnataka,Ka_Hub_03,611,213
+2026-07-17,Karnataka,Ka_Blgm_04,483,102
+2026-07-17,Karnataka,Ka_Bjp_05,469,138
+2026-07-17,Maharashtra,Mh_Mumbai_01,460,151
+2026-07-17,Maharashtra,Mh_Pune_02,513,120
+2026-07-17,Goa,Goa_Panaji_01,433,236
+2026-07-17,Telangana,Tel_Hyd_01,221,184
+2026-07-17,Telangana,Tel_Warangal_02,369,151
+2026-07-17,Anadra Pradesh,AP_Vishak Patna_01,335,106
+2026-07-17,Anadra Pradesh,AP_Vijaywad_02,488,126
+2026-07-17,Anadra Pradesh,AP_Guntur_03,374,176
+2026-07-17,TamilNadu,TN_Chennai_01,242,147
+2026-07-18,TamilNadu,TN_Coimbathore_02,346,235
+2026-07-18,TamilNadu,TN_Madhurai_03,372,219
+2026-07-18,TamilNadu,TN_Salem_04,222,174
+2026-07-18,Karnataka,Ka_Ban_01,509,120
+2026-07-18,Karnataka,Ka_Mys_02,360,117
+2026-07-18,Karnataka,Ka_Hub_03,598,109
+2026-07-18,Karnataka,Ka_Blgm_04,277,118
+2026-07-18,Karnataka,Ka_Bjp_05,605,168
+2026-07-18,Maharashtra,Mh_Mumbai_01,527,118
+2026-07-18,Maharashtra,Mh_Pune_02,503,162
+2026-07-18,Goa,Goa_Panaji_01,206,213
+2026-07-18,Telangana,Tel_Hyd_01,680,116
+2026-07-18,Telangana,Tel_Warangal_02,259,120
+2026-07-18,Anadra Pradesh,AP_Vishak Patna_01,212,235
+2026-07-18,Anadra Pradesh,AP_Vijaywad_02,542,244
+2026-07-18,Anadra Pradesh,AP_Guntur_03,363,175
+2026-07-18,TamilNadu,TN_Chennai_01,330,215
+2026-07-19,TamilNadu,TN_Coimbathore_02,474,153
+2026-07-19,TamilNadu,TN_Madhurai_03,461,163
+2026-07-19,TamilNadu,TN_Salem_04,238,186
+2026-07-19,Karnataka,Ka_Ban_01,675,246
+2026-07-19,Karnataka,Ka_Mys_02,319,192
+2026-07-19,Karnataka,Ka_Hub_03,225,143
+2026-07-19,Karnataka,Ka_Blgm_04,417,164
+2026-07-19,Karnataka,Ka_Bjp_05,526,181
+2026-07-19,Maharashtra,Mh_Mumbai_01,385,244
+2026-07-19,Maharashtra,Mh_Pune_02,322,128
+2026-07-19,Goa,Goa_Panaji_01,313,100
+2026-07-19,Telangana,Tel_Hyd_01,580,146
+2026-07-19,Telangana,Tel_Warangal_02,603,224
+2026-07-19,Anadra Pradesh,AP_Vishak Patna_01,515,129
+2026-07-19,Anadra Pradesh,AP_Vijaywad_02,357,110
+2026-07-19,Anadra Pradesh,AP_Guntur_03,665,110
+2026-07-19,TamilNadu,TN_Chennai_01,209,133
+2026-07-20,TamilNadu,TN_Coimbathore_02,264,125
+2026-07-20,TamilNadu,TN_Madhurai_03,597,127
+2026-07-20,TamilNadu,TN_Salem_04,392,221
+2026-07-20,Karnataka,Ka_Ban_01,485,123
+2026-07-20,Karnataka,Ka_Mys_02,664,93
+2026-07-20,Karnataka,Ka_Hub_03,474,249
+2026-07-20,Karnataka,Ka_Blgm_04,624,235
+2026-07-20,Karnataka,Ka_Bjp_05,386,155
+2026-07-20,Maharashtra,Mh_Mumbai_01,230,152
+2026-07-20,Maharashtra,Mh_Pune_02,333,215
+2026-07-20,Goa,Goa_Panaji_01,380,166
+2026-07-20,Telangana,Tel_Hyd_01,465,145
+2026-07-20,Telangana,Tel_Warangal_02,389,160
+2026-07-20,Anadra Pradesh,AP_Vishak Patna_01,554,146
+2026-07-20,Anadra Pradesh,AP_Vijaywad_02,638,130
+2026-07-20,Anadra Pradesh,AP_Guntur_03,607,103
+2026-07-20,TamilNadu,TN_Chennai_01,574,103
+2026-07-21,TamilNadu,TN_Coimbathore_02,256,145
+2026-07-21,TamilNadu,TN_Madhurai_03,660,199
+2026-07-21,TamilNadu,TN_Salem_04,235,100
+2026-07-21,Karnataka,Ka_Ban_01,570,200
+2026-07-21,Karnataka,Ka_Mys_02,390,168
+2026-07-21,Karnataka,Ka_Hub_03,655,222
+2026-07-21,Karnataka,Ka_Blgm_04,639,97
+2026-07-21,Karnataka,Ka_Bjp_05,473,155
+2026-07-21,Maharashtra,Mh_Mumbai_01,336,144
+2026-07-21,Maharashtra,Mh_Pune_02,506,114
+2026-07-21,Goa,Goa_Panaji_01,459,202
+2026-07-21,Telangana,Tel_Hyd_01,416,126
+2026-07-21,Telangana,Tel_Warangal_02,394,125
+2026-07-21,Anadra Pradesh,AP_Vishak Patna_01,505,138
+2026-07-21,Anadra Pradesh,AP_Vijaywad_02,288,245
+2026-07-21,Anadra Pradesh,AP_Guntur_03,291,150
+2026-07-21,TamilNadu,TN_Chennai_01,637,178
+2026-07-22,TamilNadu,TN_Coimbathore_02,311,154
+2026-07-22,TamilNadu,TN_Madhurai_03,301,90
+2026-07-22,TamilNadu,TN_Salem_04,577,210
+2026-07-22,Karnataka,Ka_Ban_01,277,224
+2026-07-22,Karnataka,Ka_Mys_02,406,222
+2026-07-22,Karnataka,Ka_Hub_03,484,102
+2026-07-22,Karnataka,Ka_Blgm_04,449,112
+2026-07-22,Karnataka,Ka_Bjp_05,575,133
+2026-07-22,Maharashtra,Mh_Mumbai_01,460,205
+2026-07-22,Maharashtra,Mh_Pune_02,222,226
+2026-07-22,Goa,Goa_Panaji_01,647,226
+2026-07-22,Telangana,Tel_Hyd_01,300,241
+2026-07-22,Telangana,Tel_Warangal_02,277,186
+2026-07-22,Anadra Pradesh,AP_Vishak Patna_01,573,125
+2026-07-22,Anadra Pradesh,AP_Vijaywad_02,397,131
+2026-07-22,Anadra Pradesh,AP_Guntur_03,268,208
+2026-07-22,TamilNadu,TN_Chennai_01,447,139
+2026-07-23,TamilNadu,TN_Coimbathore_02,526,186
+2026-07-23,TamilNadu,TN_Madhurai_03,639,175
+2026-07-23,TamilNadu,TN_Salem_04,519,181
+2026-07-23,Karnataka,Ka_Ban_01,670,189
+2026-07-23,Karnataka,Ka_Mys_02,501,246
+2026-07-23,Karnataka,Ka_Hub_03,490,179
+2026-07-23,Karnataka,Ka_Blgm_04,366,110
+2026-07-23,Karnataka,Ka_Bjp_05,458,170
+2026-07-23,Maharashtra,Mh_Mumbai_01,580,156
+2026-07-23,Maharashtra,Mh_Pune_02,597,141
+2026-07-23,Goa,Goa_Panaji_01,375,107
+2026-07-23,Telangana,Tel_Hyd_01,610,153
+2026-07-23,Telangana,Tel_Warangal_02,585,171
+2026-07-23,Anadra Pradesh,AP_Vishak Patna_01,418,141
+2026-07-23,Anadra Pradesh,AP_Vijaywad_02,199,239
+2026-07-23,Anadra Pradesh,AP_Guntur_03,498,217
+2026-07-23,TamilNadu,TN_Chennai_01,597,168
+2026-07-24,TamilNadu,TN_Coimbathore_02,513,172
+2026-07-24,TamilNadu,TN_Madhurai_03,410,150
+2026-07-24,TamilNadu,TN_Salem_04,402,96
+2026-07-24,Karnataka,Ka_Ban_01,228,139
+2026-07-24,Karnataka,Ka_Mys_02,626,162
+2026-07-24,Karnataka,Ka_Hub_03,635,229
+2026-07-24,Karnataka,Ka_Blgm_04,311,98
+2026-07-24,Karnataka,Ka_Bjp_05,384,159
+2026-07-24,Maharashtra,Mh_Mumbai_01,287,113
+2026-07-24,Maharashtra,Mh_Pune_02,323,134
+2026-07-24,Goa,Goa_Panaji_01,676,194
+2026-07-24,Telangana,Tel_Hyd_01,302,231
+2026-07-24,Telangana,Tel_Warangal_02,606,121
+2026-07-24,Anadra Pradesh,AP_Vishak Patna_01,372,115
+2026-07-24,Anadra Pradesh,AP_Vijaywad_02,321,238
+2026-07-24,Anadra Pradesh,AP_Guntur_03,242,174
+2026-07-24,TamilNadu,TN_Chennai_01,421,112
+2026-07-25,TamilNadu,TN_Coimbathore_02,669,116
+2026-07-25,TamilNadu,TN_Madhurai_03,209,220
+2026-07-25,TamilNadu,TN_Salem_04,248,218
+2026-07-25,Karnataka,Ka_Ban_01,389,174
+2026-07-25,Karnataka,Ka_Mys_02,510,154
+2026-07-25,Karnataka,Ka_Hub_03,675,107
+2026-07-25,Karnataka,Ka_Blgm_04,434,199
+2026-07-25,Karnataka,Ka_Bjp_05,675,135
+2026-07-25,Maharashtra,Mh_Mumbai_01,646,198
+2026-07-25,Maharashtra,Mh_Pune_02,560,186
+2026-07-25,Goa,Goa_Panaji_01,290,131
+2026-07-25,Telangana,Tel_Hyd_01,627,144
+2026-07-25,Telangana,Tel_Warangal_02,552,192
+2026-07-25,Anadra Pradesh,AP_Vishak Patna_01,438,171
+2026-07-25,Anadra Pradesh,AP_Vijaywad_02,438,197
+2026-07-25,Anadra Pradesh,AP_Guntur_03,564,181
+2026-07-25,TamilNadu,TN_Chennai_01,462,178
+2026-07-26,TamilNadu,TN_Coimbathore_02,308,143
+2026-07-26,TamilNadu,TN_Madhurai_03,455,232
+2026-07-26,TamilNadu,TN_Salem_04,624,200
+2026-07-26,Karnataka,Ka_Ban_01,482,140
+2026-07-26,Karnataka,Ka_Mys_02,251,163
+2026-07-26,Karnataka,Ka_Hub_03,502,140
+2026-07-26,Karnataka,Ka_Blgm_04,292,92
+2026-07-26,Karnataka,Ka_Bjp_05,619,159
+2026-07-26,Maharashtra,Mh_Mumbai_01,580,229
+2026-07-26,Maharashtra,Mh_Pune_02,281,222
+2026-07-26,Goa,Goa_Panaji_01,369,222
+2026-07-26,Telangana,Tel_Hyd_01,609,101
+2026-07-26,Telangana,Tel_Warangal_02,492,128
+2026-07-26,Anadra Pradesh,AP_Vishak Patna_01,479,188
+2026-07-26,Anadra Pradesh,AP_Vijaywad_02,200,91
+2026-07-26,Anadra Pradesh,AP_Guntur_03,313,213
+2026-07-26,TamilNadu,TN_Chennai_01,290,147
+2026-07-27,TamilNadu,TN_Coimbathore_02,472,171
+2026-07-27,TamilNadu,TN_Madhurai_03,608,209
+2026-07-27,TamilNadu,TN_Salem_04,421,165
+2026-07-27,Karnataka,Ka_Ban_01,547,126
+2026-07-27,Karnataka,Ka_Mys_02,326,127
+2026-07-27,Karnataka,Ka_Hub_03,422,189
+2026-07-27,Karnataka,Ka_Blgm_04,410,107
+2026-07-27,Karnataka,Ka_Bjp_05,557,169
+2026-07-27,Maharashtra,Mh_Mumbai_01,398,220
+2026-07-27,Maharashtra,Mh_Pune_02,571,143
+2026-07-27,Goa,Goa_Panaji_01,519,143
+2026-07-27,Telangana,Tel_Hyd_01,613,139
+2026-07-27,Telangana,Tel_Warangal_02,419,129
+2026-07-27,Anadra Pradesh,AP_Vishak Patna_01,570,167
+2026-07-27,Anadra Pradesh,AP_Vijaywad_02,591,181
+2026-07-27,Anadra Pradesh,AP_Guntur_03,380,180
+2026-07-27,TamilNadu,TN_Chennai_01,384,217
+2026-07-28,TamilNadu,TN_Coimbathore_02,501,120
+2026-07-28,TamilNadu,TN_Madhurai_03,212,191
+2026-07-28,TamilNadu,TN_Salem_04,444,98
+2026-07-28,Karnataka,Ka_Ban_01,551,190
+2026-07-28,Karnataka,Ka_Mys_02,518,237
+2026-07-28,Karnataka,Ka_Hub_03,290,100
+2026-07-28,Karnataka,Ka_Blgm_04,512,211
+2026-07-28,Karnataka,Ka_Bjp_05,280,229
+2026-07-28,Maharashtra,Mh_Mumbai_01,543,189
+2026-07-28,Maharashtra,Mh_Pune_02,480,208
+2026-07-28,Goa,Goa_Panaji_01,391,116
+2026-07-28,Telangana,Tel_Hyd_01,223,155
+2026-07-28,Telangana,Tel_Warangal_02,610,142
+2026-07-28,Anadra Pradesh,AP_Vishak Patna_01,292,162
+2026-07-28,Anadra Pradesh,AP_Vijaywad_02,465,219
+2026-07-28,Anadra Pradesh,AP_Guntur_03,280,241
+2026-07-28,TamilNadu,TN_Chennai_01,279,117
+2026-07-29,TamilNadu,TN_Coimbathore_02,252,205
+2026-07-29,TamilNadu,TN_Madhurai_03,375,189
+2026-07-29,TamilNadu,TN_Salem_04,337,203
+2026-07-29,Karnataka,Ka_Ban_01,494,214
+2026-07-29,Karnataka,Ka_Mys_02,672,127
+2026-07-29,Karnataka,Ka_Hub_03,667,187
+2026-07-29,Karnataka,Ka_Blgm_04,330,201
+2026-07-29,Karnataka,Ka_Bjp_05,530,213
+2026-07-29,Maharashtra,Mh_Mumbai_01,507,107
+2026-07-29,Maharashtra,Mh_Pune_02,288,222
+2026-07-29,Goa,Goa_Panaji_01,238,216
+2026-07-29,Telangana,Tel_Hyd_01,246,220
+2026-07-29,Telangana,Tel_Warangal_02,361,184
+2026-07-29,Anadra Pradesh,AP_Vishak Patna_01,424,132
+2026-07-29,Anadra Pradesh,AP_Vijaywad_02,456,160
+2026-07-29,Anadra Pradesh,AP_Guntur_03,602,213
+2026-07-29,TamilNadu,TN_Chennai_01,220,162
+2026-07-30,TamilNadu,TN_Coimbathore_02,523,114
+2026-07-30,TamilNadu,TN_Madhurai_03,459,172
+2026-07-30,TamilNadu,TN_Salem_04,461,101
+2026-07-30,Karnataka,Ka_Ban_01,659,246
+2026-07-30,Karnataka,Ka_Mys_02,599,116
+2026-07-30,Karnataka,Ka_Hub_03,339,107
+2026-07-30,Karnataka,Ka_Blgm_04,578,195
+2026-07-30,Karnataka,Ka_Bjp_05,349,111
+2026-07-30,Maharashtra,Mh_Mumbai_01,487,128
+2026-07-30,Maharashtra,Mh_Pune_02,270,167
+2026-07-30,Goa,Goa_Panaji_01,323,238
+2026-07-30,Telangana,Tel_Hyd_01,246,145
+2026-07-30,Telangana,Tel_Warangal_02,375,108
+2026-07-30,Anadra Pradesh,AP_Vishak Patna_01,351,146
+2026-07-30,Anadra Pradesh,AP_Vijaywad_02,675,182
+2026-07-30,Anadra Pradesh,AP_Guntur_03,429,158
+2026-07-30,TamilNadu,TN_Chennai_01,215,219
+2026-07-31,TamilNadu,TN_Coimbathore_02,437,225
+2026-07-31,TamilNadu,TN_Madhurai_03,671,142
+2026-07-31,TamilNadu,TN_Salem_04,243,227
+2026-07-31,Karnataka,Ka_Ban_01,567,124
+2026-07-31,Karnataka,Ka_Mys_02,557,199
+2026-07-31,Karnataka,Ka_Hub_03,383,123
+2026-07-31,Karnataka,Ka_Blgm_04,210,90
+2026-07-31,Karnataka,Ka_Bjp_05,366,130
+2026-07-31,Maharashtra,Mh_Mumbai_01,290,99
+2026-07-31,Maharashtra,Mh_Pune_02,523,137
+2026-07-31,Goa,Goa_Panaji_01,468,227
+2026-07-31,Telangana,Tel_Hyd_01,432,112
+2026-07-31,Telangana,Tel_Warangal_02,483,143
+2026-07-31,Anadra Pradesh,AP_Vishak Patna_01,652,185
+2026-07-31,Anadra Pradesh,AP_Vijaywad_02,411,121
+2026-07-31,Anadra Pradesh,AP_Guntur_03,420,95
+2026-07-31,TamilNadu,TN_Chennai_01,444,232
+2026-08-01,TamilNadu,TN_Coimbathore_02,659,130
+2026-08-01,TamilNadu,TN_Madhurai_03,364,170
+2026-08-01,TamilNadu,TN_Salem_04,341,192
+2026-08-01,Karnataka,Ka_Ban_01,343,233
+2026-08-01,Karnataka,Ka_Mys_02,347,232
+2026-08-01,Karnataka,Ka_Hub_03,652,115
+2026-08-01,Karnataka,Ka_Blgm_04,229,171
+2026-08-01,Karnataka,Ka_Bjp_05,260,187
+2026-08-01,Maharashtra,Mh_Mumbai_01,302,179
+2026-08-01,Maharashtra,Mh_Pune_02,263,166
+2026-08-01,Goa,Goa_Panaji_01,581,107
+2026-08-01,Telangana,Tel_Hyd_01,277,231
+2026-08-01,Telangana,Tel_Warangal_02,417,156
+2026-08-01,Anadra Pradesh,AP_Vishak Patna_01,234,199
+2026-08-01,Anadra Pradesh,AP_Vijaywad_02,371,243
+2026-08-01,Anadra Pradesh,AP_Guntur_03,465,219
+2026-08-01,TamilNadu,TN_Chennai_01,254,193
+2026-08-02,TamilNadu,TN_Coimbathore_02,394,223
+2026-08-02,TamilNadu,TN_Madhurai_03,596,146
+2026-08-02,TamilNadu,TN_Salem_04,451,153
+2026-08-02,Karnataka,Ka_Ban_01,476,127
+2026-08-02,Karnataka,Ka_Mys_02,524,110
+2026-08-02,Karnataka,Ka_Hub_03,318,217
+2026-08-02,Karnataka,Ka_Blgm_04,253,245
+2026-08-02,Karnataka,Ka_Bjp_05,509,191
+2026-08-02,Maharashtra,Mh_Mumbai_01,610,153
+2026-08-02,Maharashtra,Mh_Pune_02,545,167
+2026-08-02,Goa,Goa_Panaji_01,651,140
+2026-08-02,Telangana,Tel_Hyd_01,243,225
+2026-08-02,Telangana,Tel_Warangal_02,358,99
+2026-08-02,Anadra Pradesh,AP_Vishak Patna_01,598,118
+2026-08-02,Anadra Pradesh,AP_Vijaywad_02,265,183
+2026-08-02,Anadra Pradesh,AP_Guntur_03,559,166
+2026-08-02,TamilNadu,TN_Chennai_01,487,130
+2026-08-03,TamilNadu,TN_Coimbathore_02,490,167
+2026-08-03,TamilNadu,TN_Madhurai_03,322,152
+2026-08-03,TamilNadu,TN_Salem_04,302,99
+2026-08-03,Karnataka,Ka_Ban_01,640,169
+2026-08-03,Karnataka,Ka_Mys_02,501,109
+2026-08-03,Karnataka,Ka_Hub_03,398,110
+2026-08-03,Karnataka,Ka_Blgm_04,622,230
+2026-08-03,Karnataka,Ka_Bjp_05,558,135
+2026-08-03,Maharashtra,Mh_Mumbai_01,236,190
+2026-08-03,Maharashtra,Mh_Pune_02,442,205
+2026-08-03,Goa,Goa_Panaji_01,441,110
+2026-08-03,Telangana,Tel_Hyd_01,521,130
+2026-08-03,Telangana,Tel_Warangal_02,593,91
+2026-08-03,Anadra Pradesh,AP_Vishak Patna_01,533,109
+2026-08-03,Anadra Pradesh,AP_Vijaywad_02,497,236
+2026-08-03,Anadra Pradesh,AP_Guntur_03,271,243
+2026-08-03,TamilNadu,TN_Chennai_01,675,234
+2026-08-04,TamilNadu,TN_Coimbathore_02,663,187
+2026-08-04,TamilNadu,TN_Madhurai_03,661,246
+2026-08-04,TamilNadu,TN_Salem_04,266,239
+2026-08-04,Karnataka,Ka_Ban_01,432,221
+2026-08-04,Karnataka,Ka_Mys_02,271,176
+2026-08-04,Karnataka,Ka_Hub_03,434,246
+2026-08-04,Karnataka,Ka_Blgm_04,459,106
+2026-08-04,Karnataka,Ka_Bjp_05,420,114
+2026-08-04,Maharashtra,Mh_Mumbai_01,309,250
+2026-08-04,Maharashtra,Mh_Pune_02,678,174
+2026-08-04,Goa,Goa_Panaji_01,511,206
+2026-08-04,Telangana,Tel_Hyd_01,449,174
+2026-08-04,Telangana,Tel_Warangal_02,218,216
+2026-08-04,Anadra Pradesh,AP_Vishak Patna_01,196,222
+2026-08-04,Anadra Pradesh,AP_Vijaywad_02,497,159
+2026-08-04,Anadra Pradesh,AP_Guntur_03,197,162
+2026-08-04,TamilNadu,TN_Chennai_01,660,171
+2026-08-05,TamilNadu,TN_Coimbathore_02,308,184
+2026-08-05,TamilNadu,TN_Madhurai_03,255,91
+2026-08-05,TamilNadu,TN_Salem_04,588,226
+2026-08-05,Karnataka,Ka_Ban_01,529,127
+2026-08-05,Karnataka,Ka_Mys_02,493,136
+2026-08-05,Karnataka,Ka_Hub_03,282,183
+2026-08-05,Karnataka,Ka_Blgm_04,278,122
+2026-08-05,Karnataka,Ka_Bjp_05,269,207
+2026-08-05,Maharashtra,Mh_Mumbai_01,467,184
+2026-08-05,Maharashtra,Mh_Pune_02,649,96
+2026-08-05,Goa,Goa_Panaji_01,458,212
+2026-08-05,Telangana,Tel_Hyd_01,528,136
+2026-08-05,Telangana,Tel_Warangal_02,558,91
+2026-08-05,Anadra Pradesh,AP_Vishak Patna_01,431,102
+2026-08-05,Anadra Pradesh,AP_Vijaywad_02,578,172
+2026-08-05,Anadra Pradesh,AP_Guntur_03,415,152
+2026-08-05,TamilNadu,TN_Chennai_01,295,242
+2026-08-06,TamilNadu,TN_Coimbathore_02,518,186
+2026-08-06,TamilNadu,TN_Madhurai_03,503,133
+2026-08-06,TamilNadu,TN_Salem_04,530,189
+2026-08-06,Karnataka,Ka_Ban_01,558,231
+2026-08-06,Karnataka,Ka_Mys_02,214,94
+2026-08-06,Karnataka,Ka_Hub_03,322,138
+2026-08-06,Karnataka,Ka_Blgm_04,278,241
+2026-08-06,Karnataka,Ka_Bjp_05,209,170
+2026-08-06,Maharashtra,Mh_Mumbai_01,315,94
+2026-08-06,Maharashtra,Mh_Pune_02,648,107
+2026-08-06,Goa,Goa_Panaji_01,468,109
+2026-08-06,Telangana,Tel_Hyd_01,640,211
+2026-08-06,Telangana,Tel_Warangal_02,651,204
+2026-08-06,Anadra Pradesh,AP_Vishak Patna_01,346,230
+2026-08-06,Anadra Pradesh,AP_Vijaywad_02,471,230
+2026-08-06,Anadra Pradesh,AP_Guntur_03,260,218
+2026-08-06,TamilNadu,TN_Chennai_01,216,239
+2026-08-07,TamilNadu,TN_Coimbathore_02,396,188
+2026-08-07,TamilNadu,TN_Madhurai_03,349,250
+2026-08-07,TamilNadu,TN_Salem_04,452,140
+2026-08-07,Karnataka,Ka_Ban_01,636,114
+2026-08-07,Karnataka,Ka_Mys_02,402,152
+2026-08-07,Karnataka,Ka_Hub_03,227,97
+2026-08-07,Karnataka,Ka_Blgm_04,261,246
+2026-08-07,Karnataka,Ka_Bjp_05,650,144
+2026-08-07,Maharashtra,Mh_Mumbai_01,519,109
+2026-08-07,Maharashtra,Mh_Pune_02,417,106
+2026-08-07,Goa,Goa_Panaji_01,539,238
+2026-08-07,Telangana,Tel_Hyd_01,572,151
+2026-08-07,Telangana,Tel_Warangal_02,220,147
+2026-08-07,Anadra Pradesh,AP_Vishak Patna_01,242,220
+2026-08-07,Anadra Pradesh,AP_Vijaywad_02,654,136
+2026-08-07,Anadra Pradesh,AP_Guntur_03,618,248
+2026-08-07,TamilNadu,TN_Chennai_01,307,158
+2026-08-08,TamilNadu,TN_Coimbathore_02,470,195
+2026-08-08,TamilNadu,TN_Madhurai_03,421,138
+2026-08-08,TamilNadu,TN_Salem_04,501,95
+2026-08-08,Karnataka,Ka_Ban_01,432,169
+2026-08-08,Karnataka,Ka_Mys_02,503,169
+2026-08-08,Karnataka,Ka_Hub_03,665,136
+2026-08-08,Karnataka,Ka_Blgm_04,490,114
+2026-08-08,Karnataka,Ka_Bjp_05,556,209
+2026-08-08,Maharashtra,Mh_Mumbai_01,341,247
+2026-08-08,Maharashtra,Mh_Pune_02,369,102
+2026-08-08,Goa,Goa_Panaji_01,553,136
+2026-08-08,Telangana,Tel_Hyd_01,653,119
+2026-08-08,Telangana,Tel_Warangal_02,364,229
+2026-08-08,Anadra Pradesh,AP_Vishak Patna_01,563,175
+2026-08-08,Anadra Pradesh,AP_Vijaywad_02,600,190
+2026-08-08,Anadra Pradesh,AP_Guntur_03,350,114
+2026-08-08,TamilNadu,TN_Chennai_01,228,154
+2026-08-09,TamilNadu,TN_Coimbathore_02,550,247
+2026-08-09,TamilNadu,TN_Madhurai_03,268,243
+2026-08-09,TamilNadu,TN_Salem_04,331,178
+2026-08-09,Karnataka,Ka_Ban_01,332,216
+2026-08-09,Karnataka,Ka_Mys_02,431,184
+2026-08-09,Karnataka,Ka_Hub_03,324,124
+2026-08-09,Karnataka,Ka_Blgm_04,623,143
+2026-08-09,Karnataka,Ka_Bjp_05,419,177
+2026-08-09,Maharashtra,Mh_Mumbai_01,323,118
+2026-08-09,Maharashtra,Mh_Pune_02,611,233
+2026-08-09,Goa,Goa_Panaji_01,547,143
+2026-08-09,Telangana,Tel_Hyd_01,263,200
+2026-08-09,Telangana,Tel_Warangal_02,364,120
+2026-08-09,Anadra Pradesh,AP_Vishak Patna_01,393,213
+2026-08-09,Anadra Pradesh,AP_Vijaywad_02,252,100
+2026-08-09,Anadra Pradesh,AP_Guntur_03,560,99
+2026-08-09,TamilNadu,TN_Chennai_01,389,130
+2026-08-10,TamilNadu,TN_Coimbathore_02,464,250
+2026-08-10,TamilNadu,TN_Madhurai_03,417,129
+2026-08-10,TamilNadu,TN_Salem_04,368,99
+2026-08-10,Karnataka,Ka_Ban_01,229,206
+2026-08-10,Karnataka,Ka_Mys_02,595,202
+2026-08-10,Karnataka,Ka_Hub_03,617,113
+2026-08-10,Karnataka,Ka_Blgm_04,304,138
+2026-08-10,Karnataka,Ka_Bjp_05,284,223
+2026-08-10,Maharashtra,Mh_Mumbai_01,592,127
+2026-08-10,Maharashtra,Mh_Pune_02,644,190
+2026-08-10,Goa,Goa_Panaji_01,393,193
+2026-08-10,Telangana,Tel_Hyd_01,662,137
+2026-08-10,Telangana,Tel_Warangal_02,323,226
+2026-08-10,Anadra Pradesh,AP_Vishak Patna_01,515,144
+2026-08-10,Anadra Pradesh,AP_Vijaywad_02,622,185
+2026-08-10,Anadra Pradesh,AP_Guntur_03,333,250
+2026-08-10,TamilNadu,TN_Chennai_01,316,98
+2026-08-11,TamilNadu,TN_Coimbathore_02,443,228
+2026-08-11,TamilNadu,TN_Madhurai_03,486,99
+2026-08-11,TamilNadu,TN_Salem_04,259,184
+2026-08-11,Karnataka,Ka_Ban_01,549,126
+2026-08-11,Karnataka,Ka_Mys_02,374,110
+2026-08-11,Karnataka,Ka_Hub_03,566,238
+2026-08-11,Karnataka,Ka_Blgm_04,621,94
+2026-08-11,Karnataka,Ka_Bjp_05,364,103
+2026-08-11,Maharashtra,Mh_Mumbai_01,482,100
+2026-08-11,Maharashtra,Mh_Pune_02,303,190
+2026-08-11,Goa,Goa_Panaji_01,616,117
+2026-08-11,Telangana,Tel_Hyd_01,646,128
+2026-08-11,Telangana,Tel_Warangal_02,541,221
+2026-08-11,Anadra Pradesh,AP_Vishak Patna_01,286,118
+2026-08-11,Anadra Pradesh,AP_Vijaywad_02,197,185
+2026-08-11,Anadra Pradesh,AP_Guntur_03,660,178
+2026-08-11,TamilNadu,TN_Chennai_01,355,96
+2026-08-12,TamilNadu,TN_Coimbathore_02,281,235
+2026-08-12,TamilNadu,TN_Madhurai_03,647,248
+2026-08-12,TamilNadu,TN_Salem_04,583,246
+2026-08-12,Karnataka,Ka_Ban_01,583,219
+2026-08-12,Karnataka,Ka_Mys_02,645,231
+2026-08-12,Karnataka,Ka_Hub_03,253,190
+2026-08-12,Karnataka,Ka_Blgm_04,482,226
+2026-08-12,Karnataka,Ka_Bjp_05,322,101
+2026-08-12,Maharashtra,Mh_Mumbai_01,680,93
+2026-08-12,Maharashtra,Mh_Pune_02,607,114
+2026-08-12,Goa,Goa_Panaji_01,462,147
+2026-08-12,Telangana,Tel_Hyd_01,526,146
+2026-08-12,Telangana,Tel_Warangal_02,522,179
+2026-08-12,Anadra Pradesh,AP_Vishak Patna_01,411,125
+2026-08-12,Anadra Pradesh,AP_Vijaywad_02,389,220
+2026-08-12,Anadra Pradesh,AP_Guntur_03,585,109
+2026-08-12,TamilNadu,TN_Chennai_01,383,151
+2026-08-13,TamilNadu,TN_Coimbathore_02,281,159
+2026-08-13,TamilNadu,TN_Madhurai_03,315,103
+2026-08-13,TamilNadu,TN_Salem_04,485,96
+2026-08-13,Karnataka,Ka_Ban_01,488,206
+2026-08-13,Karnataka,Ka_Mys_02,447,209
+2026-08-13,Karnataka,Ka_Hub_03,237,237
+2026-08-13,Karnataka,Ka_Blgm_04,318,241
+2026-08-13,Karnataka,Ka_Bjp_05,675,110
+2026-08-13,Maharashtra,Mh_Mumbai_01,208,138
+2026-08-13,Maharashtra,Mh_Pune_02,334,215
+2026-08-13,Goa,Goa_Panaji_01,196,112
+2026-08-13,Telangana,Tel_Hyd_01,472,190
+2026-08-13,Telangana,Tel_Warangal_02,496,234
+2026-08-13,Anadra Pradesh,AP_Vishak Patna_01,335,202
+2026-08-13,Anadra Pradesh,AP_Vijaywad_02,528,171
+2026-08-13,Anadra Pradesh,AP_Guntur_03,346,202
+2026-08-13,TamilNadu,TN_Chennai_01,231,164
+2026-08-14,TamilNadu,TN_Coimbathore_02,305,206
+2026-08-14,TamilNadu,TN_Madhurai_03,446,145
+2026-08-14,TamilNadu,TN_Salem_04,206,143
+2026-08-14,Karnataka,Ka_Ban_01,416,96
+2026-08-14,Karnataka,Ka_Mys_02,507,190
+2026-08-14,Karnataka,Ka_Hub_03,244,115
+2026-08-14,Karnataka,Ka_Blgm_04,516,221
+2026-08-14,Karnataka,Ka_Bjp_05,428,119
+2026-08-14,Maharashtra,Mh_Mumbai_01,589,167
+2026-08-14,Maharashtra,Mh_Pune_02,671,109
+2026-08-14,Goa,Goa_Panaji_01,391,197
+2026-08-14,Telangana,Tel_Hyd_01,354,149
+2026-08-14,Telangana,Tel_Warangal_02,270,106
+2026-08-14,Anadra Pradesh,AP_Vishak Patna_01,279,158
+2026-08-14,Anadra Pradesh,AP_Vijaywad_02,207,246
+2026-08-14,Anadra Pradesh,AP_Guntur_03,342,137
+2026-08-14,TamilNadu,TN_Chennai_01,212,233
+2026-08-15,TamilNadu,TN_Coimbathore_02,446,231
+2026-08-15,TamilNadu,TN_Madhurai_03,220,246
+2026-08-15,TamilNadu,TN_Salem_04,297,222
+2026-08-15,Karnataka,Ka_Ban_01,652,180
+2026-08-15,Karnataka,Ka_Mys_02,457,153
+2026-08-15,Karnataka,Ka_Hub_03,646,115
+2026-08-15,Karnataka,Ka_Blgm_04,346,140
+2026-08-15,Karnataka,Ka_Bjp_05,440,97
+2026-08-15,Maharashtra,Mh_Mumbai_01,648,90
+2026-08-15,Maharashtra,Mh_Pune_02,225,149
+2026-08-15,Goa,Goa_Panaji_01,376,174
+2026-08-15,Telangana,Tel_Hyd_01,581,231
+2026-08-15,Telangana,Tel_Warangal_02,480,203
+2026-08-15,Anadra Pradesh,AP_Vishak Patna_01,403,110
+2026-08-15,Anadra Pradesh,AP_Vijaywad_02,295,109
+2026-08-15,Anadra Pradesh,AP_Guntur_03,662,123
+2026-08-15,TamilNadu,TN_Chennai_01,248,242
+2026-08-16,TamilNadu,TN_Coimbathore_02,627,91
+2026-08-16,TamilNadu,TN_Madhurai_03,655,175
+2026-08-16,TamilNadu,TN_Salem_04,365,232
+2026-08-16,Karnataka,Ka_Ban_01,482,122
+2026-08-16,Karnataka,Ka_Mys_02,289,143
+2026-08-16,Karnataka,Ka_Hub_03,270,236
+2026-08-16,Karnataka,Ka_Blgm_04,487,204
+2026-08-16,Karnataka,Ka_Bjp_05,497,176
+2026-08-16,Maharashtra,Mh_Mumbai_01,458,211
+2026-08-16,Maharashtra,Mh_Pune_02,393,247
+2026-08-16,Goa,Goa_Panaji_01,568,94
+2026-08-16,Telangana,Tel_Hyd_01,276,140
+2026-08-16,Telangana,Tel_Warangal_02,288,149
+2026-08-16,Anadra Pradesh,AP_Vishak Patna_01,262,187
+2026-08-16,Anadra Pradesh,AP_Vijaywad_02,231,116
+2026-08-16,Anadra Pradesh,AP_Guntur_03,589,250
+2026-08-16,TamilNadu,TN_Chennai_01,639,244
+2026-08-17,TamilNadu,TN_Coimbathore_02,251,119
+2026-08-17,TamilNadu,TN_Madhurai_03,540,234
+2026-08-17,TamilNadu,TN_Salem_04,389,249
+2026-08-17,Karnataka,Ka_Ban_01,210,176
+2026-08-17,Karnataka,Ka_Mys_02,414,128
+2026-08-17,Karnataka,Ka_Hub_03,318,101
+2026-08-17,Karnataka,Ka_Blgm_04,576,239
+2026-08-17,Karnataka,Ka_Bjp_05,558,222
+2026-08-17,Maharashtra,Mh_Mumbai_01,566,145
+2026-08-17,Maharashtra,Mh_Pune_02,303,242
+2026-08-17,Goa,Goa_Panaji_01,241,113
+2026-08-17,Telangana,Tel_Hyd_01,409,222
+2026-08-17,Telangana,Tel_Warangal_02,592,99
+2026-08-17,Anadra Pradesh,AP_Vishak Patna_01,389,201
+2026-08-17,Anadra Pradesh,AP_Vijaywad_02,290,187
+2026-08-17,Anadra Pradesh,AP_Guntur_03,315,218
+2026-08-17,TamilNadu,TN_Chennai_01,645,199
+2026-08-18,TamilNadu,TN_Coimbathore_02,679,150
+2026-08-18,TamilNadu,TN_Madhurai_03,521,124
+2026-08-18,TamilNadu,TN_Salem_04,399,201
+2026-08-18,Karnataka,Ka_Ban_01,642,114
+2026-08-18,Karnataka,Ka_Mys_02,396,98
+2026-08-18,Karnataka,Ka_Hub_03,531,106
+2026-08-18,Karnataka,Ka_Blgm_04,552,149
+2026-08-18,Karnataka,Ka_Bjp_05,566,120
+2026-08-18,Maharashtra,Mh_Mumbai_01,193,118
+2026-08-18,Maharashtra,Mh_Pune_02,439,108
+2026-08-18,Goa,Goa_Panaji_01,477,171
+2026-08-18,Telangana,Tel_Hyd_01,490,244
+2026-08-18,Telangana,Tel_Warangal_02,463,190
+2026-08-18,Anadra Pradesh,AP_Vishak Patna_01,278,162
+2026-08-18,Anadra Pradesh,AP_Vijaywad_02,654,123
+2026-08-18,Anadra Pradesh,AP_Guntur_03,620,181
+2026-08-18,TamilNadu,TN_Chennai_01,197,115
+2026-08-19,TamilNadu,TN_Coimbathore_02,374,249
+2026-08-19,TamilNadu,TN_Madhurai_03,663,127
+2026-08-19,TamilNadu,TN_Salem_04,517,156
+2026-08-19,Karnataka,Ka_Ban_01,468,157
+2026-08-19,Karnataka,Ka_Mys_02,254,220
+2026-08-19,Karnataka,Ka_Hub_03,363,243
+2026-08-19,Karnataka,Ka_Blgm_04,309,137
+2026-08-19,Karnataka,Ka_Bjp_05,458,240
+2026-08-19,Maharashtra,Mh_Mumbai_01,488,181
+2026-08-19,Maharashtra,Mh_Pune_02,425,91
+2026-08-19,Goa,Goa_Panaji_01,486,109
+2026-08-19,Telangana,Tel_Hyd_01,225,157
+2026-08-19,Telangana,Tel_Warangal_02,339,126
+2026-08-19,Anadra Pradesh,AP_Vishak Patna_01,434,191
+2026-08-19,Anadra Pradesh,AP_Vijaywad_02,397,232
+2026-08-19,Anadra Pradesh,AP_Guntur_03,525,188
+2026-08-19,TamilNadu,TN_Chennai_01,656,205
+2026-08-20,TamilNadu,TN_Coimbathore_02,227,144
+2026-08-20,TamilNadu,TN_Madhurai_03,402,241
+2026-08-20,TamilNadu,TN_Salem_04,256,126
+2026-08-20,Karnataka,Ka_Ban_01,585,190
+2026-08-20,Karnataka,Ka_Mys_02,310,194
+2026-08-20,Karnataka,Ka_Hub_03,352,136
+2026-08-20,Karnataka,Ka_Blgm_04,236,191
+2026-08-20,Karnataka,Ka_Bjp_05,401,165
+2026-08-20,Maharashtra,Mh_Mumbai_01,535,151
+2026-08-20,Maharashtra,Mh_Pune_02,407,190
+2026-08-20,Goa,Goa_Panaji_01,677,246
+2026-08-20,Telangana,Tel_Hyd_01,604,114
+2026-08-20,Telangana,Tel_Warangal_02,644,110
+2026-08-20,Anadra Pradesh,AP_Vishak Patna_01,572,249
+2026-08-20,Anadra Pradesh,AP_Vijaywad_02,274,121
+2026-08-20,Anadra Pradesh,AP_Guntur_03,328,192
+2026-08-20,TamilNadu,TN_Chennai_01,606,96
+2026-08-21,TamilNadu,TN_Coimbathore_02,631,95
+2026-08-21,TamilNadu,TN_Madhurai_03,677,145
+2026-08-21,TamilNadu,TN_Salem_04,496,199
+2026-08-21,Karnataka,Ka_Ban_01,566,246
+2026-08-21,Karnataka,Ka_Mys_02,643,222
+2026-08-21,Karnataka,Ka_Hub_03,375,142
+2026-08-21,Karnataka,Ka_Blgm_04,211,92
+2026-08-21,Karnataka,Ka_Bjp_05,523,181
+2026-08-21,Maharashtra,Mh_Mumbai_01,535,228
+2026-08-21,Maharashtra,Mh_Pune_02,638,195
+2026-08-21,Goa,Goa_Panaji_01,422,106
+2026-08-21,Telangana,Tel_Hyd_01,347,98
+2026-08-21,Telangana,Tel_Warangal_02,459,248
+2026-08-21,Anadra Pradesh,AP_Vishak Patna_01,256,241
+2026-08-21,Anadra Pradesh,AP_Vijaywad_02,557,91
+2026-08-21,Anadra Pradesh,AP_Guntur_03,611,153
+2026-08-21,TamilNadu,TN_Chennai_01,554,231
+2026-08-22,TamilNadu,TN_Coimbathore_02,432,103
+2026-08-22,TamilNadu,TN_Madhurai_03,672,109
+2026-08-22,TamilNadu,TN_Salem_04,232,217
+2026-08-22,Karnataka,Ka_Ban_01,484,153
+2026-08-22,Karnataka,Ka_Mys_02,471,181
+2026-08-22,Karnataka,Ka_Hub_03,617,242
+2026-08-22,Karnataka,Ka_Blgm_04,478,199
+2026-08-22,Karnataka,Ka_Bjp_05,306,178
+2026-08-22,Maharashtra,Mh_Mumbai_01,558,99
+2026-08-22,Maharashtra,Mh_Pune_02,467,230
+2026-08-22,Goa,Goa_Panaji_01,619,237
+2026-08-22,Telangana,Tel_Hyd_01,400,185
+2026-08-22,Telangana,Tel_Warangal_02,337,98
+2026-08-22,Anadra Pradesh,AP_Vishak Patna_01,400,203
+2026-08-22,Anadra Pradesh,AP_Vijaywad_02,505,125
+2026-08-22,Anadra Pradesh,AP_Guntur_03,361,231
+2026-08-22,TamilNadu,TN_Chennai_01,518,176
+2026-08-23,TamilNadu,TN_Coimbathore_02,494,200
+2026-08-23,TamilNadu,TN_Madhurai_03,323,125
+2026-08-23,TamilNadu,TN_Salem_04,437,127
+2026-08-23,Karnataka,Ka_Ban_01,486,111
+2026-08-23,Karnataka,Ka_Mys_02,368,130
+2026-08-23,Karnataka,Ka_Hub_03,534,157
+2026-08-23,Karnataka,Ka_Blgm_04,590,127
+2026-08-23,Karnataka,Ka_Bjp_05,659,120
+2026-08-23,Maharashtra,Mh_Mumbai_01,353,151
+2026-08-23,Maharashtra,Mh_Pune_02,225,229
+2026-08-23,Goa,Goa_Panaji_01,492,198
+2026-08-23,Telangana,Tel_Hyd_01,591,104
+2026-08-23,Telangana,Tel_Warangal_02,295,199
+2026-08-23,Anadra Pradesh,AP_Vishak Patna_01,448,206
+2026-08-23,Anadra Pradesh,AP_Vijaywad_02,296,209
+2026-08-23,Anadra Pradesh,AP_Guntur_03,351,128
+2026-08-23,TamilNadu,TN_Chennai_01,287,150
+2026-08-24,TamilNadu,TN_Coimbathore_02,504,243
+2026-08-24,TamilNadu,TN_Madhurai_03,566,188
+2026-08-24,TamilNadu,TN_Salem_04,671,207
+2026-08-24,Karnataka,Ka_Ban_01,465,227
+2026-08-24,Karnataka,Ka_Mys_02,665,141
+2026-08-24,Karnataka,Ka_Hub_03,660,232
+2026-08-24,Karnataka,Ka_Blgm_04,416,107
+2026-08-24,Karnataka,Ka_Bjp_05,539,160
+2026-08-24,Maharashtra,Mh_Mumbai_01,248,151
+2026-08-24,Maharashtra,Mh_Pune_02,629,113
+2026-08-24,Goa,Goa_Panaji_01,631,239
+2026-08-24,Telangana,Tel_Hyd_01,377,238
+2026-08-24,Telangana,Tel_Warangal_02,321,159
+2026-08-24,Anadra Pradesh,AP_Vishak Patna_01,515,133
+2026-08-24,Anadra Pradesh,AP_Vijaywad_02,275,92
+2026-08-24,Anadra Pradesh,AP_Guntur_03,534,226
+2026-08-24,TamilNadu,TN_Chennai_01,607,225
+2026-08-25,TamilNadu,TN_Coimbathore_02,577,107
+2026-08-25,TamilNadu,TN_Madhurai_03,464,197
+2026-08-25,TamilNadu,TN_Salem_04,659,160
+2026-08-25,Karnataka,Ka_Ban_01,447,247
+2026-08-25,Karnataka,Ka_Mys_02,540,95
+2026-08-25,Karnataka,Ka_Hub_03,573,237
+2026-08-25,Karnataka,Ka_Blgm_04,342,232
+2026-08-25,Karnataka,Ka_Bjp_05,203,188
+2026-08-25,Maharashtra,Mh_Mumbai_01,344,240
+2026-08-25,Maharashtra,Mh_Pune_02,376,227
+2026-08-25,Goa,Goa_Panaji_01,507,178
+2026-08-25,Telangana,Tel_Hyd_01,449,184
+2026-08-25,Telangana,Tel_Warangal_02,455,132
+2026-08-25,Anadra Pradesh,AP_Vishak Patna_01,381,141
+2026-08-25,Anadra Pradesh,AP_Vijaywad_02,532,142
+2026-08-25,Anadra Pradesh,AP_Guntur_03,386,206
+2026-08-25,TamilNadu,TN_Chennai_01,293,173
+2026-08-26,TamilNadu,TN_Coimbathore_02,670,156
+2026-08-26,TamilNadu,TN_Madhurai_03,404,241
+2026-08-26,TamilNadu,TN_Salem_04,575,129
+2026-08-26,Karnataka,Ka_Ban_01,406,209
+2026-08-26,Karnataka,Ka_Mys_02,292,122
+2026-08-26,Karnataka,Ka_Hub_03,311,142
+2026-08-26,Karnataka,Ka_Blgm_04,505,164
+2026-08-26,Karnataka,Ka_Bjp_05,283,221
+2026-08-26,Maharashtra,Mh_Mumbai_01,282,167
+2026-08-26,Maharashtra,Mh_Pune_02,624,149
+2026-08-26,Goa,Goa_Panaji_01,313,117
+2026-08-26,Telangana,Tel_Hyd_01,458,135
+2026-08-26,Telangana,Tel_Warangal_02,458,94
+2026-08-26,Anadra Pradesh,AP_Vishak Patna_01,392,192
+2026-08-26,Anadra Pradesh,AP_Vijaywad_02,336,224
+2026-08-26,Anadra Pradesh,AP_Guntur_03,578,160
+2026-08-26,TamilNadu,TN_Chennai_01,598,222
+2026-08-27,TamilNadu,TN_Coimbathore_02,352,142
+2026-08-27,TamilNadu,TN_Madhurai_03,565,155
+2026-08-27,TamilNadu,TN_Salem_04,433,93
+2026-08-27,Karnataka,Ka_Ban_01,383,240
+2026-08-27,Karnataka,Ka_Mys_02,430,227
+2026-08-27,Karnataka,Ka_Hub_03,657,160
+2026-08-27,Karnataka,Ka_Blgm_04,328,177
+2026-08-27,Karnataka,Ka_Bjp_05,560,147
+2026-08-27,Maharashtra,Mh_Mumbai_01,349,226
+2026-08-27,Maharashtra,Mh_Pune_02,284,155
+2026-08-27,Goa,Goa_Panaji_01,343,102
+2026-08-27,Telangana,Tel_Hyd_01,557,173
+2026-08-27,Telangana,Tel_Warangal_02,671,176
+2026-08-27,Anadra Pradesh,AP_Vishak Patna_01,289,134
+2026-08-27,Anadra Pradesh,AP_Vijaywad_02,253,140
+2026-08-27,Anadra Pradesh,AP_Guntur_03,455,95
+2026-08-27,TamilNadu,TN_Chennai_01,252,175
+2026-08-28,TamilNadu,TN_Coimbathore_02,509,198
+2026-08-28,TamilNadu,TN_Madhurai_03,646,241
+2026-08-28,TamilNadu,TN_Salem_04,310,98
+2026-08-28,Karnataka,Ka_Ban_01,401,107
+2026-08-28,Karnataka,Ka_Mys_02,423,163
+2026-08-28,Karnataka,Ka_Hub_03,388,129
+2026-08-28,Karnataka,Ka_Blgm_04,643,133
+2026-08-28,Karnataka,Ka_Bjp_05,214,233
+2026-08-28,Maharashtra,Mh_Mumbai_01,314,95
+2026-08-28,Maharashtra,Mh_Pune_02,515,220
+2026-08-28,Goa,Goa_Panaji_01,345,175
+2026-08-28,Telangana,Tel_Hyd_01,285,98
+2026-08-28,Telangana,Tel_Warangal_02,495,186
+2026-08-28,Anadra Pradesh,AP_Vishak Patna_01,437,123
+2026-08-28,Anadra Pradesh,AP_Vijaywad_02,564,97
+2026-08-28,Anadra Pradesh,AP_Guntur_03,274,222
+2026-08-28,TamilNadu,TN_Chennai_01,259,97
+2026-08-29,TamilNadu,TN_Coimbathore_02,645,182
+2026-08-29,TamilNadu,TN_Madhurai_03,623,166
+2026-08-29,TamilNadu,TN_Salem_04,436,211
+2026-08-29,Karnataka,Ka_Ban_01,593,223
+2026-08-29,Karnataka,Ka_Mys_02,613,132
+2026-08-29,Karnataka,Ka_Hub_03,497,198
+2026-08-29,Karnataka,Ka_Blgm_04,545,227
+2026-08-29,Karnataka,Ka_Bjp_05,218,179
+2026-08-29,Maharashtra,Mh_Mumbai_01,287,202
+2026-08-29,Maharashtra,Mh_Pune_02,223,194
+2026-08-29,Goa,Goa_Panaji_01,415,147
+2026-08-29,Telangana,Tel_Hyd_01,537,224
+2026-08-29,Telangana,Tel_Warangal_02,359,208
+2026-08-29,Anadra Pradesh,AP_Vishak Patna_01,594,245
+2026-08-29,Anadra Pradesh,AP_Vijaywad_02,623,122
+2026-08-29,Anadra Pradesh,AP_Guntur_03,592,113
+2026-08-29,TamilNadu,TN_Chennai_01,530,115
+2026-08-30,TamilNadu,TN_Coimbathore_02,544,138
+2026-08-30,TamilNadu,TN_Madhurai_03,497,158
+2026-08-30,TamilNadu,TN_Salem_04,327,204
+2026-08-30,Karnataka,Ka_Ban_01,213,203
+2026-08-30,Karnataka,Ka_Mys_02,294,125
+2026-08-30,Karnataka,Ka_Hub_03,204,171
+2026-08-30,Karnataka,Ka_Blgm_04,440,176
+2026-08-30,Karnataka,Ka_Bjp_05,236,169
+2026-08-30,Maharashtra,Mh_Mumbai_01,273,229
+2026-08-30,Maharashtra,Mh_Pune_02,445,228
+2026-08-30,Goa,Goa_Panaji_01,535,142
+2026-08-30,Telangana,Tel_Hyd_01,309,140
+2026-08-30,Telangana,Tel_Warangal_02,197,192
+2026-08-30,Anadra Pradesh,AP_Vishak Patna_01,628,93
+2026-08-30,Anadra Pradesh,AP_Vijaywad_02,381,90
+2026-08-30,Anadra Pradesh,AP_Guntur_03,675,203
+2026-08-30,TamilNadu,TN_Chennai_01,195,101
+2026-08-31,TamilNadu,TN_Coimbathore_02,395,210
+2026-08-31,TamilNadu,TN_Madhurai_03,288,139
+2026-08-31,TamilNadu,TN_Salem_04,658,181
+2026-08-31,Karnataka,Ka_Ban_01,378,140
+2026-08-31,Karnataka,Ka_Mys_02,335,148
+2026-08-31,Karnataka,Ka_Hub_03,434,186
+2026-08-31,Karnataka,Ka_Blgm_04,394,182
+2026-08-31,Karnataka,Ka_Bjp_05,544,164
+2026-08-31,Maharashtra,Mh_Mumbai_01,495,104
+2026-08-31,Maharashtra,Mh_Pune_02,390,152
+2026-08-31,Goa,Goa_Panaji_01,446,101
+2026-08-31,Telangana,Tel_Hyd_01,580,163
+2026-08-31,Telangana,Tel_Warangal_02,538,182
+2026-08-31,Anadra Pradesh,AP_Vishak Patna_01,537,139
+2026-08-31,Anadra Pradesh,AP_Vijaywad_02,336,206
+2026-08-31,Anadra Pradesh,AP_Guntur_03,423,117
+2026-08-31,TamilNadu,TN_Chennai_01,573,132
+2026-09-01,TamilNadu,TN_Coimbathore_02,564,165
+2026-09-01,TamilNadu,TN_Madhurai_03,607,244
+2026-09-01,TamilNadu,TN_Salem_04,646,199
+2026-09-01,Karnataka,Ka_Ban_01,350,177
+2026-09-01,Karnataka,Ka_Mys_02,590,202
+2026-09-01,Karnataka,Ka_Hub_03,623,227
+2026-09-01,Karnataka,Ka_Blgm_04,553,163
+2026-09-01,Karnataka,Ka_Bjp_05,214,203
+2026-09-01,Maharashtra,Mh_Mumbai_01,445,188
+2026-09-01,Maharashtra,Mh_Pune_02,205,181
+2026-09-01,Goa,Goa_Panaji_01,668,157
+2026-09-01,Telangana,Tel_Hyd_01,678,103
+2026-09-01,Telangana,Tel_Warangal_02,370,242
+2026-09-01,Anadra Pradesh,AP_Vishak Patna_01,663,177
+2026-09-01,Anadra Pradesh,AP_Vijaywad_02,341,209
+2026-09-01,Anadra Pradesh,AP_Guntur_03,650,218
+2026-09-01,TamilNadu,TN_Chennai_01,630,196
+2026-09-02,TamilNadu,TN_Coimbathore_02,605,117
+2026-09-02,TamilNadu,TN_Madhurai_03,248,225
+2026-09-02,TamilNadu,TN_Salem_04,338,107
+2026-09-02,Karnataka,Ka_Ban_01,299,204
+2026-09-02,Karnataka,Ka_Mys_02,494,112
+2026-09-02,Karnataka,Ka_Hub_03,286,119
+2026-09-02,Karnataka,Ka_Blgm_04,609,123
+2026-09-02,Karnataka,Ka_Bjp_05,588,189
+2026-09-02,Maharashtra,Mh_Mumbai_01,495,211
+2026-09-02,Maharashtra,Mh_Pune_02,434,218
+2026-09-02,Goa,Goa_Panaji_01,492,238
+2026-09-02,Telangana,Tel_Hyd_01,591,198
+2026-09-02,Telangana,Tel_Warangal_02,283,195
+2026-09-02,Anadra Pradesh,AP_Vishak Patna_01,400,168
+2026-09-02,Anadra Pradesh,AP_Vijaywad_02,624,116
+2026-09-02,Anadra Pradesh,AP_Guntur_03,400,204
+2026-09-02,TamilNadu,TN_Chennai_01,448,172
+2026-09-03,TamilNadu,TN_Coimbathore_02,257,198
+2026-09-03,TamilNadu,TN_Madhurai_03,262,175
+2026-09-03,TamilNadu,TN_Salem_04,533,238
+2026-09-03,Karnataka,Ka_Ban_01,219,158
+2026-09-03,Karnataka,Ka_Mys_02,388,143
+2026-09-03,Karnataka,Ka_Hub_03,375,201
+2026-09-03,Karnataka,Ka_Blgm_04,333,196
+2026-09-03,Karnataka,Ka_Bjp_05,515,160
+2026-09-03,Maharashtra,Mh_Mumbai_01,438,203
+2026-09-03,Maharashtra,Mh_Pune_02,397,243
+2026-09-03,Goa,Goa_Panaji_01,496,193
+2026-09-03,Telangana,Tel_Hyd_01,574,176
+2026-09-03,Telangana,Tel_Warangal_02,204,109
+2026-09-03,Anadra Pradesh,AP_Vishak Patna_01,582,204
+2026-09-03,Anadra Pradesh,AP_Vijaywad_02,625,198
+2026-09-03,Anadra Pradesh,AP_Guntur_03,506,133
+2026-09-03,TamilNadu,TN_Chennai_01,432,217
+2026-09-04,TamilNadu,TN_Coimbathore_02,446,182
+2026-09-04,TamilNadu,TN_Madhurai_03,206,163
+2026-09-04,TamilNadu,TN_Salem_04,192,210
+2026-09-04,Karnataka,Ka_Ban_01,401,93
+2026-09-04,Karnataka,Ka_Mys_02,382,113
+2026-09-04,Karnataka,Ka_Hub_03,226,136
+2026-09-04,Karnataka,Ka_Blgm_04,267,157
+2026-09-04,Karnataka,Ka_Bjp_05,423,112
+2026-09-04,Maharashtra,Mh_Mumbai_01,413,120
+2026-09-04,Maharashtra,Mh_Pune_02,366,233
+2026-09-04,Goa,Goa_Panaji_01,308,160
+2026-09-04,Telangana,Tel_Hyd_01,319,188
+2026-09-04,Telangana,Tel_Warangal_02,369,157
+2026-09-04,Anadra Pradesh,AP_Vishak Patna_01,643,222
+2026-09-04,Anadra Pradesh,AP_Vijaywad_02,203,102
+2026-09-04,Anadra Pradesh,AP_Guntur_03,201,173
+2026-09-04,TamilNadu,TN_Chennai_01,534,173
+2026-09-05,TamilNadu,TN_Coimbathore_02,527,137
+2026-09-05,TamilNadu,TN_Madhurai_03,600,188
+2026-09-05,TamilNadu,TN_Salem_04,337,188
+2026-09-05,Karnataka,Ka_Ban_01,371,103
+2026-09-05,Karnataka,Ka_Mys_02,508,168
+2026-09-05,Karnataka,Ka_Hub_03,515,183
+2026-09-05,Karnataka,Ka_Blgm_04,388,249
+2026-09-05,Karnataka,Ka_Bjp_05,379,250
+2026-09-05,Maharashtra,Mh_Mumbai_01,362,106
+2026-09-05,Maharashtra,Mh_Pune_02,566,125
+2026-09-05,Goa,Goa_Panaji_01,352,117
+2026-09-05,Telangana,Tel_Hyd_01,311,153
+2026-09-05,Telangana,Tel_Warangal_02,356,130
+2026-09-05,Anadra Pradesh,AP_Vishak Patna_01,363,221
+2026-09-05,Anadra Pradesh,AP_Vijaywad_02,618,248
+2026-09-05,Anadra Pradesh,AP_Guntur_03,272,245
+2026-09-05,TamilNadu,TN_Chennai_01,641,233
+2026-09-06,TamilNadu,TN_Coimbathore_02,406,218
+2026-09-06,TamilNadu,TN_Madhurai_03,311,118
+2026-09-06,TamilNadu,TN_Salem_04,641,96
+2026-09-06,Karnataka,Ka_Ban_01,627,229
+2026-09-06,Karnataka,Ka_Mys_02,344,117
+2026-09-06,Karnataka,Ka_Hub_03,473,207
+2026-09-06,Karnataka,Ka_Blgm_04,215,122
+2026-09-06,Karnataka,Ka_Bjp_05,490,207
+2026-09-06,Maharashtra,Mh_Mumbai_01,361,233
+2026-09-06,Maharashtra,Mh_Pune_02,619,155
+2026-09-06,Goa,Goa_Panaji_01,386,213
+2026-09-06,Telangana,Tel_Hyd_01,416,127
+2026-09-06,Telangana,Tel_Warangal_02,252,208
+2026-09-06,Anadra Pradesh,AP_Vishak Patna_01,241,195
+2026-09-06,Anadra Pradesh,AP_Vijaywad_02,474,196
+2026-09-06,Anadra Pradesh,AP_Guntur_03,609,213
+2026-09-06,TamilNadu,TN_Chennai_01,375,243
+2026-09-07,TamilNadu,TN_Coimbathore_02,495,98
+2026-09-07,TamilNadu,TN_Madhurai_03,262,186
+2026-09-07,TamilNadu,TN_Salem_04,466,227
+2026-09-07,Karnataka,Ka_Ban_01,268,162
+2026-09-07,Karnataka,Ka_Mys_02,253,110
+2026-09-07,Karnataka,Ka_Hub_03,333,109
+2026-09-07,Karnataka,Ka_Blgm_04,468,144
+2026-09-07,Karnataka,Ka_Bjp_05,482,163
+2026-09-07,Maharashtra,Mh_Mumbai_01,544,157
+2026-09-07,Maharashtra,Mh_Pune_02,322,229
+2026-09-07,Goa,Goa_Panaji_01,314,215
+2026-09-07,Telangana,Tel_Hyd_01,397,124
+2026-09-07,Telangana,Tel_Warangal_02,193,135
+2026-09-07,Anadra Pradesh,AP_Vishak Patna_01,625,118
+2026-09-07,Anadra Pradesh,AP_Vijaywad_02,591,104
+2026-09-07,Anadra Pradesh,AP_Guntur_03,218,241
+2026-09-07,TamilNadu,TN_Chennai_01,295,167
+2026-09-08,TamilNadu,TN_Coimbathore_02,346,102
+2026-09-08,TamilNadu,TN_Madhurai_03,673,159
+2026-09-08,TamilNadu,TN_Salem_04,216,205
+2026-09-08,Karnataka,Ka_Ban_01,485,223
+2026-09-08,Karnataka,Ka_Mys_02,497,188
+2026-09-08,Karnataka,Ka_Hub_03,382,219
+2026-09-08,Karnataka,Ka_Blgm_04,631,152
+2026-09-08,Karnataka,Ka_Bjp_05,642,187
+2026-09-08,Maharashtra,Mh_Mumbai_01,227,116
+2026-09-08,Maharashtra,Mh_Pune_02,616,159
+2026-09-08,Goa,Goa_Panaji_01,495,205
+2026-09-08,Telangana,Tel_Hyd_01,489,122
+2026-09-08,Telangana,Tel_Warangal_02,441,224
+2026-09-08,Anadra Pradesh,AP_Vishak Patna_01,535,134
+2026-09-08,Anadra Pradesh,AP_Vijaywad_02,260,145
+2026-09-08,Anadra Pradesh,AP_Guntur_03,350,163
+2026-09-08,TamilNadu,TN_Chennai_01,486,98
+2026-09-09,TamilNadu,TN_Coimbathore_02,517,176
+2026-09-09,TamilNadu,TN_Madhurai_03,342,172
+2026-09-09,TamilNadu,TN_Salem_04,447,220
+2026-09-09,Karnataka,Ka_Ban_01,604,155
+2026-09-09,Karnataka,Ka_Mys_02,493,115
+2026-09-09,Karnataka,Ka_Hub_03,320,94
+2026-09-09,Karnataka,Ka_Blgm_04,573,166
+2026-09-09,Karnataka,Ka_Bjp_05,381,133
+2026-09-09,Maharashtra,Mh_Mumbai_01,410,199
+2026-09-09,Maharashtra,Mh_Pune_02,338,241
+2026-09-09,Goa,Goa_Panaji_01,250,199
+2026-09-09,Telangana,Tel_Hyd_01,625,221
+2026-09-09,Telangana,Tel_Warangal_02,610,96
+2026-09-09,Anadra Pradesh,AP_Vishak Patna_01,528,159
+2026-09-09,Anadra Pradesh,AP_Vijaywad_02,584,163
+2026-09-09,Anadra Pradesh,AP_Guntur_03,307,91
+2026-09-09,TamilNadu,TN_Chennai_01,629,168
+2026-09-10,TamilNadu,TN_Coimbathore_02,549,161
+2026-09-10,TamilNadu,TN_Madhurai_03,385,213
+2026-09-10,TamilNadu,TN_Salem_04,223,181
+2026-09-10,Karnataka,Ka_Ban_01,581,232
+2026-09-10,Karnataka,Ka_Mys_02,412,203
+2026-09-10,Karnataka,Ka_Hub_03,237,90
+2026-09-10,Karnataka,Ka_Blgm_04,584,238
+2026-09-10,Karnataka,Ka_Bjp_05,467,149
+2026-09-10,Maharashtra,Mh_Mumbai_01,416,147
+2026-09-10,Maharashtra,Mh_Pune_02,492,165
+2026-09-10,Goa,Goa_Panaji_01,280,99
+2026-09-10,Telangana,Tel_Hyd_01,431,115
+2026-09-10,Telangana,Tel_Warangal_02,421,183
+2026-09-10,Anadra Pradesh,AP_Vishak Patna_01,281,110
+2026-09-10,Anadra Pradesh,AP_Vijaywad_02,294,99
+2026-09-10,Anadra Pradesh,AP_Guntur_03,580,181
+2026-09-10,TamilNadu,TN_Chennai_01,448,92
+2026-09-11,TamilNadu,TN_Coimbathore_02,638,174
+2026-09-11,TamilNadu,TN_Madhurai_03,672,191
+2026-09-11,TamilNadu,TN_Salem_04,453,124
+2026-09-11,Karnataka,Ka_Ban_01,659,179
+2026-09-11,Karnataka,Ka_Mys_02,532,220
+2026-09-11,Karnataka,Ka_Hub_03,415,145
+2026-09-11,Karnataka,Ka_Blgm_04,597,109
+2026-09-11,Karnataka,Ka_Bjp_05,496,183
+2026-09-11,Maharashtra,Mh_Mumbai_01,534,190
+2026-09-11,Maharashtra,Mh_Pune_02,385,112
+2026-09-11,Goa,Goa_Panaji_01,543,218
+2026-09-11,Telangana,Tel_Hyd_01,507,226
+2026-09-11,Telangana,Tel_Warangal_02,465,238
+2026-09-11,Anadra Pradesh,AP_Vishak Patna_01,253,172
+2026-09-11,Anadra Pradesh,AP_Vijaywad_02,608,204
+2026-09-11,Anadra Pradesh,AP_Guntur_03,440,112
+2026-09-11,TamilNadu,TN_Chennai_01,214,224
+2026-09-12,TamilNadu,TN_Coimbathore_02,356,134
+2026-09-12,TamilNadu,TN_Madhurai_03,394,119
+2026-09-12,TamilNadu,TN_Salem_04,359,92
+2026-09-12,Karnataka,Ka_Ban_01,658,167
+2026-09-12,Karnataka,Ka_Mys_02,207,126
+2026-09-12,Karnataka,Ka_Hub_03,397,193
+2026-09-12,Karnataka,Ka_Blgm_04,482,177
+2026-09-12,Karnataka,Ka_Bjp_05,411,210
+2026-09-12,Maharashtra,Mh_Mumbai_01,227,225
+2026-09-12,Maharashtra,Mh_Pune_02,237,169
+2026-09-12,Goa,Goa_Panaji_01,583,102
+2026-09-12,Telangana,Tel_Hyd_01,461,221
+2026-09-12,Telangana,Tel_Warangal_02,190,242
+2026-09-12,Anadra Pradesh,AP_Vishak Patna_01,365,159
+2026-09-12,Anadra Pradesh,AP_Vijaywad_02,299,183
+2026-09-12,Anadra Pradesh,AP_Guntur_03,254,129
+2026-09-12,TamilNadu,TN_Chennai_01,422,142
+2026-09-13,TamilNadu,TN_Coimbathore_02,665,248
+2026-09-13,TamilNadu,TN_Madhurai_03,313,117
+2026-09-13,TamilNadu,TN_Salem_04,212,121
+2026-09-13,Karnataka,Ka_Ban_01,283,210
+2026-09-13,Karnataka,Ka_Mys_02,258,173
+2026-09-13,Karnataka,Ka_Hub_03,519,223
+2026-09-13,Karnataka,Ka_Blgm_04,463,246
+2026-09-13,Karnataka,Ka_Bjp_05,601,103
+2026-09-13,Maharashtra,Mh_Mumbai_01,311,149
+2026-09-13,Maharashtra,Mh_Pune_02,437,146
+2026-09-13,Goa,Goa_Panaji_01,310,188
+2026-09-13,Telangana,Tel_Hyd_01,463,246
+2026-09-13,Telangana,Tel_Warangal_02,417,144
+2026-09-13,Anadra Pradesh,AP_Vishak Patna_01,212,173
+2026-09-13,Anadra Pradesh,AP_Vijaywad_02,292,214
+2026-09-13,Anadra Pradesh,AP_Guntur_03,339,199
+2026-09-13,TamilNadu,TN_Chennai_01,285,98
+2026-09-14,TamilNadu,TN_Coimbathore_02,416,168
+2026-09-14,TamilNadu,TN_Madhurai_03,578,152
+2026-09-14,TamilNadu,TN_Salem_04,528,250
+2026-09-14,Karnataka,Ka_Ban_01,457,115
+2026-09-14,Karnataka,Ka_Mys_02,551,215
+2026-09-14,Karnataka,Ka_Hub_03,204,136
+2026-09-14,Karnataka,Ka_Blgm_04,390,124
+2026-09-14,Karnataka,Ka_Bjp_05,220,132
+2026-09-14,Maharashtra,Mh_Mumbai_01,359,106
+2026-09-14,Maharashtra,Mh_Pune_02,465,238
+2026-09-14,Goa,Goa_Panaji_01,615,157
+2026-09-14,Telangana,Tel_Hyd_01,576,195
+2026-09-14,Telangana,Tel_Warangal_02,471,184
+2026-09-14,Anadra Pradesh,AP_Vishak Patna_01,601,133
+2026-09-14,Anadra Pradesh,AP_Vijaywad_02,334,117
+2026-09-14,Anadra Pradesh,AP_Guntur_03,365,154
+2026-09-14,TamilNadu,TN_Chennai_01,251,198
+2026-09-15,TamilNadu,TN_Coimbathore_02,493,146
+2026-09-15,TamilNadu,TN_Madhurai_03,651,241
+2026-09-15,TamilNadu,TN_Salem_04,207,243
+2026-09-15,Karnataka,Ka_Ban_01,513,183
+2026-09-15,Karnataka,Ka_Mys_02,351,238
+2026-09-15,Karnataka,Ka_Hub_03,225,178
+2026-09-15,Karnataka,Ka_Blgm_04,623,247
+2026-09-15,Karnataka,Ka_Bjp_05,296,147
+2026-09-15,Maharashtra,Mh_Mumbai_01,676,175
+2026-09-15,Maharashtra,Mh_Pune_02,475,225
+2026-09-15,Goa,Goa_Panaji_01,460,142
+2026-09-15,Telangana,Tel_Hyd_01,488,172
+2026-09-15,Telangana,Tel_Warangal_02,317,185
+2026-09-15,Anadra Pradesh,AP_Vishak Patna_01,680,195
+2026-09-15,Anadra Pradesh,AP_Vijaywad_02,446,95
+2026-09-15,Anadra Pradesh,AP_Guntur_03,501,247
+2026-09-15,TamilNadu,TN_Chennai_01,550,231
+2026-09-16,TamilNadu,TN_Coimbathore_02,489,95
+2026-09-16,TamilNadu,TN_Madhurai_03,379,129
+2026-09-16,TamilNadu,TN_Salem_04,546,175
+2026-09-16,Karnataka,Ka_Ban_01,632,121
+2026-09-16,Karnataka,Ka_Mys_02,399,194
+2026-09-16,Karnataka,Ka_Hub_03,221,132
+2026-09-16,Karnataka,Ka_Blgm_04,216,202
+2026-09-16,Karnataka,Ka_Bjp_05,503,238
+2026-09-16,Maharashtra,Mh_Mumbai_01,210,133
+2026-09-16,Maharashtra,Mh_Pune_02,634,166
+2026-09-16,Goa,Goa_Panaji_01,396,212
+2026-09-16,Telangana,Tel_Hyd_01,290,194
+2026-09-16,Telangana,Tel_Warangal_02,306,133
+2026-09-16,Anadra Pradesh,AP_Vishak Patna_01,554,173
+2026-09-16,Anadra Pradesh,AP_Vijaywad_02,599,159
+2026-09-16,Anadra Pradesh,AP_Guntur_03,477,206
+2026-09-16,TamilNadu,TN_Chennai_01,678,228
+2026-09-17,TamilNadu,TN_Coimbathore_02,663,118
+2026-09-17,TamilNadu,TN_Madhurai_03,192,234
+2026-09-17,TamilNadu,TN_Salem_04,680,131
+2026-09-17,Karnataka,Ka_Ban_01,555,124
+2026-09-17,Karnataka,Ka_Mys_02,527,239
+2026-09-17,Karnataka,Ka_Hub_03,262,178
+2026-09-17,Karnataka,Ka_Blgm_04,220,114
+2026-09-17,Karnataka,Ka_Bjp_05,307,181
+2026-09-17,Maharashtra,Mh_Mumbai_01,252,91
+2026-09-17,Maharashtra,Mh_Pune_02,370,138
+2026-09-17,Goa,Goa_Panaji_01,440,203
+2026-09-17,Telangana,Tel_Hyd_01,654,195
+2026-09-17,Telangana,Tel_Warangal_02,563,122
+2026-09-17,Anadra Pradesh,AP_Vishak Patna_01,361,147
+2026-09-17,Anadra Pradesh,AP_Vijaywad_02,219,110
+2026-09-17,Anadra Pradesh,AP_Guntur_03,487,201
+2026-09-17,TamilNadu,TN_Chennai_01,408,237
+2026-09-18,TamilNadu,TN_Coimbathore_02,250,198
+2026-09-18,TamilNadu,TN_Madhurai_03,300,115
+2026-09-18,TamilNadu,TN_Salem_04,405,127
+2026-09-18,Karnataka,Ka_Ban_01,267,113
+2026-09-18,Karnataka,Ka_Mys_02,279,117
+2026-09-18,Karnataka,Ka_Hub_03,522,231
+2026-09-18,Karnataka,Ka_Blgm_04,206,245
+2026-09-18,Karnataka,Ka_Bjp_05,479,222
+2026-09-18,Maharashtra,Mh_Mumbai_01,565,123
+2026-09-18,Maharashtra,Mh_Pune_02,535,151
+2026-09-18,Goa,Goa_Panaji_01,632,116
+2026-09-18,Telangana,Tel_Hyd_01,549,198
+2026-09-18,Telangana,Tel_Warangal_02,591,159
+2026-09-18,Anadra Pradesh,AP_Vishak Patna_01,537,194
+2026-09-18,Anadra Pradesh,AP_Vijaywad_02,269,233
+2026-09-18,Anadra Pradesh,AP_Guntur_03,305,226
+2026-09-18,TamilNadu,TN_Chennai_01,593,133
+2026-09-19,TamilNadu,TN_Coimbathore_02,252,123
+2026-09-19,TamilNadu,TN_Madhurai_03,528,97
+2026-09-19,TamilNadu,TN_Salem_04,506,98
+2026-09-19,Karnataka,Ka_Ban_01,657,232
+2026-09-19,Karnataka,Ka_Mys_02,358,231
+2026-09-19,Karnataka,Ka_Hub_03,558,186
+2026-09-19,Karnataka,Ka_Blgm_04,559,114
+2026-09-19,Karnataka,Ka_Bjp_05,426,195
+2026-09-19,Maharashtra,Mh_Mumbai_01,267,191
+2026-09-19,Maharashtra,Mh_Pune_02,365,164
+2026-09-19,Goa,Goa_Panaji_01,251,202
+2026-09-19,Telangana,Tel_Hyd_01,466,194
+2026-09-19,Telangana,Tel_Warangal_02,254,125
+2026-09-19,Anadra Pradesh,AP_Vishak Patna_01,292,209
+2026-09-19,Anadra Pradesh,AP_Vijaywad_02,279,158
+2026-09-19,Anadra Pradesh,AP_Guntur_03,679,164
+2026-09-19,TamilNadu,TN_Chennai_01,644,212
+2026-09-20,TamilNadu,TN_Coimbathore_02,243,221
+2026-09-20,TamilNadu,TN_Madhurai_03,390,101
+2026-09-20,TamilNadu,TN_Salem_04,467,226
+2026-09-20,Karnataka,Ka_Ban_01,270,102
+2026-09-20,Karnataka,Ka_Mys_02,354,185
+2026-09-20,Karnataka,Ka_Hub_03,639,197
+2026-09-20,Karnataka,Ka_Blgm_04,446,179
+2026-09-20,Karnataka,Ka_Bjp_05,384,133
+2026-09-20,Maharashtra,Mh_Mumbai_01,395,215
+2026-09-20,Maharashtra,Mh_Pune_02,571,160
+2026-09-20,Goa,Goa_Panaji_01,300,161
+2026-09-20,Telangana,Tel_Hyd_01,476,143
+2026-09-20,Telangana,Tel_Warangal_02,339,94
+2026-09-20,Anadra Pradesh,AP_Vishak Patna_01,319,202
+2026-09-20,Anadra Pradesh,AP_Vijaywad_02,227,238
+2026-09-20,Anadra Pradesh,AP_Guntur_03,390,128
+2026-09-20,TamilNadu,TN_Chennai_01,345,95
+2026-09-21,TamilNadu,TN_Coimbathore_02,229,151
+2026-09-21,TamilNadu,TN_Madhurai_03,540,170
+2026-09-21,TamilNadu,TN_Salem_04,267,153
+2026-09-21,Karnataka,Ka_Ban_01,449,163
+2026-09-21,Karnataka,Ka_Mys_02,337,184
+2026-09-21,Karnataka,Ka_Hub_03,438,200
+2026-09-21,Karnataka,Ka_Blgm_04,529,172
+2026-09-21,Karnataka,Ka_Bjp_05,287,215
+2026-09-21,Maharashtra,Mh_Mumbai_01,211,241
+2026-09-21,Maharashtra,Mh_Pune_02,519,239
+2026-09-21,Goa,Goa_Panaji_01,402,98
+2026-09-21,Telangana,Tel_Hyd_01,560,200
+2026-09-21,Telangana,Tel_Warangal_02,528,175
+2026-09-21,Anadra Pradesh,AP_Vishak Patna_01,205,145
+2026-09-21,Anadra Pradesh,AP_Vijaywad_02,606,111
+2026-09-21,Anadra Pradesh,AP_Guntur_03,583,176
+2026-09-21,TamilNadu,TN_Chennai_01,590,98
+2026-09-22,TamilNadu,TN_Coimbathore_02,600,196
+2026-09-22,TamilNadu,TN_Madhurai_03,622,104
+2026-09-22,TamilNadu,TN_Salem_04,473,162
+2026-09-22,Karnataka,Ka_Ban_01,265,215
+2026-09-22,Karnataka,Ka_Mys_02,555,203
+2026-09-22,Karnataka,Ka_Hub_03,485,179
+2026-09-22,Karnataka,Ka_Blgm_04,632,109
+2026-09-22,Karnataka,Ka_Bjp_05,191,150
+2026-09-22,Maharashtra,Mh_Mumbai_01,219,144
+2026-09-22,Maharashtra,Mh_Pune_02,567,175
+2026-09-22,Goa,Goa_Panaji_01,496,196
+2026-09-22,Telangana,Tel_Hyd_01,487,221
+2026-09-22,Telangana,Tel_Warangal_02,335,237
+2026-09-22,Anadra Pradesh,AP_Vishak Patna_01,389,133
+2026-09-22,Anadra Pradesh,AP_Vijaywad_02,262,248
+2026-09-22,Anadra Pradesh,AP_Guntur_03,201,211
+2026-09-22,TamilNadu,TN_Chennai_01,645,234
+2026-09-23,TamilNadu,TN_Chennai_01,645,234
+2026-09-23,TamilNadu,TN_Madhurai_03,320,107
+2026-09-23,TamilNadu,TN_Salem_04,255,100
+2026-09-23,Karnataka,Ka_Ban_01,214,143
+2026-09-23,Karnataka,Ka_Mys_02,326,160
+2026-09-23,Karnataka,Ka_Hub_03,382,104
+2026-09-23,Karnataka,Ka_Blgm_04,458,156
+2026-09-23,Karnataka,Ka_Bjp_05,653,178
+2026-09-23,Maharashtra,Mh_Mumbai_01,425,221
+2026-09-23,Maharashtra,Mh_Pune_02,476,136
+2026-09-23,Goa,Goa_Panaji_01,232,226
+2026-09-23,Telangana,Tel_Hyd_01,459,163
+2026-09-23,Telangana,Tel_Warangal_02,621,202
+2026-09-23,Anadra Pradesh,AP_Vishak Patna_01,551,211
+2026-09-23,Anadra Pradesh,AP_Vijaywad_02,514,134
+2026-09-23,Anadra Pradesh,AP_Guntur_03,194,105
+2026-09-23,TamilNadu,TN_Chennai_01,663,124
+2026-09-24,TamilNadu,TN_Coimbathore_02,212,93
+2026-09-24,TamilNadu,TN_Madhurai_03,391,165
+2026-09-24,TamilNadu,TN_Salem_04,511,136
+2026-09-24,Karnataka,Ka_Ban_01,221,105
+2026-09-24,Karnataka,Ka_Mys_02,542,108
+2026-09-24,Karnataka,Ka_Hub_03,506,153
+2026-09-24,Karnataka,Ka_Blgm_04,378,150
+2026-09-24,Karnataka,Ka_Bjp_05,521,136
+2026-09-24,Maharashtra,Mh_Mumbai_01,587,133
+2026-09-24,Maharashtra,Mh_Pune_02,605,182
+2026-09-24,Goa,Goa_Panaji_01,493,143
+2026-09-24,Telangana,Tel_Hyd_01,191,217
+2026-09-24,Telangana,Tel_Warangal_02,456,133
+2026-09-24,Anadra Pradesh,AP_Vishak Patna_01,278,124
+2026-09-24,Anadra Pradesh,AP_Vijaywad_02,675,242
+2026-09-24,Anadra Pradesh,AP_Guntur_03,210,218
+2026-09-24,TamilNadu,TN_Chennai_01,558,215
+2026-09-25,TamilNadu,TN_Coimbathore_02,231,143
+2026-09-25,TamilNadu,TN_Madhurai_03,460,175
+2026-09-25,TamilNadu,TN_Salem_04,593,186
+2026-09-25,Karnataka,Ka_Ban_01,666,162
+2026-09-25,Karnataka,Ka_Mys_02,415,237
+2026-09-25,Karnataka,Ka_Hub_03,410,195
+2026-09-25,Karnataka,Ka_Blgm_04,413,155
+2026-09-25,Karnataka,Ka_Bjp_05,494,149
+2026-09-25,Maharashtra,Mh_Mumbai_01,304,102
+2026-09-25,Maharashtra,Mh_Pune_02,379,94
+2026-09-25,Goa,Goa_Panaji_01,646,91
+2026-09-25,Telangana,Tel_Hyd_01,641,109
+2026-09-25,Telangana,Tel_Warangal_02,517,145
+2026-09-25,Anadra Pradesh,AP_Vishak Patna_01,235,124
+2026-09-25,Anadra Pradesh,AP_Vijaywad_02,368,193
+2026-09-25,Anadra Pradesh,AP_Guntur_03,301,232
+2026-09-25,TamilNadu,TN_Chennai_01,443,123
+2026-09-26,TamilNadu,TN_Coimbathore_02,575,175
+2026-09-26,TamilNadu,TN_Madhurai_03,334,221
+2026-09-26,TamilNadu,TN_Salem_04,418,95
+2026-09-26,Karnataka,Ka_Ban_01,576,183
+2026-09-26,Karnataka,Ka_Mys_02,657,167
+2026-09-26,Karnataka,Ka_Hub_03,332,125
+2026-09-26,Karnataka,Ka_Blgm_04,613,139
+2026-09-26,Karnataka,Ka_Bjp_05,508,237
+2026-09-26,Maharashtra,Mh_Mumbai_01,635,155
+2026-09-26,Maharashtra,Mh_Pune_02,549,154
+2026-09-26,Goa,Goa_Panaji_01,485,184
+2026-09-26,Telangana,Tel_Hyd_01,260,249
+2026-09-26,Telangana,Tel_Warangal_02,678,140
+2026-09-26,Anadra Pradesh,AP_Vishak Patna_01,534,136
+2026-09-26,Anadra Pradesh,AP_Vijaywad_02,472,101
+2026-09-26,Anadra Pradesh,AP_Guntur_03,605,242
+2026-09-26,TamilNadu,TN_Chennai_01,430,235
+2026-09-27,TamilNadu,TN_Coimbathore_02,530,237
+2026-09-27,TamilNadu,TN_Madhurai_03,520,106
+2026-09-27,TamilNadu,TN_Salem_04,445,227
+2026-09-27,Karnataka,Ka_Ban_01,652,227
+2026-09-27,Karnataka,Ka_Mys_02,222,248
+2026-09-27,Karnataka,Ka_Hub_03,311,226
+2026-09-27,Karnataka,Ka_Blgm_04,667,141
+2026-09-27,Karnataka,Ka_Bjp_05,196,249
+2026-09-27,Maharashtra,Mh_Mumbai_01,231,139
+2026-09-27,Maharashtra,Mh_Pune_02,282,203
+2026-09-27,Goa,Goa_Panaji_01,328,190
+2026-09-27,Telangana,Tel_Hyd_01,203,118
+2026-09-27,Telangana,Tel_Warangal_02,287,137
+2026-09-27,Anadra Pradesh,AP_Vishak Patna_01,467,91
+2026-09-27,Anadra Pradesh,AP_Vijaywad_02,377,154
+2026-09-27,Anadra Pradesh,AP_Guntur_03,269,180
+2026-09-27,TamilNadu,TN_Chennai_01,243,245
+2026-09-28,TamilNadu,TN_Coimbathore_02,435,201
+2026-09-28,TamilNadu,TN_Madhurai_03,412,246
+2026-09-28,TamilNadu,TN_Salem_04,513,233
+2026-09-28,Karnataka,Ka_Ban_01,210,167
+2026-09-28,Karnataka,Ka_Mys_02,362,230
+2026-09-28,Karnataka,Ka_Hub_03,575,217
+2026-09-28,Karnataka,Ka_Blgm_04,589,101
+2026-09-28,Karnataka,Ka_Bjp_05,271,217
+2026-09-28,Maharashtra,Mh_Mumbai_01,385,192
+2026-09-28,Maharashtra,Mh_Pune_02,244,217
+2026-09-28,Goa,Goa_Panaji_01,409,103
+2026-09-28,Telangana,Tel_Hyd_01,603,125
+2026-09-28,Telangana,Tel_Warangal_02,340,241
+2026-09-28,Anadra Pradesh,AP_Vishak Patna_01,306,190
+2026-09-28,Anadra Pradesh,AP_Vijaywad_02,492,211
+2026-09-28,Anadra Pradesh,AP_Guntur_03,671,165
+2026-09-28,TamilNadu,TN_Chennai_01,522,195
+2026-09-29,TamilNadu,TN_Coimbathore_02,527,227
+2026-09-29,TamilNadu,TN_Madhurai_03,262,240
+2026-09-29,TamilNadu,TN_Salem_04,447,214
+2026-09-29,Karnataka,Ka_Ban_01,455,92
+2026-09-29,Karnataka,Ka_Mys_02,279,246
+2026-09-29,Karnataka,Ka_Hub_03,373,90
+2026-09-29,Karnataka,Ka_Blgm_04,632,130
+2026-09-29,Karnataka,Ka_Bjp_05,412,216
+2026-09-29,Maharashtra,Mh_Mumbai_01,192,172
+2026-09-29,Maharashtra,Mh_Pune_02,453,179
+2026-09-29,Goa,Goa_Panaji_01,195,227
+2026-09-29,Telangana,Tel_Hyd_01,402,100
+2026-09-29,Telangana,Tel_Warangal_02,192,244
+2026-09-29,Anadra Pradesh,AP_Vishak Patna_01,460,208
+2026-09-29,Anadra Pradesh,AP_Vijaywad_02,645,230
+2026-09-29,Anadra Pradesh,AP_Guntur_03,369,188
+2026-09-29,TamilNadu,TN_Chennai_01,507,96
+2026-09-30,TamilNadu,TN_Coimbathore_02,416,140
+2026-09-30,TamilNadu,TN_Madhurai_03,203,226
+2026-09-30,TamilNadu,TN_Salem_04,432,213
+2026-09-30,Karnataka,Ka_Ban_01,388,228
+2026-09-30,Karnataka,Ka_Mys_02,417,154
+2026-09-30,Karnataka,Ka_Hub_03,364,169
+2026-09-30,Karnataka,Ka_Blgm_04,307,247
+2026-09-30,Karnataka,Ka_Bjp_05,567,179
+2026-09-30,Maharashtra,Mh_Mumbai_01,611,148
+2026-09-30,Maharashtra,Mh_Pune_02,228,159
+2026-09-30,Goa,Goa_Panaji_01,222,196
+2026-09-30,Telangana,Tel_Hyd_01,192,194
+2026-09-30,Telangana,Tel_Warangal_02,202,230
+2026-09-30,Anadra Pradesh,AP_Vishak Patna_01,240,178
+2026-09-30,Anadra Pradesh,AP_Vijaywad_02,392,144
+2026-09-30,Anadra Pradesh,AP_Guntur_03,672,233
+2026-09-30,TamilNadu,TN_Chennai_01,218,146
+2026-10-01,TamilNadu,TN_Coimbathore_02,272,95
+2026-10-01,TamilNadu,TN_Madhurai_03,620,196
+2026-10-01,TamilNadu,TN_Salem_04,646,240
+2026-10-01,Karnataka,Ka_Ban_01,584,143
+2026-10-01,Karnataka,Ka_Mys_02,363,215
+2026-10-01,Karnataka,Ka_Hub_03,265,230
+2026-10-01,Karnataka,Ka_Blgm_04,433,140
+2026-10-01,Karnataka,Ka_Bjp_05,543,171
+2026-10-01,Maharashtra,Mh_Mumbai_01,587,117
+2026-10-01,Maharashtra,Mh_Pune_02,230,182
+2026-10-01,Goa,Goa_Panaji_01,423,205
+2026-10-01,Telangana,Tel_Hyd_01,568,117
+2026-10-01,Telangana,Tel_Warangal_02,352,116
+2026-10-01,Anadra Pradesh,AP_Vishak Patna_01,636,125
+2026-10-01,Anadra Pradesh,AP_Vijaywad_02,622,105
+2026-10-01,Anadra Pradesh,AP_Guntur_03,537,209
+2026-10-01,TamilNadu,TN_Chennai_01,634,151
+2026-10-02,TamilNadu,TN_Coimbathore_02,310,156
+2026-10-02,TamilNadu,TN_Madhurai_03,480,200
+2026-10-02,TamilNadu,TN_Salem_04,638,192
+2026-10-02,Karnataka,Ka_Ban_01,328,93
+2026-10-02,Karnataka,Ka_Mys_02,523,98
+2026-10-02,Karnataka,Ka_Hub_03,263,173
+2026-10-02,Karnataka,Ka_Blgm_04,450,226
+2026-10-02,Karnataka,Ka_Bjp_05,362,211
+2026-10-02,Maharashtra,Mh_Mumbai_01,627,150
+2026-10-02,Maharashtra,Mh_Pune_02,296,122
+2026-10-02,Goa,Goa_Panaji_01,321,232
+2026-10-02,Telangana,Tel_Hyd_01,446,123
+2026-10-02,Telangana,Tel_Warangal_02,636,199
+2026-10-02,Anadra Pradesh,AP_Vishak Patna_01,403,127
+2026-10-02,Anadra Pradesh,AP_Vijaywad_02,363,145
+2026-10-02,Anadra Pradesh,AP_Guntur_03,330,142
+2026-10-02,TamilNadu,TN_Chennai_01,342,115
+2026-10-03,TamilNadu,TN_Coimbathore_02,599,139
+2026-10-03,TamilNadu,TN_Madhurai_03,626,140
+2026-10-03,TamilNadu,TN_Salem_04,251,191
+2026-10-03,Karnataka,Ka_Ban_01,606,210
+2026-10-03,Karnataka,Ka_Mys_02,450,234
+2026-10-03,Karnataka,Ka_Hub_03,309,178
+2026-10-03,Karnataka,Ka_Blgm_04,401,137
+2026-10-03,Karnataka,Ka_Bjp_05,552,127
+2026-10-03,Maharashtra,Mh_Mumbai_01,363,103
+2026-10-03,Maharashtra,Mh_Pune_02,235,217
+2026-10-03,Goa,Goa_Panaji_01,228,206
+2026-10-03,Telangana,Tel_Hyd_01,323,126
+2026-10-03,Telangana,Tel_Warangal_02,417,119
+2026-10-03,Anadra Pradesh,AP_Vishak Patna_01,305,126
+2026-10-03,Anadra Pradesh,AP_Vijaywad_02,636,230
+2026-10-03,Anadra Pradesh,AP_Guntur_03,273,221
+2026-10-03,TamilNadu,TN_Chennai_01,660,92
+2026-10-04,TamilNadu,TN_Coimbathore_02,382,209
+2026-10-04,TamilNadu,TN_Madhurai_03,325,96
+2026-10-04,TamilNadu,TN_Salem_04,368,99
+2026-10-04,Karnataka,Ka_Ban_01,634,109
+2026-10-04,Karnataka,Ka_Mys_02,662,184
+2026-10-04,Karnataka,Ka_Hub_03,434,158
+2026-10-04,Karnataka,Ka_Blgm_04,385,103
+2026-10-04,Karnataka,Ka_Bjp_05,365,223
+2026-10-04,Maharashtra,Mh_Mumbai_01,235,235
+2026-10-04,Maharashtra,Mh_Pune_02,456,225
+2026-10-04,Goa,Goa_Panaji_01,411,240
+2026-10-04,Telangana,Tel_Hyd_01,193,151
+2026-10-04,Telangana,Tel_Warangal_02,282,236
+2026-10-04,Anadra Pradesh,AP_Vishak Patna_01,488,186
+2026-10-04,Anadra Pradesh,AP_Vijaywad_02,589,95
+2026-10-04,Anadra Pradesh,AP_Guntur_03,486,211
+2026-10-04,TamilNadu,TN_Chennai_01,507,223
+2026-10-05,TamilNadu,TN_Coimbathore_02,486,116
+2026-10-05,TamilNadu,TN_Madhurai_03,218,109
+2026-10-05,TamilNadu,TN_Salem_04,461,112
+2026-10-05,Karnataka,Ka_Ban_01,194,185
+2026-10-05,Karnataka,Ka_Ban_01,538,115
+2026-10-05,Karnataka,Ka_Hub_03,333,97
+2026-10-05,Karnataka,Ka_Blgm_04,480,130
+2026-10-05,Karnataka,Ka_Bjp_05,606,185
+2026-10-05,Maharashtra,Mh_Mumbai_01,480,116
+2026-10-05,Maharashtra,Mh_Pune_02,606,91
+2026-10-05,Goa,Goa_Panaji_01,259,157
+2026-10-05,Telangana,Tel_Hyd_01,568,168
+2026-10-05,Telangana,Tel_Warangal_02,569,206
+2026-10-05,Anadra Pradesh,AP_Vishak Patna_01,623,111
+2026-10-05,Anadra Pradesh,AP_Vijaywad_02,388,117
+2026-10-05,Anadra Pradesh,AP_Guntur_03,656,140
+2026-10-05,TamilNadu,TN_Chennai_01,625,239
+2026-10-06,TamilNadu,TN_Coimbathore_02,421,123
+2026-10-06,TamilNadu,TN_Madhurai_03,408,239
+2026-10-06,TamilNadu,TN_Salem_04,248,242
+2026-10-06,Karnataka,Ka_Ban_01,302,138
+2026-10-06,Karnataka,Ka_Mys_02,295,178
+2026-10-06,Karnataka,Ka_Hub_03,314,108
+2026-10-06,Karnataka,Ka_Blgm_04,225,105
+2026-10-06,Karnataka,Ka_Bjp_05,505,242
+2026-10-06,Maharashtra,Mh_Mumbai_01,433,211
+2026-10-06,Maharashtra,Mh_Pune_02,468,213
+2026-10-06,Goa,Goa_Panaji_01,241,155
+2026-10-06,Telangana,Tel_Hyd_01,505,90
+2026-10-06,Telangana,Tel_Warangal_02,253,166
+2026-10-06,Anadra Pradesh,AP_Vishak Patna_01,382,148
+2026-10-06,Anadra Pradesh,AP_Vijaywad_02,631,222
+2026-10-06,Anadra Pradesh,AP_Guntur_03,361,210
+2026-10-06,TamilNadu,TN_Chennai_01,372,160
+2026-10-07,TamilNadu,TN_Coimbathore_02,488,213
+2026-10-07,TamilNadu,TN_Madhurai_03,538,170
+2026-10-07,TamilNadu,TN_Salem_04,323,170
+2026-10-07,Karnataka,Ka_Ban_01,443,129
+2026-10-07,Karnataka,Ka_Mys_02,388,206
+2026-10-07,Karnataka,Ka_Hub_03,520,204
+2026-10-07,Karnataka,Ka_Blgm_04,254,170
+2026-10-07,Karnataka,Ka_Bjp_05,570,190
+2026-10-07,Maharashtra,Mh_Mumbai_01,543,214
+2026-10-07,Maharashtra,Mh_Pune_02,223,189
+2026-10-07,Goa,Goa_Panaji_01,255,166
+2026-10-07,Telangana,Tel_Hyd_01,303,132
+2026-10-07,Telangana,Tel_Warangal_02,366,226
+2026-10-07,Anadra Pradesh,AP_Vishak Patna_01,644,123
+2026-10-07,Anadra Pradesh,AP_Vijaywad_02,605,176
+2026-10-07,Anadra Pradesh,AP_Guntur_03,597,219
+2026-10-07,TamilNadu,TN_Chennai_01,313,222
+2026-10-08,TamilNadu,TN_Coimbathore_02,258,169
+2026-10-08,TamilNadu,TN_Madhurai_03,430,242
+2026-10-08,TamilNadu,TN_Salem_04,350,219
+2026-10-08,Karnataka,Ka_Ban_01,639,126
+2026-10-08,Karnataka,Ka_Mys_02,477,149
+2026-10-08,Karnataka,Ka_Hub_03,307,206
+2026-10-08,Karnataka,Ka_Blgm_04,523,236
+2026-10-08,Karnataka,Ka_Bjp_05,512,178
+2026-10-08,Maharashtra,Mh_Mumbai_01,560,96
+2026-10-08,Maharashtra,Mh_Pune_02,356,99
+2026-10-08,Goa,Goa_Panaji_01,510,171
+2026-10-08,Telangana,Tel_Hyd_01,502,163
+2026-10-08,Telangana,Tel_Warangal_02,320,198
+2026-10-08,Anadra Pradesh,AP_Vishak Patna_01,610,167
+2026-10-08,Anadra Pradesh,AP_Vijaywad_02,206,105
+2026-10-08,Anadra Pradesh,AP_Guntur_03,385,200
+2026-10-08,TamilNadu,TN_Chennai_01,221,147
+2026-10-09,TamilNadu,TN_Coimbathore_02,391,226
+2026-10-09,TamilNadu,TN_Madhurai_03,548,166
+2026-10-09,TamilNadu,TN_Salem_04,217,190
+2026-10-09,Karnataka,Ka_Ban_01,668,249
+2026-10-09,Karnataka,Ka_Mys_02,356,144
+2026-10-09,Karnataka,Ka_Hub_03,515,118
+2026-10-09,Karnataka,Ka_Blgm_04,214,238
+2026-10-09,Karnataka,Ka_Bjp_05,671,191
+2026-10-09,Maharashtra,Mh_Mumbai_01,569,188
+2026-10-09,Maharashtra,Mh_Pune_02,384,102
+2026-10-09,Goa,Goa_Panaji_01,472,180
+2026-10-09,Telangana,Tel_Hyd_01,293,215
+2026-10-09,Telangana,Tel_Warangal_02,674,185
+2026-10-09,Anadra Pradesh,AP_Vishak Patna_01,517,163
+2026-10-09,Anadra Pradesh,AP_Vijaywad_02,365,126
+2026-10-09,Anadra Pradesh,AP_Guntur_03,218,142
+2026-10-09,TamilNadu,TN_Chennai_01,433,188
+2026-10-10,TamilNadu,TN_Coimbathore_02,416,96
+2026-10-10,TamilNadu,TN_Madhurai_03,366,139
+2026-10-10,TamilNadu,TN_Salem_04,407,154
+2026-10-10,Karnataka,Ka_Ban_01,466,105
+2026-10-10,Karnataka,Ka_Mys_02,570,115
+2026-10-10,Karnataka,Ka_Hub_03,618,92
+2026-10-10,Karnataka,Ka_Blgm_04,489,94
+2026-10-10,Karnataka,Ka_Bjp_05,431,247
+2026-10-10,Maharashtra,Mh_Mumbai_01,438,161
+2026-10-10,Maharashtra,Mh_Pune_02,357,166
+2026-10-10,Goa,Goa_Panaji_01,225,250
+2026-10-10,Telangana,Tel_Hyd_01,477,157
+2026-10-10,Telangana,Tel_Warangal_02,222,216
+2026-10-10,Anadra Pradesh,AP_Vishak Patna_01,256,112
+2026-10-10,Anadra Pradesh,AP_Vijaywad_02,444,158
+2026-10-10,Anadra Pradesh,AP_Guntur_03,454,220
+2026-10-10,TamilNadu,TN_Chennai_01,539,198
+2026-10-11,TamilNadu,TN_Coimbathore_02,287,102
+2026-10-11,TamilNadu,TN_Madhurai_03,261,227
+2026-10-11,TamilNadu,TN_Salem_04,300,173
+2026-10-11,Karnataka,Ka_Ban_01,437,211
+2026-10-11,Karnataka,Ka_Mys_02,576,182
+2026-10-11,Karnataka,Ka_Hub_03,623,223
+2026-10-11,Karnataka,Ka_Blgm_04,483,217
+2026-10-11,Karnataka,Ka_Bjp_05,435,236
+2026-10-11,Maharashtra,Mh_Mumbai_01,503,245
+2026-10-11,Maharashtra,Mh_Pune_02,213,113
+2026-10-11,Goa,Goa_Panaji_01,368,153
+2026-10-11,Telangana,Tel_Hyd_01,579,178
+2026-10-11,Telangana,Tel_Warangal_02,337,238
+2026-10-11,Anadra Pradesh,AP_Vishak Patna_01,195,142
+2026-10-11,Anadra Pradesh,AP_Vijaywad_02,193,180
+2026-10-11,Anadra Pradesh,AP_Guntur_03,489,204
+2026-10-11,TamilNadu,TN_Chennai_01,537,208
+2026-10-12,TamilNadu,TN_Coimbathore_02,490,165
+2026-10-12,TamilNadu,TN_Madhurai_03,540,224
+2026-10-12,TamilNadu,TN_Salem_04,475,199
+2026-10-12,Karnataka,Ka_Ban_01,225,172
+2026-10-12,Karnataka,Ka_Mys_02,263,147
+2026-10-12,Karnataka,Ka_Hub_03,218,199
+2026-10-12,Karnataka,Ka_Blgm_04,615,124
+2026-10-12,Karnataka,Ka_Bjp_05,458,111
+2026-10-12,Maharashtra,Mh_Mumbai_01,436,209
+2026-10-12,Maharashtra,Mh_Pune_02,214,101
+2026-10-12,Goa,Goa_Panaji_01,605,237
+2026-10-12,Telangana,Tel_Hyd_01,278,232
+2026-10-12,Telangana,Tel_Warangal_02,217,247
+2026-10-12,Anadra Pradesh,AP_Vishak Patna_01,619,142
+2026-10-12,Anadra Pradesh,AP_Vijaywad_02,375,99
+2026-10-12,Anadra Pradesh,AP_Guntur_03,345,169
+2026-10-12,TamilNadu,TN_Chennai_01,335,102
+2026-10-13,TamilNadu,TN_Coimbathore_02,624,205
+2026-10-13,TamilNadu,TN_Madhurai_03,546,94
+2026-10-13,TamilNadu,TN_Salem_04,553,225
+2026-10-13,Karnataka,Ka_Ban_01,609,220
+2026-10-13,Karnataka,Ka_Mys_02,572,171
+2026-10-13,Karnataka,Ka_Hub_03,557,90
+2026-10-13,Karnataka,Ka_Blgm_04,654,179
+2026-10-13,Karnataka,Ka_Bjp_05,587,147
+2026-10-13,Maharashtra,Mh_Mumbai_01,195,95
+2026-10-13,Maharashtra,Mh_Pune_02,487,202
+2026-10-13,Goa,Goa_Panaji_01,378,214
+2026-10-13,Telangana,Tel_Hyd_01,662,229
+2026-10-13,Telangana,Tel_Warangal_02,514,155
+2026-10-13,Anadra Pradesh,AP_Vishak Patna_01,380,230
+2026-10-13,Anadra Pradesh,AP_Vijaywad_02,510,206
+2026-10-13,Anadra Pradesh,AP_Guntur_03,252,120
+2026-10-13,TamilNadu,TN_Chennai_01,574,189
+2026-10-14,TamilNadu,TN_Coimbathore_02,347,120
+2026-10-14,TamilNadu,TN_Madhurai_03,536,99
+2026-10-14,TamilNadu,TN_Salem_04,224,148
+2026-10-14,Karnataka,Ka_Ban_01,218,90
+2026-10-14,Karnataka,Ka_Mys_02,420,94
+2026-10-14,Karnataka,Ka_Hub_03,628,195
+2026-10-14,Karnataka,Ka_Blgm_04,437,220
+2026-10-14,Karnataka,Ka_Bjp_05,653,218
+2026-10-14,Maharashtra,Mh_Mumbai_01,471,176
+2026-10-14,Maharashtra,Mh_Pune_02,291,125
+2026-10-14,Goa,Goa_Panaji_01,478,172
+2026-10-14,Telangana,Tel_Hyd_01,506,144
+2026-10-14,Telangana,Tel_Warangal_02,281,124
+2026-10-14,Anadra Pradesh,AP_Vishak Patna_01,573,240
+2026-10-14,Anadra Pradesh,AP_Vijaywad_02,476,244
+2026-10-14,Anadra Pradesh,AP_Guntur_03,677,97
+2026-10-14,TamilNadu,TN_Chennai_01,444,184
+2026-10-15,TamilNadu,TN_Coimbathore_02,341,191
+2026-10-15,TamilNadu,TN_Madhurai_03,556,142
+2026-10-15,TamilNadu,TN_Salem_04,312,247
+2026-10-15,Karnataka,Ka_Ban_01,357,140
+2026-10-15,Karnataka,Ka_Mys_02,483,131
+2026-10-15,Karnataka,Ka_Hub_03,220,185
+2026-10-15,Karnataka,Ka_Blgm_04,518,131
+2026-10-15,Karnataka,Ka_Bjp_05,360,132
+2026-10-15,Maharashtra,Mh_Mumbai_01,295,220
+2026-10-15,Maharashtra,Mh_Pune_02,628,148
+2026-10-15,Goa,Goa_Panaji_01,665,165
+2026-10-15,Telangana,Tel_Hyd_01,538,120
+2026-10-15,Telangana,Tel_Warangal_02,374,206
+2026-10-15,Anadra Pradesh,AP_Vishak Patna_01,289,242
+2026-10-15,Anadra Pradesh,AP_Vijaywad_02,431,105
+2026-10-15,Anadra Pradesh,AP_Guntur_03,417,158
+2026-10-15,TamilNadu,TN_Chennai_01,647,177
+2026-10-16,TamilNadu,TN_Chennai_01,346,128
+2026-10-16,TamilNadu,TN_Madhurai_03,525,138
+2026-10-16,TamilNadu,TN_Salem_04,480,233
+2026-10-16,Karnataka,Ka_Ban_01,451,150
+2026-10-16,Karnataka,Ka_Mys_02,495,138
+2026-10-16,Karnataka,Ka_Hub_03,368,104
+2026-10-16,Karnataka,Ka_Blgm_04,633,222
+2026-10-16,Karnataka,Ka_Bjp_05,478,198
+2026-10-16,Maharashtra,Mh_Mumbai_01,476,226
+2026-10-16,Maharashtra,Mh_Pune_02,621,91
+2026-10-16,Goa,Goa_Panaji_01,567,194
+2026-10-16,Telangana,Tel_Hyd_01,228,150
+2026-10-16,Telangana,Tel_Warangal_02,316,116
+2026-10-16,Anadra Pradesh,AP_Vishak Patna_01,281,246
+2026-10-16,Anadra Pradesh,AP_Vijaywad_02,671,188
+2026-10-16,Anadra Pradesh,AP_Guntur_03,403,222
+2026-10-16,TamilNadu,TN_Chennai_01,437,199
+2026-10-17,TamilNadu,TN_Coimbathore_02,678,156
+2026-10-17,TamilNadu,TN_Madhurai_03,267,244
+2026-10-17,TamilNadu,TN_Salem_04,324,124
+2026-10-17,Karnataka,Ka_Ban_01,468,156
+2026-10-17,Karnataka,Ka_Mys_02,656,95
+2026-10-17,Karnataka,Ka_Hub_03,261,204
+2026-10-17,Karnataka,Ka_Blgm_04,458,123
+2026-10-17,Karnataka,Ka_Bjp_05,210,142
+2026-10-17,Maharashtra,Mh_Mumbai_01,619,234
+2026-10-17,Maharashtra,Mh_Pune_02,411,244
+2026-10-17,Goa,Goa_Panaji_01,553,211
+2026-10-17,Telangana,Tel_Hyd_01,647,219
+2026-10-17,Telangana,Tel_Warangal_02,489,248
+2026-10-17,Anadra Pradesh,AP_Vishak Patna_01,530,155
+2026-10-17,Anadra Pradesh,AP_Vijaywad_02,366,244
+2026-10-17,Anadra Pradesh,AP_Guntur_03,417,140
+2026-10-17,TamilNadu,TN_Chennai_01,562,146
+2026-10-18,TamilNadu,TN_Coimbathore_02,238,147
+2026-10-18,TamilNadu,TN_Madhurai_03,539,140
+2026-10-18,TamilNadu,TN_Salem_04,640,126
+2026-10-18,Karnataka,Ka_Ban_01,608,133
+2026-10-18,Karnataka,Ka_Mys_02,216,99
+2026-10-18,Karnataka,Ka_Hub_03,676,214
+2026-10-18,Karnataka,Ka_Blgm_04,426,207
+2026-10-18,Karnataka,Ka_Bjp_05,519,249
+2026-10-18,Maharashtra,Mh_Mumbai_01,265,209
+2026-10-18,Maharashtra,Mh_Pune_02,480,164
+2026-10-18,Goa,Goa_Panaji_01,305,126
+2026-10-18,Telangana,Tel_Hyd_01,442,213
+2026-10-18,Telangana,Tel_Warangal_02,314,245
+2026-10-18,Anadra Pradesh,AP_Vishak Patna_01,456,153
+2026-10-18,Anadra Pradesh,AP_Vijaywad_02,439,231
+2026-10-18,Anadra Pradesh,AP_Guntur_03,327,128
+2026-10-18,TamilNadu,TN_Chennai_01,440,152
+2026-10-19,TamilNadu,TN_Coimbathore_02,351,249
+2026-10-19,TamilNadu,TN_Madhurai_03,207,96
+2026-10-19,TamilNadu,TN_Salem_04,445,207
+2026-10-19,Karnataka,Ka_Ban_01,502,112
+2026-10-19,Karnataka,Ka_Mys_02,193,154
+2026-10-19,Karnataka,Ka_Hub_03,657,154
+2026-10-19,Karnataka,Ka_Blgm_04,236,214
+2026-10-19,Karnataka,Ka_Bjp_05,560,143
+2026-10-19,Maharashtra,Mh_Mumbai_01,509,109
+2026-10-19,Maharashtra,Mh_Pune_02,420,247
+2026-10-19,Goa,Goa_Panaji_01,377,157
+2026-10-19,Telangana,Tel_Hyd_01,521,186
+2026-10-19,Telangana,Tel_Warangal_02,509,213
+2026-10-19,Anadra Pradesh,AP_Vishak Patna_01,256,153
+2026-10-19,Anadra Pradesh,AP_Vijaywad_02,355,111
+2026-10-19,Anadra Pradesh,AP_Guntur_03,582,174
+2026-10-19,TamilNadu,TN_Chennai_01,498,122
+2026-10-20,TamilNadu,TN_Coimbathore_02,357,156
+2026-10-20,TamilNadu,TN_Madhurai_03,295,113
+2026-10-20,TamilNadu,TN_Salem_04,294,125
+2026-10-20,Karnataka,Ka_Ban_01,361,130
+2026-10-20,Karnataka,Ka_Mys_02,475,229
+2026-10-20,Karnataka,Ka_Hub_03,249,218
+2026-10-20,Karnataka,Ka_Blgm_04,557,91
+2026-10-20,Karnataka,Ka_Bjp_05,366,132
+2026-10-20,Maharashtra,Mh_Mumbai_01,603,227
+2026-10-20,Maharashtra,Mh_Pune_02,239,90
+2026-10-20,Goa,Goa_Panaji_01,330,202
+2026-10-20,Telangana,Tel_Hyd_01,320,238
+2026-10-20,Telangana,Tel_Warangal_02,313,123
+2026-10-20,Anadra Pradesh,AP_Vishak Patna_01,391,147
+2026-10-20,Anadra Pradesh,AP_Vijaywad_02,403,211
+2026-10-20,Anadra Pradesh,AP_Guntur_03,454,180
+2026-10-20,TamilNadu,TN_Chennai_01,586,199
+2026-10-21,TamilNadu,TN_Coimbathore_02,223,211
+2026-10-21,TamilNadu,TN_Madhurai_03,310,201
+2026-10-21,TamilNadu,TN_Salem_04,355,246
+2026-10-21,Karnataka,Ka_Ban_01,451,232
+2026-10-21,Karnataka,Ka_Mys_02,565,136
+2026-10-21,Karnataka,Ka_Hub_03,515,137
+2026-10-21,Karnataka,Ka_Blgm_04,273,103
+2026-10-21,Karnataka,Ka_Bjp_05,268,137
+2026-10-21,Maharashtra,Mh_Mumbai_01,441,121
+2026-10-21,Maharashtra,Mh_Pune_02,379,118
+2026-10-21,Goa,Goa_Panaji_01,656,125
+2026-10-21,Telangana,Tel_Hyd_01,332,224
+2026-10-21,Telangana,Tel_Warangal_02,500,163
+2026-10-21,Anadra Pradesh,AP_Vishak Patna_01,520,166
+2026-10-21,Anadra Pradesh,AP_Vijaywad_02,205,169
+2026-10-21,Anadra Pradesh,AP_Guntur_03,230,213
+2026-10-21,TamilNadu,TN_Chennai_01,405,216
+2026-10-22,TamilNadu,TN_Coimbathore_02,543,153
+2026-10-22,TamilNadu,TN_Madhurai_03,614,149
+2026-10-22,TamilNadu,TN_Salem_04,289,229
+2026-10-22,Karnataka,Ka_Ban_01,235,108
+2026-10-22,Karnataka,Ka_Mys_02,508,231
+2026-10-22,Karnataka,Ka_Hub_03,596,153
+2026-10-22,Karnataka,Ka_Blgm_04,466,124
+2026-10-22,Karnataka,Ka_Bjp_05,502,96
+2026-10-22,Maharashtra,Mh_Mumbai_01,249,111
+2026-10-22,Maharashtra,Mh_Pune_02,518,146
+2026-10-22,Goa,Goa_Panaji_01,373,248
+2026-10-22,Telangana,Tel_Hyd_01,413,248
+2026-10-22,Telangana,Tel_Warangal_02,411,109
+2026-10-22,Anadra Pradesh,AP_Vishak Patna_01,285,209
+2026-10-22,Anadra Pradesh,AP_Vijaywad_02,273,195
+2026-10-22,Anadra Pradesh,AP_Guntur_03,482,104
+2026-10-22,TamilNadu,TN_Chennai_01,411,116
+2026-10-23,TamilNadu,TN_Coimbathore_02,301,223
+2026-10-23,TamilNadu,TN_Madhurai_03,196,201
+2026-10-23,TamilNadu,TN_Salem_04,570,129
+2026-10-23,Karnataka,Ka_Ban_01,303,182
+2026-10-23,Karnataka,Ka_Mys_02,195,192
+2026-10-23,Karnataka,Ka_Hub_03,221,222
+2026-10-23,Karnataka,Ka_Blgm_04,241,192
+2026-10-23,Karnataka,Ka_Bjp_05,589,175
+2026-10-23,Maharashtra,Mh_Mumbai_01,672,248
+2026-10-23,Maharashtra,Mh_Pune_02,588,121
+2026-10-23,Goa,Goa_Panaji_01,477,97
+2026-10-23,Telangana,Tel_Hyd_01,524,100
+2026-10-23,Telangana,Tel_Warangal_02,252,204
+2026-10-23,Anadra Pradesh,AP_Vishak Patna_01,272,222
+2026-10-23,Anadra Pradesh,AP_Vijaywad_02,487,136
+2026-10-23,Anadra Pradesh,AP_Guntur_03,555,249
+2026-10-23,TamilNadu,TN_Chennai_01,364,177
+2026-10-24,TamilNadu,TN_Coimbathore_02,502,170
+2026-10-24,TamilNadu,TN_Madhurai_03,526,246
+2026-10-24,TamilNadu,TN_Salem_04,284,174
+2026-10-24,Karnataka,Ka_Ban_01,243,205
+2026-10-24,Karnataka,Ka_Mys_02,200,250
+2026-10-24,Karnataka,Ka_Hub_03,637,228
+2026-10-24,Karnataka,Ka_Blgm_04,533,133
+2026-10-24,Karnataka,Ka_Bjp_05,392,123
+2026-10-24,Maharashtra,Mh_Mumbai_01,192,201
+2026-10-24,Maharashtra,Mh_Pune_02,206,205
+2026-10-24,Goa,Goa_Panaji_01,284,155
+2026-10-24,Telangana,Tel_Hyd_01,270,162
+2026-10-24,Telangana,Tel_Warangal_02,673,154
+2026-10-24,Anadra Pradesh,AP_Vishak Patna_01,204,221
+2026-10-24,Anadra Pradesh,AP_Vijaywad_02,191,152
+2026-10-24,Anadra Pradesh,AP_Guntur_03,473,169
+2026-10-24,TamilNadu,TN_Chennai_01,610,222
+2026-10-25,TamilNadu,TN_Coimbathore_02,311,166
+2026-10-25,TamilNadu,TN_Madhurai_03,401,228
+2026-10-25,TamilNadu,TN_Salem_04,435,102
+2026-10-25,Karnataka,Ka_Ban_01,232,194
+2026-10-25,Karnataka,Ka_Mys_02,376,146
+2026-10-25,Karnataka,Ka_Hub_03,399,96
+2026-10-25,Karnataka,Ka_Blgm_04,412,224
+2026-10-25,Karnataka,Ka_Bjp_05,646,135
+2026-10-25,Maharashtra,Mh_Mumbai_01,526,139
+2026-10-25,Maharashtra,Mh_Pune_02,675,147
+2026-10-25,Goa,Goa_Panaji_01,247,164
+2026-10-25,Telangana,Tel_Hyd_01,545,157
+2026-10-25,Telangana,Tel_Warangal_02,651,188
+2026-10-25,Anadra Pradesh,AP_Vishak Patna_01,253,93
+2026-10-25,Anadra Pradesh,AP_Vijaywad_02,226,108
+2026-10-25,Anadra Pradesh,AP_Guntur_03,298,112
+2026-10-25,TamilNadu,TN_Chennai_01,612,197
+2026-10-26,TamilNadu,TN_Coimbathore_02,543,218
+2026-10-26,TamilNadu,TN_Madhurai_03,475,127
+2026-10-26,TamilNadu,TN_Salem_04,277,235
+2026-10-26,Karnataka,Ka_Ban_01,363,167
+2026-10-26,Karnataka,Ka_Mys_02,418,168
+2026-10-26,Karnataka,Ka_Hub_03,237,191
+2026-10-26,Karnataka,Ka_Blgm_04,537,203
+2026-10-26,Karnataka,Ka_Bjp_05,369,137
+2026-10-26,Maharashtra,Mh_Mumbai_01,548,208
+2026-10-26,Maharashtra,Mh_Pune_02,331,100
+2026-10-26,Goa,Goa_Panaji_01,605,92
+2026-10-26,Telangana,Tel_Hyd_01,623,197
+2026-10-26,Telangana,Tel_Warangal_02,560,194
+2026-10-26,Anadra Pradesh,AP_Vishak Patna_01,643,194
+2026-10-26,Anadra Pradesh,AP_Vijaywad_02,636,217
+2026-10-26,Anadra Pradesh,AP_Guntur_03,308,152
+2026-10-26,TamilNadu,TN_Chennai_01,269,244
+2026-10-27,TamilNadu,TN_Coimbathore_02,439,99
+2026-10-27,TamilNadu,TN_Madhurai_03,193,181
+2026-10-27,TamilNadu,TN_Salem_04,560,136
+2026-10-27,Karnataka,Ka_Ban_01,250,95
+2026-10-27,Karnataka,Ka_Mys_02,400,134
+2026-10-27,Karnataka,Ka_Hub_03,387,134
+2026-10-27,Karnataka,Ka_Blgm_04,294,247
+2026-10-27,Karnataka,Ka_Bjp_05,441,126
+2026-10-27,Maharashtra,Mh_Mumbai_01,658,220
+2026-10-27,Maharashtra,Mh_Pune_02,328,146
+2026-10-27,Goa,Goa_Panaji_01,209,90
+2026-10-27,Telangana,Tel_Hyd_01,503,226
+2026-10-27,Telangana,Tel_Warangal_02,419,244
+2026-10-27,Anadra Pradesh,AP_Vishak Patna_01,376,193
+2026-10-27,Anadra Pradesh,AP_Vijaywad_02,673,214
+2026-10-27,Anadra Pradesh,AP_Guntur_03,441,187
+2026-10-27,TamilNadu,TN_Chennai_01,463,128
+2026-10-28,TamilNadu,TN_Coimbathore_02,325,149
+2026-10-28,TamilNadu,TN_Madhurai_03,566,115
+2026-10-28,TamilNadu,TN_Salem_04,534,179
+2026-10-28,Karnataka,Ka_Ban_01,323,162
+2026-10-28,Karnataka,Ka_Mys_02,419,227
+2026-10-28,Karnataka,Ka_Hub_03,459,167
+2026-10-28,Karnataka,Ka_Blgm_04,507,245
+2026-10-28,Karnataka,Ka_Bjp_05,565,207
+2026-10-28,Maharashtra,Mh_Mumbai_01,335,141
+2026-10-28,Maharashtra,Mh_Pune_02,385,241
+2026-10-28,Goa,Goa_Panaji_01,273,246
+2026-10-28,Telangana,Tel_Hyd_01,501,221
+2026-10-28,Telangana,Tel_Warangal_02,333,238
+2026-10-28,Anadra Pradesh,AP_Vishak Patna_01,361,153
+2026-10-28,Anadra Pradesh,AP_Vijaywad_02,415,113
+2026-10-28,Anadra Pradesh,AP_Guntur_03,460,159
+2026-10-28,TamilNadu,TN_Chennai_01,618,90
+2026-10-29,TamilNadu,TN_Coimbathore_02,620,112
+2026-10-29,TamilNadu,TN_Madhurai_03,535,211
+2026-10-29,TamilNadu,TN_Salem_04,370,212
+2026-10-29,Karnataka,Ka_Ban_01,232,249
+2026-10-29,Karnataka,Ka_Mys_02,271,236
+2026-10-29,Karnataka,Ka_Hub_03,654,212
+2026-10-29,Karnataka,Ka_Blgm_04,674,243
+2026-10-29,Karnataka,Ka_Bjp_05,675,198
+2026-10-29,Maharashtra,Mh_Mumbai_01,644,147
+2026-10-29,Maharashtra,Mh_Pune_02,546,157
+2026-10-29,Goa,Goa_Panaji_01,269,185
+2026-10-29,Telangana,Tel_Hyd_01,424,202
+2026-10-29,Telangana,Tel_Warangal_02,193,192
+2026-10-29,Anadra Pradesh,AP_Vishak Patna_01,302,160
+2026-10-29,Anadra Pradesh,AP_Vijaywad_02,660,133
+2026-10-29,Anadra Pradesh,AP_Guntur_03,625,92
+2026-10-29,TamilNadu,TN_Chennai_01,216,147
+2026-10-30,TamilNadu,TN_Coimbathore_02,662,161
+2026-10-30,TamilNadu,TN_Madhurai_03,362,106
+2026-10-30,TamilNadu,TN_Salem_04,601,125
+2026-10-30,Karnataka,Ka_Ban_01,560,225
+2026-10-30,Karnataka,Ka_Mys_02,563,230
+2026-10-30,Karnataka,Ka_Hub_03,272,208
+2026-10-30,Karnataka,Ka_Blgm_04,518,160
+2026-10-30,Karnataka,Ka_Bjp_05,581,108
+2026-10-30,Maharashtra,Mh_Mumbai_01,380,197
+2026-10-30,Maharashtra,Mh_Pune_02,637,116
+2026-10-30,Goa,Goa_Panaji_01,330,123
+2026-10-30,Telangana,Tel_Hyd_01,585,138
+2026-10-30,Telangana,Tel_Warangal_02,593,90
+2026-10-30,Anadra Pradesh,AP_Vishak Patna_01,335,158
+2026-10-30,Anadra Pradesh,AP_Vijaywad_02,304,182
+2026-10-30,Anadra Pradesh,AP_Guntur_03,666,163
+2026-10-30,TamilNadu,TN_Chennai_01,374,250
+2026-10-31,TamilNadu,TN_Coimbathore_02,300,183
+2026-10-31,TamilNadu,TN_Madhurai_03,265,98
+2026-10-31,TamilNadu,TN_Salem_04,615,168
+2026-10-31,Karnataka,Ka_Ban_01,339,227
+2026-10-31,Karnataka,Ka_Mys_02,653,138
+2026-10-31,Karnataka,Ka_Hub_03,558,145
+2026-10-31,Karnataka,Ka_Blgm_04,392,91
+2026-10-31,Karnataka,Ka_Bjp_05,521,130
+2026-10-31,Maharashtra,Mh_Mumbai_01,477,113
+2026-10-31,Maharashtra,Mh_Pune_02,360,168
+2026-10-31,Goa,Goa_Panaji_01,529,145
+2026-10-31,Telangana,Tel_Hyd_01,471,189
+2026-10-31,Telangana,Tel_Warangal_02,217,171
+2026-10-31,Anadra Pradesh,AP_Vishak Patna_01,206,90
+2026-10-31,Anadra Pradesh,AP_Vijaywad_02,394,173
+2026-10-31,Anadra Pradesh,AP_Guntur_03,194,99
+2026-10-31,TamilNadu,TN_Chennai_01,531,180
+2026-11-01,TamilNadu,TN_Coimbathore_02,438,172
+2026-11-01,TamilNadu,TN_Madhurai_03,234,141
+2026-11-01,TamilNadu,TN_Salem_04,485,150
